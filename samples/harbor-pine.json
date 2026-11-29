@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "identity": {"id": "harbor-pine", "name": "Harbor Pine Supply"},
+  "stage": "discovery",
+  "owners": {"solutions_architect": "Quinn Adler"},
+  "claims": [],
+  "stage_payloads": {
+    "discovery": {},
+    "poc-scorecard": {},
+    "kickoff-brief": {},
+    "rollout-tracker": {},
+    "adoption-monitor": {},
+    "business-review": {}
+  }
+}

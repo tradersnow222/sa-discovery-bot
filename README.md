@@ -1,22 +1,46 @@
 # Discovery template
 
-A shared account record for a customer deployment, plus empty stage folders for later work.
+Fork this repository and run it on your own machine to prep discovery, capture notes into the account record, and hand off to later stages. It needs Python 3.11 or newer, plus the dependencies in pyproject.toml.
 
-Later modules read and write one account record. This repository defines that record and the stage folders. It does not collect answers, score a proof of concept, or track a rollout.
+The sample accounts are made-up companies with made-up people. They live in samples/.
 
-## Run the tests
+## Quickstart
+
+Python 3.11 or newer, from the repository root.
+
+### Environment variables
+
+| Variable | When |
+| --- | --- |
+| none | No environment variables are needed for the sample walk. |
+
+### Set your team
+
+Edit samples/harbor-pine.json, or a copy of it, before the walk.
+
+- identity.id
+- identity.name
+- owners.solutions_architect
+- owners.field_engineer, omit this field when no field engineer remains
+- stage
+
+### One account, using the harbor-pine sample
 
 ```bash
-python3 -m pip install -e ".[dev]"
-python3 -m pytest
+python3 -m venv .venv
+. .venv/bin/activate
+pip install -e ".[dev]"
+python -m discovery_template samples/harbor-pine.json samples/harbor-pine-notes.json
 ```
 
-## Roadmap
+The written account record lands in out/harbor-pine.json.
 
-1. Shared account record. This is the current phase.
-2. Discovery.
-3. POC scorecard. Field engineer handoff.
-4. Kickoff brief.
-5. Rollout tracker.
-6. Adoption monitor.
-7. Business review.
+## How discovery works
+
+The flow asks a fixed checklist, in this order: trust center review, SSO, then SCIM, then organizations, teams, and groups, git host connection, MDM with AllowedTeamIDs, usage alerts, Privacy Mode, cloud agent code storage, model data-retention approvals, and measurement through the analytics dashboard and the AI code tracking API. Each sourced question keeps its guide link.
+
+Notes you pass in set the claim source label, which is where the words came from. When the note is not labeled "my read", the claim also stores the question's guide link. Lines the flow adds itself, including the field engineer handoff rule, use the label "my read" and do not carry a guide link.
+
+It never invents a customer answer, never treats a missing field engineer as a gap, and never fills the proof of concept scorecard. That scorecard is field engineer handoff input, not work owned by the post-sale solutions architect. After notes are captured, every checklist item still open is written onto the record as a gap.
+
+Later, and not in this version: POC scorecard, kickoff brief, rollout tracker, adoption monitor, business review, and Jira export.

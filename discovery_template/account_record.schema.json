@@ -12,7 +12,7 @@
       "additionalProperties": false,
       "required": ["id", "name"],
       "properties": {
-        "id": { "type": "string", "minLength": 1 },
+        "id": { "type": "string", "minLength": 1, "pattern": "^[a-z0-9][a-z0-9-]*$" },
         "name": { "type": "string", "minLength": 1 }
       }
     },
@@ -30,7 +30,7 @@
     "owners": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["solutions_architect", "field_engineer"],
+      "required": ["solutions_architect"],
       "properties": {
         "solutions_architect": { "type": "string", "minLength": 1 },
         "field_engineer": { "type": "string", "minLength": 1 }
@@ -45,7 +45,8 @@
         "properties": {
           "id": { "type": "string", "minLength": 1 },
           "statement": { "type": "string", "minLength": 1 },
-          "source_label": { "type": "string", "minLength": 1 }
+          "source_label": { "type": "string", "minLength": 1 },
+          "source_url": { "type": "string", "minLength": 1 }
         }
       }
     },

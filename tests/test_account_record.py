@@ -7,6 +7,7 @@ import jsonschema
 import pytest
 
 from discovery_template import validate_account_record
+from discovery_template.__main__ import output_path
 
 
 def valid_record() -> dict:
@@ -38,6 +39,29 @@ def valid_record() -> dict:
 
 def test_valid_account_record_is_accepted():
     validate_account_record(valid_record())
+
+
+def test_field_engineer_is_optional():
+    record = valid_record()
+    del record["owners"]["field_engineer"]
+    validate_account_record(record)
+
+
+def test_traversal_id_is_rejected(tmp_path, monkeypatch):
+    record = valid_record()
+    record["identity"]["id"] = "../../.config/foo"
+    with pytest.raises(jsonschema.ValidationError):
+        validate_account_record(record)
+    monkeypatch.chdir(tmp_path)
+    with pytest.raises(ValueError):
+        output_path("../../.config/foo")
+
+
+def test_blank_field_engineer_is_rejected():
+    record = valid_record()
+    record["owners"]["field_engineer"] = ""
+    with pytest.raises(jsonschema.ValidationError):
+        validate_account_record(record)
 
 
 def test_invalid_account_record_is_rejected():
