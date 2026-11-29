@@ -1,0 +1,73 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "account-record.schema.json",
+  "title": "AccountRecord",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "identity", "stage", "owners", "claims", "stage_payloads"],
+  "properties": {
+    "schema_version": { "const": 1 },
+    "identity": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "name"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "name": { "type": "string", "minLength": 1 }
+      }
+    },
+    "stage": {
+      "type": "string",
+      "enum": [
+        "discovery",
+        "poc-scorecard",
+        "kickoff-brief",
+        "rollout-tracker",
+        "adoption-monitor",
+        "business-review"
+      ]
+    },
+    "owners": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["solutions_architect", "field_engineer"],
+      "properties": {
+        "solutions_architect": { "type": "string", "minLength": 1 },
+        "field_engineer": { "type": "string", "minLength": 1 }
+      }
+    },
+    "claims": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "statement", "source_label"],
+        "properties": {
+          "id": { "type": "string", "minLength": 1 },
+          "statement": { "type": "string", "minLength": 1 },
+          "source_label": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
+    "stage_payloads": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "discovery",
+        "poc-scorecard",
+        "kickoff-brief",
+        "rollout-tracker",
+        "adoption-monitor",
+        "business-review"
+      ],
+      "properties": {
+        "discovery": { "type": "object" },
+        "poc-scorecard": { "type": "object" },
+        "kickoff-brief": { "type": "object" },
+        "rollout-tracker": { "type": "object" },
+        "adoption-monitor": { "type": "object" },
+        "business-review": { "type": "object" }
+      }
+    }
+  }
+}

@@ -1,0 +1,23 @@
+[project]
+name = "discovery-template"
+version = "0.1.0"
+description = "Shared account record for a discovery template."
+requires-python = ">=3.11"
+dependencies = ["jsonschema>=4.23"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["discovery_template*"]
+
+[tool.setuptools.package-data]
+discovery_template = ["account_record.schema.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
