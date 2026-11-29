@@ -1,5 +1,7 @@
 import json
+import shlex
 import subprocess
+import sys
 from pathlib import Path
 
 import pytest
@@ -109,15 +111,39 @@ def _bash_blocks(text: str) -> list[str]:
     return blocks
 
 
+def _is_setup_line(line: str) -> bool:
+    text = line.strip()
+    if text.startswith("python3 -m venv") or text.startswith("python -m venv"):
+        return True
+    if "activate" in text and text.startswith("."):
+        return True
+    if text.startswith("pip ") or " -m pip " in f" {text}":
+        return True
+    return False
+
+
+def _command(line: str) -> list[str]:
+    parts = shlex.split(line)
+    if parts and parts[0] in {"python", "python3"}:
+        parts[0] = sys.executable
+    return parts
+
+
 def test_quickstart_sample_flow():
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
     assert "Cursor" not in readme
     assert "SpaceXAI" not in readme
     assert "—" not in readme
-    blocks = _bash_blocks(readme)
-    assert blocks
-    for block in blocks:
-        subprocess.run(["bash", "-lc", block], cwd=ROOT, check=True)
+    commands = [
+        _command(line)
+        for block in _bash_blocks(readme)
+        for line in block.splitlines()
+        if line.strip() and not _is_setup_line(line)
+    ]
+    assert commands
+    assert all(command[0] == sys.executable for command in commands)
+    for command in commands:
+        subprocess.run(command, cwd=ROOT, check=True)
     written = json.loads((ROOT / "out" / "harbor-pine.json").read_text(encoding="utf-8"))
     validate_account_record(written)
     assert written["stage_payloads"]["poc-scorecard"] == {}

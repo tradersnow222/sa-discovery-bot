@@ -27,8 +27,10 @@ Edit samples/harbor-pine.json, or a copy of it, before the walk.
 ### One account, using the harbor-pine sample
 
 ```bash
-python3 -m pip install -e ".[dev]"
-python3 -m discovery_template samples/harbor-pine.json samples/harbor-pine-notes.json
+python3 -m venv .venv
+. .venv/bin/activate
+pip install -e ".[dev]"
+python -m discovery_template samples/harbor-pine.json samples/harbor-pine-notes.json
 ```
 
 The written account record lands in out/harbor-pine.json.
