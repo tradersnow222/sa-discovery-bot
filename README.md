@@ -55,4 +55,8 @@ The rollout tracker reads the account record and writes rollout items onto it. E
 
 The adoption monitor reads rollout items on the account record and writes the readings you pass in. Each reading needs the rollout item id, a state of in-use or not-in-use, and a note. Any other state is refused. A missing reading is not filled in. Rollout items are left as they are. The proof of concept scorecard is left alone. The business review is not started.
 
-Later, and not in this version: POC scorecard, business review, and Jira export.
+## Business review
+
+The business review reads adoption readings already on the account record and writes them with the summary you pass in. It refuses to run when there are no adoption readings. Other stages are left as they are.
+
+Later, and not in this version: POC scorecard and Jira export.
