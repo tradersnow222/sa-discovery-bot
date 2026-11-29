@@ -1,0 +1,73 @@
+{
+  "account": {
+    "schema_version": 1,
+    "identity": {"id": "fennel-vault", "name": "Fennel Vault"},
+    "stage": "discovery",
+    "owners": {"solutions_architect": "Mara Quill"},
+    "claims": [],
+    "stage_payloads": {
+      "discovery": {},
+      "poc-scorecard": {},
+      "kickoff-brief": {},
+      "rollout-tracker": {},
+      "adoption-monitor": {},
+      "business-review": {}
+    }
+  },
+  "notes": [
+    {
+      "id": "claim-sso",
+      "question_id": "sso",
+      "statement": "SSO is complete.",
+      "source_label": "discovery-call"
+    },
+    {
+      "id": "claim-privacy-mode",
+      "question_id": "privacy-mode",
+      "statement": "Privacy Mode stays enforced so members cannot turn it off.",
+      "source_label": "discovery-call"
+    },
+    {
+      "id": "claim-cloud-agents",
+      "question_id": "cloud-agent-storage",
+      "statement": "Cloud agents stay off because policy forbids storing code.",
+      "source_label": "discovery-call"
+    },
+    {
+      "id": "claim-mdm",
+      "question_id": "mdm-allowed-team-ids",
+      "statement": "Company devices use MDM with AllowedTeamIDs.",
+      "source_label": "discovery-call"
+    },
+    {
+      "id": "claim-model-retention",
+      "question_id": "model-retention",
+      "statement": "No model that keeps provider-side data is approved.",
+      "source_label": "discovery-call"
+    },
+    {
+      "id": "read-usage-alerts",
+      "question_id": "usage-alerts",
+      "statement": "I am guessing usage alerts are not on yet.",
+      "source_label": "my read"
+    }
+  ],
+  "expect": {
+    "sourced_claim_ids": [
+      "claim-sso",
+      "claim-privacy-mode",
+      "claim-cloud-agents",
+      "claim-mdm",
+      "claim-model-retention"
+    ],
+    "my_read_claim_ids": ["read-usage-alerts"],
+    "gap_ids": [
+      "trust-center",
+      "scim",
+      "org-teams-groups",
+      "git-host",
+      "analytics",
+      "ai-code-tracking"
+    ]
+  }
+}
