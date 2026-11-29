@@ -71,7 +71,7 @@ None. The commands above are the whole harness.
 
 ## Coverage record
 
-Last confirmed against `d777653d0734639ed87a4445e4a3373d00c81fb2`. That tree is the covered code. This skill does not change those functions. Move the confirmed commit forward only after you rerun this checklist and it still describes the code.
+Last confirmed against `6920379ab013deb5b9a28fd934d7ca4601ccf696`. That tree is the covered code. This skill does not change those functions. Move the confirmed commit forward only after you rerun this checklist and it still describes the code.
 
 | Check | Code | Result |
 | --- | --- | --- |
