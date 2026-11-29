@@ -47,4 +47,8 @@ It never invents a customer answer, never treats a missing field engineer as a g
 
 The kickoff brief reads the account record and writes the post-sale deployment kickoff onto it. The solutions architect comes from the record. The AI deployment manager and the customer platform lead come from the meeting. Sourced claims stay sourced. Claims labeled "my read" stay labeled "my read". Open discovery gaps are listed and left open. The proof of concept scorecard is not copied and is not owned here.
 
-Later, and not in this version: POC scorecard, rollout tracker, adoption monitor, business review, and Jira export.
+## Rollout tracker
+
+The rollout tracker reads the account record and writes rollout items onto it. Each item has an id, a title, and an owner. The owner must be a kickoff attendee: the solutions architect, the AI deployment manager, or the customer platform lead. Items start open. The proof of concept scorecard is left alone. The adoption monitor is not started.
+
+Later, and not in this version: POC scorecard, adoption monitor, business review, and Jira export.
