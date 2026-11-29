@@ -63,4 +63,6 @@ The business review reads adoption readings already on the account record and wr
 
 The Jira export reads rollout items already on the account record and returns plain issues. Each issue has a summary, an issue type, and a description. It does not call the network, and it does not change the record. It refuses to run when there are no rollout items.
 
-Later, and not in this version: POC scorecard.
+Later, and not in this version:
+
+- The proof of concept scorecard. It stays field engineer handoff input and is not part of this build.
