@@ -1,3 +1,3 @@
 # Discovery
 
-Later phase. This module will read and write the shared account record.
+Preps a call, captures notes into the account record, and writes a gaps report.

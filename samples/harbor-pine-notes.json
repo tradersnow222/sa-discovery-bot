@@ -1,0 +1,17 @@
+[
+  {
+    "question_id": "trust-center",
+    "statement": "Security already reviewed the trust center packet.",
+    "source_label": "discovery-call"
+  },
+  {
+    "question_id": "sso",
+    "statement": "SSO is in place with the company identity provider.",
+    "source_label": "discovery-call"
+  },
+  {
+    "question_id": "privacy-mode",
+    "statement": "Privacy Mode stays enforced for the team.",
+    "source_label": "discovery-call"
+  }
+]

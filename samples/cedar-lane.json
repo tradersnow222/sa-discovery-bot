@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "identity": {"id": "cedar-lane", "name": "Cedar Lane Instruments"},
+  "stage": "discovery",
+  "owners": {
+    "solutions_architect": "Blake Merrow",
+    "field_engineer": "Rowan Hale"
+  },
+  "claims": [],
+  "stage_payloads": {
+    "discovery": {},
+    "poc-scorecard": {},
+    "kickoff-brief": {},
+    "rollout-tracker": {},
+    "adoption-monitor": {},
+    "business-review": {}
+  }
+}

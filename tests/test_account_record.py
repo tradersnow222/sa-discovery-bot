@@ -40,6 +40,19 @@ def test_valid_account_record_is_accepted():
     validate_account_record(valid_record())
 
 
+def test_field_engineer_is_optional():
+    record = valid_record()
+    del record["owners"]["field_engineer"]
+    validate_account_record(record)
+
+
+def test_blank_field_engineer_is_rejected():
+    record = valid_record()
+    record["owners"]["field_engineer"] = ""
+    with pytest.raises(jsonschema.ValidationError):
+        validate_account_record(record)
+
+
 def test_invalid_account_record_is_rejected():
     missing_source = valid_record()
     del missing_source["claims"][0]["source_label"]
