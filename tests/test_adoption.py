@@ -11,7 +11,7 @@ from discovery_template.rollout import write_rollout_tracker
 ROOT = Path(__file__).resolve().parents[1]
 MEETING = {
     "ai_deployment_manager": "Willa Brent",
-    "customer_platform_lead": "Otto Lang",
+    "customer_platform_lead": "Nim Quorley",
 }
 
 
