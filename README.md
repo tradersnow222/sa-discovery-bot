@@ -43,4 +43,8 @@ Notes you pass in set the claim source label, which is where the words came from
 
 It never invents a customer answer, never treats a missing field engineer as a gap, and never fills the proof of concept scorecard. That scorecard is field engineer handoff input, not work owned by the post-sale solutions architect. After notes are captured, every checklist item still open is written onto the record as a gap.
 
-Later, and not in this version: POC scorecard, kickoff brief, rollout tracker, adoption monitor, business review, and Jira export.
+## Kickoff brief
+
+The kickoff brief reads the account record and writes the post-sale deployment kickoff onto it. The solutions architect comes from the record. The AI deployment manager and the customer platform lead come from the meeting. Sourced claims stay sourced. Claims labeled "my read" stay labeled "my read". Open discovery gaps are listed and left open. The proof of concept scorecard is not copied and is not owned here.
+
+Later, and not in this version: POC scorecard, rollout tracker, adoption monitor, business review, and Jira export.
