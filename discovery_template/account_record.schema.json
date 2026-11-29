@@ -4,8 +4,9 @@
   "title": "AccountRecord",
   "type": "object",
   "additionalProperties": false,
-  "required": ["identity", "stage", "owners", "claims", "stage_payloads"],
+  "required": ["schema_version", "identity", "stage", "owners", "claims", "stage_payloads"],
   "properties": {
+    "schema_version": { "const": 1 },
     "identity": {
       "type": "object",
       "additionalProperties": false,

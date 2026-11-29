@@ -12,5 +12,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: python3 -m pip install -e ".[dev]"
+      - run: python3 -m pip install ".[dev]"
+      - run: python3 -m pip install --target /tmp/discovery-template --no-deps .
+      - working-directory: /tmp
+        run: PYTHONPATH=/tmp/discovery-template python3 -c "from discovery_template import account_record_schema; account_record_schema()"
       - run: python3 -m pytest

@@ -1,13 +1,12 @@
 import json
-from pathlib import Path
+from importlib.resources import files
 
 import jsonschema
 
-_SCHEMA_PATH = Path(__file__).resolve().parents[1] / "schema" / "account_record.schema.json"
-
 
 def account_record_schema() -> dict:
-    return json.loads(_SCHEMA_PATH.read_text(encoding="utf-8"))
+    text = files("discovery_template").joinpath("account_record.schema.json").read_text(encoding="utf-8")
+    return json.loads(text)
 
 
 def validate_account_record(record: dict) -> None:
