@@ -51,4 +51,8 @@ The kickoff brief reads the account record and writes the post-sale deployment k
 
 The rollout tracker reads the account record and writes rollout items onto it. Each item has an id, a title, and an owner. The owner must be a kickoff attendee: the solutions architect, the AI deployment manager, or the customer platform lead. Items start open. The proof of concept scorecard is left alone. The adoption monitor is not started.
 
-Later, and not in this version: POC scorecard, adoption monitor, business review, and Jira export.
+## Adoption monitor
+
+The adoption monitor reads rollout items on the account record and writes the readings you pass in. Each reading needs the rollout item id, a state of in-use or not-in-use, and a note. Any other state is refused. A missing reading is not filled in. Rollout items are left as they are. The proof of concept scorecard is left alone. The business review is not started.
+
+Later, and not in this version: POC scorecard, business review, and Jira export.
