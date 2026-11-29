@@ -59,4 +59,8 @@ The adoption monitor reads rollout items on the account record and writes the re
 
 The business review reads adoption readings already on the account record and writes them with the summary you pass in. It refuses to run when there are no adoption readings. Other stages are left as they are.
 
-Later, and not in this version: POC scorecard and Jira export.
+## Jira export
+
+The Jira export reads rollout items already on the account record and returns plain issues. Each issue has a summary, an issue type, and a description. It does not call the network, and it does not change the record. It refuses to run when there are no rollout items.
+
+Later, and not in this version: POC scorecard.
