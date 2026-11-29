@@ -1,0 +1,47 @@
+{
+  "account": {
+    "schema_version": 1,
+    "identity": {"id": "kilnwick-depot", "name": "Kilnwick Depot"},
+    "stage": "discovery",
+    "owners": {"solutions_architect": "Idris Pell"},
+    "claims": [],
+    "stage_payloads": {
+      "discovery": {},
+      "poc-scorecard": {},
+      "kickoff-brief": {},
+      "rollout-tracker": {},
+      "adoption-monitor": {},
+      "business-review": {}
+    }
+  },
+  "notes": [
+    {
+      "id": "claim-git-host",
+      "question_id": "git-host",
+      "statement": "The git host is self-hosted and already connected.",
+      "source_label": "discovery-call"
+    },
+    {
+      "id": "read-cloud-agents",
+      "question_id": "cloud-agent-storage",
+      "statement": "I am guessing cloud agents stay off because the git host stays on their network.",
+      "source_label": "my read"
+    }
+  ],
+  "expect": {
+    "sourced_claim_ids": ["claim-git-host"],
+    "my_read_claim_ids": ["read-cloud-agents"],
+    "gap_ids": [
+      "trust-center",
+      "sso",
+      "scim",
+      "org-teams-groups",
+      "mdm-allowed-team-ids",
+      "usage-alerts",
+      "privacy-mode",
+      "model-retention",
+      "analytics",
+      "ai-code-tracking"
+    ]
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "account": {
+    "schema_version": 1,
+    "identity": {"id": "pinetar-gate", "name": "Pinetar Gate"},
+    "stage": "discovery",
+    "owners": {"solutions_architect": "Nell Ostler"},
+    "claims": [],
+    "stage_payloads": {
+      "discovery": {},
+      "poc-scorecard": {},
+      "kickoff-brief": {},
+      "rollout-tracker": {},
+      "adoption-monitor": {},
+      "business-review": {}
+    }
+  },
+  "notes": [
+    {
+      "id": "claim-trust-center",
+      "question_id": "trust-center",
+      "statement": "The trust center packet was reviewed.",
+      "source_label": "discovery-call"
+    },
+    {
+      "id": "claim-sso",
+      "question_id": "sso",
+      "statement": "SSO is complete with the company identity provider.",
+      "source_label": "discovery-call"
+    },
+    {
+      "id": "claim-git-host",
+      "question_id": "git-host",
+      "statement": "The git host is connected.",
+      "source_label": "discovery-call"
+    },
+    {
+      "id": "read-scim",
+      "question_id": "scim",
+      "statement": "I am guessing SCIM can wait.",
+      "source_label": "my read"
+    }
+  ],
+  "expect": {
+    "sourced_claim_ids": ["claim-trust-center", "claim-sso", "claim-git-host"],
+    "my_read_claim_ids": ["read-scim"],
+    "gap_ids": [
+      "org-teams-groups",
+      "mdm-allowed-team-ids",
+      "usage-alerts",
+      "privacy-mode",
+      "cloud-agent-storage",
+      "model-retention",
+      "analytics",
+      "ai-code-tracking"
+    ]
+  }
+}
