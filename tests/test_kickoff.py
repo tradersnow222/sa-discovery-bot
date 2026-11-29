@@ -10,7 +10,7 @@ from discovery_template.workflow import run_discovery
 ROOT = Path(__file__).resolve().parents[1]
 MEETING = {
     "ai_deployment_manager": "Willa Brent",
-    "customer_platform_lead": "Otto Lang",
+    "customer_platform_lead": "Nim Quorley",
 }
 
 
@@ -46,7 +46,7 @@ def test_kickoff_brief_writes_attendees_and_leaves_other_stages():
     assert brief["attendees"] == {
         "solutions_architect": "Quinn Adler",
         "ai_deployment_manager": "Willa Brent",
-        "customer_platform_lead": "Otto Lang",
+        "customer_platform_lead": "Nim Quorley",
     }
     assert [claim["source_label"] for claim in brief["sourced_claims"]] == ["discovery-call"] * 3
     assert all(claim["source_url"].startswith("https://") for claim in brief["sourced_claims"])
@@ -81,4 +81,4 @@ def test_kickoff_requires_both_meeting_roles():
     with pytest.raises(ValueError):
         write_kickoff_brief(record, {"ai_deployment_manager": "Willa Brent"})
     with pytest.raises(ValueError):
-        write_kickoff_brief(record, {"ai_deployment_manager": " ", "customer_platform_lead": "Otto Lang"})
+        write_kickoff_brief(record, {"ai_deployment_manager": " ", "customer_platform_lead": "Nim Quorley"})

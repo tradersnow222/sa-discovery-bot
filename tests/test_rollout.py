@@ -10,7 +10,7 @@ from discovery_template.rollout import write_rollout_tracker
 ROOT = Path(__file__).resolve().parents[1]
 MEETING = {
     "ai_deployment_manager": "Willa Brent",
-    "customer_platform_lead": "Otto Lang",
+    "customer_platform_lead": "Nim Quorley",
 }
 
 
@@ -82,12 +82,12 @@ def test_rollout_requires_attendees_and_real_items():
         write_rollout_tracker(load_sample("harbor-pine.json"), [])
     record = write_kickoff_brief(load_sample("harbor-pine.json"), MEETING)
     with pytest.raises(ValueError):
-        write_rollout_tracker(record, [{"id": " ", "title": "Missing id", "owner": "Otto Lang"}])
+        write_rollout_tracker(record, [{"id": " ", "title": "Missing id", "owner": "Nim Quorley"}])
     with pytest.raises(ValueError):
         write_rollout_tracker(
             record,
             [
-                {"id": "same", "title": "First", "owner": "Otto Lang"},
+                {"id": "same", "title": "First", "owner": "Nim Quorley"},
                 {"id": "same", "title": "Second", "owner": "Quinn Adler"},
             ],
         )
