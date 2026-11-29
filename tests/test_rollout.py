@@ -28,7 +28,6 @@ def test_rollout_tracker_writes_open_items_and_leaves_other_stages():
                 "id": "identity-cutover",
                 "title": "Finish the identity provider cutover",
                 "owner": "Quinn Adler",
-                "status": "done",
             },
             {
                 "id": "admin-walkthrough",
@@ -90,5 +89,17 @@ def test_rollout_requires_attendees_and_real_items():
             [
                 {"id": "same", "title": "First", "owner": "Otto Lang"},
                 {"id": "same", "title": "Second", "owner": "Quinn Adler"},
+            ],
+        )
+    with pytest.raises(ValueError, match="new rollout items start open; status updates come later"):
+        write_rollout_tracker(
+            record,
+            [
+                {
+                    "id": "identity-cutover",
+                    "title": "Finish the identity provider cutover",
+                    "owner": "Quinn Adler",
+                    "status": "done",
+                }
             ],
         )

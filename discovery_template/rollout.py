@@ -23,6 +23,8 @@ def write_rollout_tracker(record: dict, items: list[dict]) -> dict:
             raise ValueError(f"duplicate rollout item: {item_id}")
         if owner not in allowed:
             raise ValueError("rollout item owner must be a kickoff attendee")
+        if "status" in item and item["status"] != "open":
+            raise ValueError("new rollout items start open; status updates come later")
         seen.add(item_id)
         tracked.append({"id": item_id, "title": title, "owner": owner, "status": "open"})
     record["stage"] = "rollout-tracker"
