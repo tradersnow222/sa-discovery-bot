@@ -27,7 +27,8 @@ def test_reference_gives_the_reset_order_and_the_skill_points_at_it():
     row = next(l for l in REFERENCE.read_text(encoding="utf-8").splitlines() if l.startswith("| Clearing the dashboard field"))
     assert row.index("deploy") < row.index("wait for clients") < row.index("then clear the field")
     steps = SKILL.read_text(encoding="utf-8").split("## Steps", 1)[1].split("## ", 1)[0]
-    assert "Do not clear the dashboard field first." in steps
+    assert "The reference gives the order." in steps
+    assert "Do not clear the dashboard field first." not in steps
 
 
 def test_reference_has_a_date_and_every_link_is_registered():

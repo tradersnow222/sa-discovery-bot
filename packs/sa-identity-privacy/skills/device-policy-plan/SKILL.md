@@ -16,7 +16,7 @@ Plan the policies the customer's device management team will push. Product facts
 
 ## Not for
 
-- SSO or SCIM. Use sso-setup-plan (planned) and scim-and-groups-plan (planned).
+- SSO or SCIM. Use sso-setup-plan (planned) and scim-and-groups-plan.
 - Privacy decisions. Use privacy-and-data-review (planned).
 
 ## Inputs
@@ -32,7 +32,7 @@ Plan the policies the customer's device management team will push. Product facts
 2. Decide whether the customer needs an extension allowlist at all. It is optional.
 3. If yes, choose the model from the reference: an approved set with no wildcard, or a few denials next to a wildcard. Read the reference's allowlist rows aloud with the admin before anything is pushed.
 4. Say which layer sets it, the dashboard or the `AllowedExtensions` policy, and read the precedence row.
-5. Write the reset steps before you push anything. The reference gives the order. Do not clear the dashboard field first.
+5. Write the reset steps before you push anything. The reference gives the order.
 6. Pick a small pilot device group and write its size down with the admin (my read).
 
 ## Output
@@ -60,4 +60,4 @@ A plan note that starts with the shared artifact header.
 
 ## Next skill
 
-network-readiness (planned), or agent-governance-plan (planned).
+network-readiness (planned), or agent-governance-plan.
