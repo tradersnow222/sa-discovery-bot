@@ -1,6 +1,6 @@
 ---
 name: escalation-handling
-description: Handles a customer escalation with one severity, one named owner, an update cadence and three draft messages. Use when a customer's rollout is blocked, a sponsor is asking for a fix, or an issue has gone past a normal support reply. Not for a routine question, use objection-handling (planned).
+description: Handles a customer escalation with one severity, one named owner, an update cadence and three draft messages. Use when a customer's rollout is blocked, a sponsor is asking for a fix, or an issue has gone past a normal support reply. Not for a routine question, use the normal support reply or sa-orient.
 metadata:
   maturity: draft
 ---
@@ -16,7 +16,7 @@ Run one escalation from first report to close. Facts live in `references/escalat
 
 ## Not for
 
-- A routine question. Use objection-handling (planned).
+- A routine question. Use the normal support reply, or sa-orient to find the right skill.
 - Planning to win back a slipping account. Use recovery-plan (planned).
 
 ## Inputs

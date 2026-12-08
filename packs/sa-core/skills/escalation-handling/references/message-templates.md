@@ -9,7 +9,7 @@ Subject: Investigating: <short symptom>
 - Symptom: what people see, in their words.
 - Scope: who and what is affected, and who is not.
 - Workaround: what they can do now, or "none yet".
-- Next update time: a clock time and date, even if there is nothing new.
+- Next update time: a clock time, time zone and date, even if there is nothing new.
 
 ## Update
 
@@ -18,7 +18,7 @@ Subject: Update: <short symptom>
 - Symptom: unchanged, or what changed.
 - Scope: unchanged, or what changed.
 - Workaround: the current best one.
-- Next update time: a clock time and date.
+- Next update time: a clock time, time zone and date.
 
 ## Resolved
 

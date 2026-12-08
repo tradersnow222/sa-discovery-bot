@@ -9,7 +9,8 @@ Status: draft
 ## Severity and owner
 
 - Severity is medium, because the warehouse scheduling team cannot start cloud agents as planned (my read).
-- Nim Quorley owns the escalation and does not need to join every technical call [GitLab escalations handbook](https://handbook.gitlab.com/handbook/customer-experience/csm/escalations/).
+- Nim Quorley owns the escalation (my read).
+- The owner is one named person who owns the approach, the communication and the next steps, and does not need to join every technical call [GitLab escalations handbook](https://handbook.gitlab.com/handbook/customer-experience/csm/escalations/).
 - Updates go out weekly, with the next one on 2026-12-15 at 10:00 Pacific (my read).
 
 ## Messages

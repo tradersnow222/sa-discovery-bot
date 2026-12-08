@@ -34,14 +34,21 @@ def test_skill_names_one_owner_and_never_sends():
 
 def test_example_has_one_owner_and_a_next_update_time():
     text = EXAMPLE.read_text(encoding="utf-8")
-    assert text.count(" owns the escalation") == 1
+    assert text.count(" owns the escalation") == 1 and "Nim Quorley owns the escalation (my read)." in text
     assert "next update time:" in text
 
 
 def test_pointers_say_planned_and_references_are_registered_and_labeled():
     skill = SKILL.read_text(encoding="utf-8")
-    assert "recovery-plan (planned)" in skill and "objection-handling (planned)" in skill and "on main" not in skill
+    assert "recovery-plan (planned)" in skill and "objection-handling" not in skill and "on main" not in skill
     reference = REFERENCE.read_text(encoding="utf-8")
     assert "not a rule from the product vendor" in reference
     cited = {u.rstrip(".,;:") for u in URL.findall(reference)}
     assert cited and cited <= register_rows(ROOT).keys()
+
+
+def test_cadence_matches_the_handbook_and_templates_ask_for_a_time_zone():
+    reference = REFERENCE.read_text(encoding="utf-8")
+    assert "Medium is weekly to bi-weekly" in reference and "High is multiple times per week" in reference
+    assert "(narrowed from the handbook's weekly to bi-weekly, my read)" in reference
+    assert "a clock time, time zone and date" in TEMPLATES.read_text(encoding="utf-8")
