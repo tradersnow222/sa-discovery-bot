@@ -22,7 +22,7 @@ The Field Engineer owns the pre-sale proof of concept. This skill receives what 
 ## Inputs
 
 - What the Field Engineer sends: the scorecard result, the success criteria, and open items.
-- The account record. Its `poc-scorecard` payload is read only.
+- The account record, to read the account name and people.
 
 ## Steps
 
