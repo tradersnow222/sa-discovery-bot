@@ -14,8 +14,10 @@ Status: draft
 
 ## Hooks and fail-closed
 
-- The production database hook sets fail-closed, so a crash or timeout blocks the action instead of allowing it [hooks](https://cursor.com/docs/hooks).
-- The hook lives in the project files, because dashboard hooks cannot set fail-closed [hooks](https://cursor.com/docs/hooks).
+- The production database hook sets fail-closed (my read)
+- A hook that crashes or times out lets the action through unless it sets `failClosed: true` [hooks](https://cursor.com/docs/hooks).
+- Dashboard hooks cannot set fail-closed, so the hook goes in device-managed files, which rank above project hooks [hooks](https://cursor.com/docs/hooks).
+- If it had to live in the project, Harbor Pine Supply would also turn on `.cursor` directory protection (my read)
 
 ## MCP and models
 
@@ -23,4 +25,6 @@ Status: draft
 
 ## Isolation
 
-- Agents run with the user's own access, so the finance repo work goes through cloud agents in a separate VM [LLM safety and controls](https://cursor.com/docs/enterprise/llm-safety-and-controls).
+- The finance repo work goes through cloud agents in a separate VM (my read)
+- Agents run with the user's own access, with no boundary between an agent and the user account [LLM safety and controls](https://cursor.com/docs/enterprise/llm-safety-and-controls).
+- Auto-review is the default run mode from version 3.6 [LLM safety and controls](https://cursor.com/docs/enterprise/llm-safety-and-controls).

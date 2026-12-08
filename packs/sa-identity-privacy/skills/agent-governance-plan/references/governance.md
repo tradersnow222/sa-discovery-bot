@@ -30,6 +30,11 @@ Last checked: 2026-12-08. The hooks page covers two surfaces that behave differe
 | Enterprise teams can restrict which websites agents may open in the browser tool, and can protect the project settings folder, from the dashboard. | [LLM safety and controls](https://cursor.com/docs/enterprise/llm-safety-and-controls) |
 | Agents run on the local machine with the user's own access. There is no boundary between an agent and the user account. For stronger isolation, use cloud agents in a separate VM, file permissions, or a dedicated machine. | [LLM safety and controls](https://cursor.com/docs/enterprise/llm-safety-and-controls) |
 
+| In version 3.6 and above, end users choose between Auto-review (the default), Allowlist and Run Everything modes. Enterprise teams can set Run Mode policies in the dashboard. | [LLM safety and controls](https://cursor.com/docs/enterprise/llm-safety-and-controls) |
+| Enterprise-managed hooks are system-wide files placed through device management. They rank above team, project and user hooks. | [hooks](https://cursor.com/docs/hooks) |
+| Project hooks live in `.cursor/hooks.json` and are checked into the repository. | [hooks](https://cursor.com/docs/hooks) |
+| Enterprise teams can turn on `.cursor` directory protection in the dashboard, so agents need approval to modify files in the `.cursor` folder. | [LLM safety and controls](https://cursor.com/docs/enterprise/llm-safety-and-controls) |
+
 ## Model and MCP controls
 
 | Fact | Source |
