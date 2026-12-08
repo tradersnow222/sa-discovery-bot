@@ -4,7 +4,8 @@ Each example is examples/<account-id>/<skill-name>.md. The skill is
 packs/<pack>/skills/<skill-name>/SKILL.md. Its "## Output" section holds a
 fenced markdown template; the "## " headings in that template are the headings
 the example must have, in the same order. Every bullet line in the example is
-a claim and must end with a markdown link or with "(my read)".
+a claim and must end with a markdown link or with "(my read)". So must the
+last cell of every table row below a header row.
 
 Usage: python scripts/check_examples.py [ROOT]
 """
@@ -12,6 +13,7 @@ import re
 import sys
 from pathlib import Path
 
+SEPARATOR = re.compile(r"^\|[\s:|-]+\|$")
 CLAIM_END = re.compile(r"(\]\(https?://[^)\s]+\)|\(my read\))\.?$")
 
 
@@ -40,7 +42,19 @@ def check_example(example_md, skill_md):
     for number, line in enumerate(lines, 1):
         if line.lstrip().startswith("- ") and not CLAIM_END.search(line.rstrip()):
             problems.append(f"line {number}: claim has no link and no (my read) label")
+        if is_table_row(lines, number - 1):
+            last_cell = line.strip().strip("|").split("|")[-1].strip()
+            if not CLAIM_END.search(last_cell):
+                problems.append(f"line {number}: table row has no link and no (my read) label in its last cell")
     return problems
+
+
+def is_table_row(lines, index):
+    line = lines[index].strip()
+    if not line.startswith("|") or SEPARATOR.match(line):
+        return False
+    is_header = index + 1 < len(lines) and SEPARATOR.match(lines[index + 1].strip())
+    return not is_header
 
 
 def check_all(root):
