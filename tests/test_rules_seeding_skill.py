@@ -36,3 +36,19 @@ def test_pointers_say_planned_and_every_reference_link_is_registered():
     assert "pilot-cohort-design (planned)" in SKILL.read_text(encoding="utf-8")
     cited = {u.rstrip(".,;:") for u in URL.findall(REFERENCE.read_text(encoding="utf-8"))}
     assert cited and cited <= register_rows(ROOT).keys()
+
+
+def test_reference_has_the_enforce_toggle_and_the_surface_row():
+    text = REFERENCE.read_text(encoding="utf-8")
+    assert "cannot be disabled in Customize" in text
+    assert "AI guidance should not be your only security control" in text
+    assert "Agents Window a plain `.md` file in `.cursor/rules` is ignored" in text
+    assert "The Terminal UI reads `*.md` files" in text
+    assert "desktop app" not in text
+
+
+def test_skill_asks_the_surface_and_example_names_it():
+    steps = SKILL.read_text(encoding="utf-8").split("## Steps", 1)[1].split("## ", 1)[0]
+    assert "Ask which surface the customer uses" in steps
+    assert "Enforce this rule" in steps
+    assert "Agents Window" in EXAMPLE.read_text(encoding="utf-8")

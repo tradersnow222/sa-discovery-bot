@@ -27,8 +27,8 @@ Give agents the team's conventions in the right place, and keep the rules review
 
 ## Steps
 
-1. Ask the pilot group for the three conventions agents get wrong most often.
-2. Choose where each lives: a team rule for company-wide standards, a project rule or AGENTS.md for one repository.
+1. Ask which surface the customer uses, the Agents Window or the Terminal UI, because they read different rule files. Then ask the pilot group for the three conventions agents get wrong most often.
+2. Choose where each lives: a team rule for company-wide standards, a project rule or AGENTS.md for one repository. The "Enforce this rule" toggle on a team rule means members cannot turn it off, and the model is still not guaranteed to follow it.
 3. Keep project rules in the file type the product reads, and check one loads in the customer's surface before you leave.
 4. Write each rule short and specific, with one example (my read).
 5. Name one owner per repository for changes, and have a second person review a rule change as they would code (my read).

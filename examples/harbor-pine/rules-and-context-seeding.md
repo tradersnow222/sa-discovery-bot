@@ -8,12 +8,14 @@ Status: draft
 
 ## Team rules
 
+- Harbor Pine Supply uses the Agents Window (my read).
 - The pilot group names three conventions agents get wrong, and the first is the order number format (my read).
 - Company-wide standards go in a team rule managed from the dashboard, which needs a Team or Enterprise plan [rules page](https://cursor.com/docs/context/rules).
+- Ticking "Enforce this rule" means members cannot turn it off, but the model is still not guaranteed to comply [rules page](https://cursor.com/docs/context/rules).
 
 ## Project rules
 
-- The warehouse scheduling repository keeps its rules in `.cursor/rules` as `.mdc` files, because a plain `.md` file there is ignored [rules page](https://cursor.com/docs/context/rules).
+- The warehouse scheduling repository keeps its rules in `.cursor/rules` as `.mdc` files, because the Agents Window ignores a plain `.md` file there [rules page](https://cursor.com/docs/context/rules).
 - Willa Brent checks that one rule loads before the first session (my read).
 - Rules guide the model and do not enforce, so the rule about not touching the generated folder is paired with a hook for the final say [LLM safety and controls](https://cursor.com/docs/enterprise/llm-safety-and-controls).
 
