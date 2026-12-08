@@ -66,3 +66,15 @@ def test_example_without_a_skill_fails(tmp_path):
 
 def test_repo_examples_pass():
     assert check_all(ROOT) == []
+
+
+TABLE = GOOD.replace("## Open items", "| KPI | Evidence |\n| --- | --- |\n| Repos connected | [log](https://example.com/log) |\n| Weekly users | estimate |\n\n## Open items")
+
+
+def test_table_row_without_label_fails(tmp_path):
+    problems = check_all(make_repo(tmp_path, TABLE))
+    assert len(problems) == 1 and "line 11: table row has no link" in problems[0]
+
+
+def test_labeled_table_rows_pass(tmp_path):
+    assert check_all(make_repo(tmp_path, TABLE.replace("| estimate |", "| estimate (my read) |"))) == []
