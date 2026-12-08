@@ -4,7 +4,7 @@ Why the template is built the way it is. This is a discovery template I built fo
 
 ## One account record
 
-Every stage reads and writes one JSON account record, checked against `discovery_template/account_record.schema.json`. A stage can only add what the schema allows, so a later stage never has to guess what an earlier one meant. My read: a single validated record is the part that makes the playbooks checkable, so it stays at the center.
+Every stage reads and writes one JSON account record, checked against `discovery_template/account_record.schema.json`. The schema fixes the top-level shape: identity, owners, claims, and one payload slot per stage. Each slot is an open object, so the schema does not check what is inside a payload. The stage writers in code check their own payload before they write it. My read: a single validated record is the part that makes the playbooks checkable, so it stays at the center.
 
 ## Why skills write artifacts
 
