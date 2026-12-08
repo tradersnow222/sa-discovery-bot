@@ -31,7 +31,7 @@ Walk the customer through three decisions and record each one. Product facts liv
 2. Decision `cloud-agent-storage`: will the customer use cloud agents? They are the one feature that stores code. If policy forbids storing code, record that they stay off.
 3. Decision `model-retention`: does the customer approve models that keep data with the provider? Requests to those models fail until an admin approves from the dashboard. The approval covers the whole team.
 4. Ask whether anyone uses their own API keys. Zero data retention does not cover those requests.
-5. Note data residency only if the customer asks. It is US-only and set up by the account team. It adds a 10% uplift on pricing for eligible models, is not supported with bring-your-own-key, and sign-in routes outside the region.
+5. Note data residency only if the customer asks. It is US-only and set up by the account team. It adds a 10% uplift on pricing for eligible models, is not supported with bring-your-own-key, and sign-in routes through the vendor identity provider regardless of region.
 6. Write each decision with who decided it and when. One named person approves all three, so no decision floats between people.
 
 ## Output
