@@ -32,8 +32,9 @@ Write a short plan the customer's identity admin can follow. SSO comes first, be
 3. Name two admins who can still sign in if the identity provider is down (my read: the sources do not describe a break-glass account, so this is a precaution).
 4. Create a small test group in the identity provider and assign it to the Grok Build application before anything is required. Assign users directly or through a direct member group, because nested groups often fail.
 5. Connect the provider, then verify the domain. Once both are active, users on that domain must use SSO. Check the live setting before you promise a mixed pilot on one domain (see "Pages disagree" in the reference).
-6. Repeat the domain steps for each extra domain.
-7. Only after SSO works, move to SCIM.
+6. Tell the admin that new users auto-enroll when they sign in through SSO, so the identity provider assignment decides who joins the team.
+7. Repeat the domain steps for each extra domain.
+8. Only after SSO works, move to SCIM.
 
 ## Output
 
