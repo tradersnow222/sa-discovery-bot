@@ -1,6 +1,6 @@
 ---
 name: privacy-and-data-review
-description: Reviews a customer's three privacy decisions, which are Privacy Mode enforcement, whether to allow cloud agent code storage, and approval of models that keep provider-side data. Use when discovery shows any of those questions open. Not for security questionnaires, use security-questionnaire-response (planned), and not for device policy, use device-policy-plan (planned).
+description: Reviews a customer's three privacy decisions, which are Privacy Mode enforcement, whether to allow cloud agent code storage, and approval of models that keep provider-side data. Use when discovery shows any of those questions open. Not for security questionnaires, use security-questionnaire-response, and not for device policy, use device-policy-plan.
 metadata:
   maturity: draft
 ---
@@ -16,8 +16,8 @@ Walk the customer through three decisions and record each one. Product facts liv
 
 ## Not for
 
-- Answering a vendor security questionnaire. Use security-questionnaire-response (planned).
-- Device management policy. Use device-policy-plan (planned).
+- Answering a vendor security questionnaire. Use security-questionnaire-response.
+- Device management policy. Use device-policy-plan.
 
 ## Inputs
 
@@ -56,8 +56,8 @@ A review note that starts with the shared artifact header.
 
 - Treating a missing answer as a yes. Leave it open.
 - A model that fails for everyone because retention was never approved.
-- Personal accounts on company devices. Point to device-policy-plan (planned).
+- Personal accounts on company devices. Point to device-policy-plan.
 
 ## Next skill
 
-device-policy-plan (planned), or security-questionnaire-response (planned) if a review is waiting.
+device-policy-plan, or security-questionnaire-response if a review is waiting.
