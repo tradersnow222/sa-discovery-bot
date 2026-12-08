@@ -31,6 +31,6 @@ def test_field_report_asks_for_the_case_without_customer_data():
     assert "Do not include customer data" in text
 
 
-def test_field_report_names_no_label_the_repo_lacks():
+def test_field_report_applies_the_field_report_label():
     front = (ROOT / FILES[2]).read_text(encoding="utf-8").split("---", 2)[1]
-    assert "labels:" not in front
+    assert "labels: field-report" in front.splitlines()
