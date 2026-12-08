@@ -7,7 +7,6 @@ Every link cited in a skill's `references/` folder is listed here with the date 
 | https://cursor.com/docs/account/teams/ai-code-tracking-api | 2026-12-08 |
 | https://cursor.com/docs/enterprise | 2026-12-08 |
 | https://cursor.com/docs/enterprise/admin-setup-guide | 2026-12-08 |
+| https://cursor.com/docs/enterprise/compliance-and-monitoring#audit-logs | 2026-12-08 |
 | https://cursor.com/docs/enterprise/opentelemetry-export | 2026-12-08 |
 | https://cursor.com/docs/enterprise/privacy-and-data-governance | 2026-12-08 |
-| https://www.elastic.co/docs/reference/integrations/cursor | 2026-12-08 |
-| https://www.learncursor.dev/learn/cursor-for-teams/enterprise-compliance-monitoring | 2026-12-08 |

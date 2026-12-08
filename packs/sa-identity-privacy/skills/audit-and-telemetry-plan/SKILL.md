@@ -1,6 +1,6 @@
 ---
 name: audit-and-telemetry-plan
-description: Plans how a customer reviews admin changes and streams usage data to their own tools, and what those logs do and do not hold. Use when a security or platform team asks for an audit trail, SIEM feeds, or observability for agent usage. Not for per-person performance metrics, and not for the privacy mode decision, use privacy-and-data-review.
+description: Plans how a customer reviews admin changes and streams usage data to their own tools, and what those logs do and do not hold. Use when a security or platform team asks for an audit trail, SIEM feeds, or observability for agent usage. Not for per-person performance metrics, and not for the privacy mode decision, use privacy-and-data-review (planned).
 metadata:
   maturity: draft
 ---
@@ -16,8 +16,8 @@ Decide what the customer watches, where it lands, and what stays out. Facts live
 
 ## Not for
 
-- Measuring how well individuals work. Use ai-code-measurement, once it is on main.
-- Privacy mode. Use privacy-and-data-review.
+- Measuring how well individuals work. Use ai-code-measurement (planned).
+- Privacy mode. Use privacy-and-data-review (planned).
 
 ## Inputs
 
@@ -29,10 +29,11 @@ Decide what the customer watches, where it lands, and what stays out. Facts live
 
 1. Confirm the plan first. If it is not Enterprise, stop and say so.
 2. Audit logs: name who reviews them, how often, and which events matter most. Changes to privacy mode, team rules, hooks and MCP configuration are the ones auditors ask about (my read).
-3. Note the retention limit for pulling events through the API and that streaming to the customer's storage must be requested.
+3. Say how events reach the customer: the dashboard with CSV export, the Admin API in windows of up to 30 days per query, or streaming to their SIEM or storage. The 30 days is a query window, not retention. Confirm retention with the vendor (my read).
 4. Telemetry: confirm the destination takes OTLP over HTTP with protobuf on a public HTTPS address, and give the network team the current source IP list from the vendor page.
-5. Conversation content stays off. Prompts and responses are exported only after the team opts in and the destination turns it on. Ask the security lead in writing before anyone enables it.
-6. Warn that new metric and log families turn on automatically unless the setting is turned off.
+5. Conversation content stays off. Prompts and responses are exported only after the team opts in and the destination turns it on. Teams on Privacy Mode (Legacy) cannot turn it on at all. Ask the security lead in writing before anyone enables it.
+6. Action Recording is off by default. Say so, and ask before turning it on. Privacy Mode (Legacy) forces it off.
+7. Warn that new metric and log families turn on automatically unless the setting is turned off.
 
 ## Output
 
@@ -48,7 +49,7 @@ A plan note that starts with the shared artifact header.
 
 ## Evidence
 
-- Log facts link the pages in `references/audit-telemetry.md`. Audit log rows come from third-party pages and say so.
+- Log facts link the first-party pages in `references/audit-telemetry.md`.
 - Customer preferences are labeled "(my read)" unless a document backs them.
 
 ## Watch for
@@ -59,4 +60,4 @@ A plan note that starts with the shared artifact header.
 
 ## Next skill
 
-security-questionnaire-response, once it is on main.
+security-questionnaire-response (planned).

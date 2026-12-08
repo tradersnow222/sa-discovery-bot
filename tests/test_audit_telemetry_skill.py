@@ -31,3 +31,27 @@ def test_conversation_content_stays_off_in_the_skill_and_the_example():
 def test_every_reference_link_is_registered():
     cited = {u.rstrip(".,;:") for u in URL.findall(REFERENCE.read_text(encoding="utf-8"))}
     assert cited and cited <= register_rows(ROOT).keys()
+
+
+def test_audit_rows_cite_the_first_party_page_and_say_30_days_is_a_query_window():
+    text = REFERENCE.read_text(encoding="utf-8")
+    assert "https://cursor.com/docs/enterprise/compliance-and-monitoring#audit-logs" in text
+    assert "elastic.co" not in text and "learncursor" not in text and "third-party" not in text.lower()
+    assert "That is a query window, not a retention period." in text
+    assert "Confirm retention with the vendor (my read)." in text
+    skill = SKILL.read_text(encoding="utf-8")
+    assert "query window, not retention" in skill and "cannot wait" not in EXAMPLE.read_text(encoding="utf-8")
+
+
+def test_action_recording_and_privacy_mode_legacy_are_stated_and_cited():
+    text = REFERENCE.read_text(encoding="utf-8")
+    action = next(l for l in text.splitlines() if l.startswith("| Action Recording"))
+    legacy = next(l for l in text.splitlines() if l.startswith("| Teams on Privacy Mode (Legacy)"))
+    assert "off by default" in action and "forces it off" in action
+    assert "cannot turn on the conversation content opt-in" in legacy
+    assert action.endswith("opentelemetry-export) |") and legacy.endswith("opentelemetry-export) |")
+
+
+def test_pointers_say_planned():
+    skill = SKILL.read_text(encoding="utf-8")
+    assert "ai-code-measurement (planned)" in skill and "on main" not in skill

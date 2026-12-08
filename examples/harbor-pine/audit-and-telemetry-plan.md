@@ -8,9 +8,10 @@ Status: draft
 
 ## Audit log review
 
-- Audit logs are an Enterprise feature that records who changed what [enterprise index](https://cursor.com/docs/enterprise).
-- Idris Pell reviews them weekly and watches privacy mode, team rules and hooks first (my read)
-- Events pulled through the API are kept for 30 days, so the review cannot wait a month [Elastic integration](https://www.elastic.co/docs/reference/integrations/cursor).
+- Audit logs are an Enterprise feature that records who changed what [compliance and monitoring](https://cursor.com/docs/enterprise/compliance-and-monitoring#audit-logs).
+- Idris Pell reviews them weekly and watches privacy mode, team rules and hooks first (my read).
+- The Admin API takes a window of up to 30 days per query, which is a query window and not a retention period [compliance and monitoring](https://cursor.com/docs/enterprise/compliance-and-monitoring#audit-logs).
+- Idris Pell confirms retention with the vendor (my read).
 
 ## Streaming destination
 
@@ -19,4 +20,5 @@ Status: draft
 ## Conversation content
 
 - Conversation content stays off. Prompts and responses are not exported unless the team opts in and the destination turns it on [OpenTelemetry export](https://cursor.com/docs/enterprise/opentelemetry-export).
-- Idris Pell signs off in writing before that changes (my read)
+- Action Recording is off by default, and Privacy Mode (Legacy) forces it off [OpenTelemetry export](https://cursor.com/docs/enterprise/opentelemetry-export).
+- Idris Pell signs off in writing before any of this changes (my read).
