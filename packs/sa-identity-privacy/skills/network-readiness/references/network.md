@@ -30,4 +30,4 @@ This table is an excerpt, not the full list. The full allowlist, with every host
 ## Cloud agents
 
 - Cloud agents run on the vendor's infrastructure, not the customer's network. They reach public repos, GitHub Enterprise Cloud, self-hosted GitHub Enterprise Server, GitLab, Bitbucket Cloud and public package registries [network configuration](https://cursor.com/docs/enterprise/network-configuration).
-- They cannot reach resources behind the corporate firewall or private registries with no internet access. Use the desktop app inside the network for those [network configuration](https://cursor.com/docs/enterprise/network-configuration).
+- They cannot reach resources behind the corporate firewall or private registries with no internet access. Use the Agents Window on machines inside the network for those [network configuration](https://cursor.com/docs/enterprise/network-configuration).

@@ -33,7 +33,7 @@ Find proxy and firewall problems before the first users hit them. Hosts and test
 4. Ask for the same exclusions on roaming and off-network profiles.
 5. Run the streaming tests from the vendor page from a machine on the customer network. Record whether output arrives over time or all at once.
 6. If streaming is buffered, ask the admin to disable buffering for those hosts.
-7. Tell the customer what cloud agents cannot reach: anything behind the firewall. Point those teams at the desktop app.
+7. Tell the customer what cloud agents cannot reach: anything behind the firewall. Point those teams at the Agents Window on machines inside the network.
 
 ## Output
 
@@ -61,4 +61,4 @@ A readiness note that starts with the shared artifact header.
 
 ## Next skill
 
-rollout-tracker (planned).
+rollout-tracker.
