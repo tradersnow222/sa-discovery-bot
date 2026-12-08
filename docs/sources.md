@@ -1,0 +1,6 @@
+# Sources
+
+Every link cited in a skill's `references/` folder is listed here with the date it was last checked. `scripts/check_sources.py` compares the two. Add a row when you cite a new link, and update the date when you re-check one.
+
+| Link | Last checked |
+| --- | --- |
