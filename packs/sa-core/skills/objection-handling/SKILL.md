@@ -16,7 +16,7 @@ Turn one objection into one honest response. Facts live in `references/objection
 
 ## Not for
 
-- A formal security questionnaire. Use security-questionnaire-response (planned).
+- A formal security questionnaire. Use security-questionnaire-response.
 - A live incident. Use escalation-handling (planned).
 
 ## Inputs
@@ -30,7 +30,7 @@ Turn one objection into one honest response. Facts live in `references/objection
 2. Say what is behind it in one line, as a guess (my read). Ask them to correct it.
 3. Find the matching row in the reference. If one exists, answer from it and link it.
 4. If no row exists, answer from a docs page you have read, or say so and label it "(my read)". Never invent a feature or a number.
-5. Check the plan tier before promising a control. Several need Enterprise.
+5. Check the plan tier before promising a control. Several need Enterprise, see the row "Several controls need Enterprise" in [the reference](references/objections.md).
 6. Offer the next concrete step with an owner and a date. Hand deep topics to the matching skill.
 7. Log the objection. If it repeats, tell the account team (my read).
 
