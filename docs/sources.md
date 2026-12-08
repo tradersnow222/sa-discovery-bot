@@ -4,3 +4,5 @@ Every link cited in a skill's `references/` folder is listed here with the date 
 
 | Link | Last checked |
 | --- | --- |
+| https://cursor.com/docs/account/teams/sso | 2026-12-08 |
+| https://cursor.com/docs/enterprise/identity-and-access-management | 2026-12-08 |
