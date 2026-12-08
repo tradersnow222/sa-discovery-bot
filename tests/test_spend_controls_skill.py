@@ -1,0 +1,38 @@
+from pathlib import Path
+
+from discovery_template.questions import QUESTIONS_BY_ID
+from scripts.check_examples import check_example
+from scripts.check_skills import check_skill
+from scripts.check_sources import URL, register_rows
+
+ROOT = Path(__file__).resolve().parents[1]
+SKILL = ROOT / "packs" / "sa-rollout" / "skills" / "spend-and-usage-controls" / "SKILL.md"
+REFERENCE = SKILL.parent / "references" / "spend.md"
+EXAMPLE = ROOT / "examples" / "harbor-pine" / "spend-and-usage-controls.md"
+TIERS = ("Teams", "Enterprise")
+
+
+def control_rows():
+    lines = REFERENCE.read_text(encoding="utf-8").splitlines()
+    return [l for l in lines if l.startswith("| ") and not l.startswith(("| Control", "| ---"))]
+
+
+def test_skill_and_example_pass_their_checks():
+    assert check_skill(SKILL) == []
+    assert check_example(EXAMPLE, SKILL) == []
+    assert "usage-alerts" in QUESTIONS_BY_ID
+
+
+def test_every_control_names_its_plan_tier_and_links_its_page():
+    rows = control_rows()
+    assert len(rows) >= 6
+    for row in rows:
+        cells = [c.strip() for c in row.strip("|").split("|")]
+        assert any(t in cells[1] for t in TIERS), cells[0]
+        assert cells[-1].startswith("[") and "](https://" in cells[-1], cells[0]
+
+
+def test_pointers_say_planned_and_every_reference_link_is_registered():
+    assert "ai-code-measurement (planned)" in SKILL.read_text(encoding="utf-8")
+    cited = {u.rstrip(".,;:") for u in URL.findall(REFERENCE.read_text(encoding="utf-8"))}
+    assert len(cited) == 3 and cited <= register_rows(ROOT).keys()

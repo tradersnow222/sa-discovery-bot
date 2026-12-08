@@ -4,9 +4,12 @@ Every link cited in a skill's `references/` folder is listed here with the date 
 
 | Link | Last checked |
 | --- | --- |
+| https://cursor.com/docs/account/enterprise/billing-groups | 2026-12-08 |
 | https://cursor.com/docs/account/teams/ai-code-tracking-api | 2026-12-08 |
 | https://cursor.com/docs/enterprise | 2026-12-08 |
 | https://cursor.com/docs/enterprise/admin-setup-guide | 2026-12-08 |
 | https://cursor.com/docs/enterprise/llm-safety-and-controls | 2026-12-08 |
+| https://cursor.com/docs/enterprise/pooled-usage | 2026-12-08 |
 | https://cursor.com/docs/enterprise/privacy-and-data-governance | 2026-12-08 |
 | https://cursor.com/docs/hooks | 2026-12-08 |
+| https://grok.com/help/account-and-billing/spend-limits | 2026-12-08 |
