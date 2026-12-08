@@ -1,3 +1,3 @@
 # Adoption monitor
 
-This module's steps become the skill adoption-monitor (planned).
+This module's steps are now a skill: [adoption-monitor](../../packs/sa-core/skills/adoption-monitor/SKILL.md).
