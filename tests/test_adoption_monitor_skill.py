@@ -19,3 +19,10 @@ def test_allowed_states_match_the_code():
     state_line = next(line for line in lines if line.startswith("2. Set each state"))
     named = set(re.findall(r"`([a-z-]+)`", state_line))
     assert named == adoption._STATES
+
+
+def test_missing_reading_is_never_filled_in_and_pointers_say_planned():
+    text = SKILL.read_text(encoding="utf-8")
+    assert "A missing reading is never filled in for you." in text
+    assert "business-review (planned)" in text and "recovery-plan (planned)" in text
+    assert "use business-review." not in text and "Use business-review once" not in text

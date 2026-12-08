@@ -1,6 +1,6 @@
 ---
 name: adoption-monitor
-description: Records whether each rollout item is in use, as in-use or not-in-use readings on the account record. Use when rollout items are on the record and you have checked how each one is going. Not for planning items, use rollout-tracker, and not for the customer review, use business-review.
+description: Records whether each rollout item is in use, as in-use or not-in-use readings on the account record. Use when rollout items are on the record and you have checked how each one is going. Not for planning items, use rollout-tracker, and not for the customer review, use business-review (planned).
 metadata:
   maturity: worked-example
 ---
@@ -17,7 +17,7 @@ Write one reading per rollout item you actually checked.
 ## Not for
 
 - Adding or changing rollout items. Use rollout-tracker.
-- Writing the business review. Use business-review once readings exist.
+- Writing the business review. Use business-review (planned) once readings exist.
 
 ## Inputs
 
@@ -62,4 +62,4 @@ The `adoption-monitor` payload on the record, and a short adoption note that sta
 
 ## Next skill
 
-business-review, once there are readings to report. If items are slipping, a recovery plan comes later.
+business-review (planned), once there are readings to report. If items are slipping, use recovery-plan (planned).
