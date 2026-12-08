@@ -10,13 +10,13 @@ Status: draft
 
 - The nine pilot members work in the warehouse scheduling repository (my read).
 - Willa Brent confirms before the session that each person can open it with the product (my read).
-- The session uses the team's own backlog tasks, not a generic demo [technical architect posting](https://job-boards.greenhouse.io/anthropic/jobs/5421566008).
+- The session uses the team's own backlog tasks, not a generic demo (my read).
 
 ## Agenda
 
 - First 20 minutes: a short walk-through of the product in the real repo (my read).
 - Next 60 minutes: each person works one backlog task in the real repo, with the SA circulating (my read).
-- Last 25 minutes: open questions and live problems people bring [technical architect posting](https://job-boards.greenhouse.io/anthropic/jobs/5421566008).
+- Last 25 minutes: open questions and live problems people bring (my read).
 
 ## Train-the-trainer
 
