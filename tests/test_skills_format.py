@@ -49,3 +49,36 @@ def test_nested_references_fail(tmp_path):
 
 def test_repo_skills_pass():
     assert check_all(ROOT / "packs") == []
+
+
+def test_folder_without_skill_md_is_reported(tmp_path):
+    (tmp_path / "pack" / "skills" / "empty-skill").mkdir(parents=True)
+    assert check_all(tmp_path) == [f"{tmp_path / 'pack' / 'skills' / 'empty-skill'}: missing SKILL.md"]
+
+
+def test_frontmatter_messages_are_exact(tmp_path):
+    skill_md = write_skill(tmp_path, "sample-brief")
+    text = skill_md.read_text(encoding="utf-8")
+    skill_md.write_text(
+        text.replace("name: sample-brief", "name: Sample_Brief")
+        .replace("Use when testing.", "For testing.")
+        .replace("maturity: draft", "maturity: beta")
+        .replace("Text.", "Text \u2014 more."),
+        encoding="utf-8",
+    )
+    assert check_skill(skill_md) == [
+        "name must be lowercase words joined by hyphens",
+        "name 'Sample_Brief' does not match folder 'sample-brief'",
+        "description does not say 'Use when'",
+        "metadata.maturity must be draft, worked-example, or field-tested",
+        "contains an em dash",
+    ]
+
+
+def test_missing_frontmatter_and_long_description_messages(tmp_path):
+    skill_md = write_skill(tmp_path, "sample-brief")
+    text = skill_md.read_text(encoding="utf-8")
+    skill_md.write_text(text.replace("Use when testing.", "Use when " + "x" * 1024), encoding="utf-8")
+    assert check_skill(skill_md) == ["description is over 1024 characters"]
+    skill_md.write_text("no frontmatter\n", encoding="utf-8")
+    assert check_skill(skill_md) == ["missing frontmatter"]
