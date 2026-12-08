@@ -7,6 +7,7 @@ with the rows of docs/sources.md. A row is `| <url> | <YYYY-MM-DD> |`.
 With --online it also fetches each registered link and reports any that do
 not answer with a success or redirect status.
 """
+import datetime
 import re
 import sys
 import urllib.error
@@ -25,20 +26,37 @@ def reference_urls(root):
     return urls
 
 
-def register_rows(root):
-    rows = {}
+def read_register(root):
+    rows, unreadable = {}, []
     for line in (Path(root) / "docs" / "sources.md").read_text(encoding="utf-8").splitlines():
-        match = ROW.match(line.strip())
+        line = line.strip()
+        match = ROW.match(line)
         if match:
             rows[match.group(1)] = match.group(2)
-    return rows
+        elif line.startswith("|") and not line.startswith(("| Link", "| ---")):
+            unreadable.append(line)
+    return rows, unreadable
+
+
+def register_rows(root):
+    return read_register(root)[0]
+
+
+def real_date(text):
+    try:
+        datetime.date.fromisoformat(text)
+    except ValueError:
+        return False
+    return bool(DATE.match(text))
 
 
 def check_offline(root):
-    cited, rows = reference_urls(root), register_rows(root)
+    cited = reference_urls(root)
+    rows, unreadable = read_register(root)
     problems = [f"reference link not in the register: {u}" for u in sorted(cited - rows.keys())]
     problems += [f"register link not cited by any reference: {u}" for u in sorted(rows.keys() - cited)]
-    problems += [f"bad last-checked date for {u}: {d}" for u, d in sorted(rows.items()) if not DATE.match(d)]
+    problems += [f"bad last-checked date for {u}: {d}" for u, d in sorted(rows.items()) if not real_date(d)]
+    problems += [f"unreadable register row: {line}" for line in unreadable]
     return problems
 
 
