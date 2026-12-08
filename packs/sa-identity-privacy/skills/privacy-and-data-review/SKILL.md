@@ -1,6 +1,6 @@
 ---
 name: privacy-and-data-review
-description: Reviews a customer's three privacy decisions, which are Privacy Mode enforcement, whether to allow cloud agent code storage, and approval of models that keep provider-side data. Use when discovery shows any of those questions open. Not for security questionnaires, use security-questionnaire-response, and not for device policy, use device-policy-plan.
+description: Reviews a customer's three privacy decisions, which are Privacy Mode enforcement, whether to allow cloud agent code storage, and approval of models that keep provider-side data. Use when discovery shows any of those questions open. Not for security questionnaires, use security-questionnaire-response (planned), and not for device policy, use device-policy-plan (planned).
 metadata:
   maturity: draft
 ---
@@ -16,8 +16,8 @@ Walk the customer through three decisions and record each one. Product facts liv
 
 ## Not for
 
-- Answering a vendor security questionnaire. Use security-questionnaire-response.
-- Device management policy. Use device-policy-plan.
+- Answering a vendor security questionnaire. Use security-questionnaire-response (planned).
+- Device management policy. Use device-policy-plan (planned).
 
 ## Inputs
 
@@ -31,8 +31,8 @@ Walk the customer through three decisions and record each one. Product facts liv
 2. Decision `cloud-agent-storage`: will the customer use cloud agents? They are the one feature that stores code. If policy forbids storing code, record that they stay off.
 3. Decision `model-retention`: does the customer approve models that keep data with the provider? Requests to those models fail until an admin approves from the dashboard. The approval covers the whole team.
 4. Ask whether anyone uses their own API keys. Zero data retention does not cover those requests.
-5. Note data residency only if the customer asks. It is US-only and set up by the account team.
-6. Write each decision with who decided it and when.
+5. Note data residency only if the customer asks. It is US-only and set up by the account team. It adds a 10% uplift on pricing for eligible models, is not supported with bring-your-own-key, and sign-in routes outside the region.
+6. Write each decision with who decided it and when. One named person approves all three, so no decision floats between people.
 
 ## Output
 
@@ -56,8 +56,8 @@ A review note that starts with the shared artifact header.
 
 - Treating a missing answer as a yes. Leave it open.
 - A model that fails for everyone because retention was never approved.
-- Personal accounts on company devices. Point to device-policy-plan.
+- Personal accounts on company devices. Point to device-policy-plan (planned).
 
 ## Next skill
 
-device-policy-plan, or security-questionnaire-response if a review is waiting.
+device-policy-plan (planned), or security-questionnaire-response (planned) if a review is waiting.
