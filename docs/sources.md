@@ -5,6 +5,7 @@ Every link cited in a skill's `references/` folder is listed here with the date 
 | Link | Last checked |
 | --- | --- |
 | https://cursor.com/docs/account/teams/ai-code-tracking-api | 2026-12-08 |
+| https://cursor.com/docs/account/teams/analytics | 2026-12-08 |
 | https://cursor.com/docs/account/teams/scim | 2026-12-08 |
 | https://cursor.com/docs/account/teams/sso | 2026-12-08 |
 | https://cursor.com/docs/enterprise | 2026-12-08 |
@@ -14,3 +15,4 @@ Every link cited in a skill's `references/` folder is listed here with the date 
 | https://cursor.com/docs/enterprise/opentelemetry-export | 2026-12-08 |
 | https://cursor.com/docs/enterprise/privacy-and-data-governance | 2026-12-08 |
 | https://cursor.com/docs/hooks | 2026-12-08 |
+| https://getdx.com/blog/revisiting-the-dx-core-4-in-the-age-of-ai/ | 2026-12-08 |
