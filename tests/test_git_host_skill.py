@@ -30,7 +30,7 @@ def test_order_matches_the_git_host_question():
 
 def test_pointers_to_unbuilt_skills_say_planned():
     text = SKILL.read_text(encoding="utf-8")
-    assert "network-readiness (planned)" in text and "pilot-cohort-design (planned)" in text
+    assert "network-readiness (planned)" not in text and "pilot-cohort-design (planned)" in text
 
 
 def test_every_reference_link_is_registered():

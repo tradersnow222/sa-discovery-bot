@@ -16,7 +16,7 @@ Connect the git host first, then pick repositories. Facts live in `references/gi
 
 ## Not for
 
-- Proxies and firewalls. Use network-readiness (planned).
+- Proxies and firewalls. Use network-readiness.
 - Privacy decisions about code storage. Use privacy-and-data-review (planned).
 
 ## Inputs
