@@ -66,3 +66,7 @@ The Jira export reads rollout items already on the account record and returns pl
 Later, and not in this version:
 
 - The proof of concept scorecard. It stays field engineer handoff input and is not part of this build.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
