@@ -15,16 +15,16 @@ def scanned_files():
     return [f for f in files if f.name not in {"made-up-names.json", Path(__file__).name}]
 
 
-def unknown_names(registry):
+def unknown_names(registry, files=None):
     found = []
-    for path in scanned_files():
+    for path in files if files is not None else scanned_files():
         text = path.read_text(encoding="utf-8")
         people = [value for _, value in PERSON.findall(text)]
         for kind, values in (("people", people), ("companies", COMPANY.findall(text))):
             for value in values:
                 value = value.strip()
                 if value and not PLACEHOLDER.match(value) and value not in registry[kind]:
-                    found.append(f"{path.relative_to(ROOT)}: {value}")
+                    found.append(f"{path.name}: {value}")
     return found
 
 
@@ -33,6 +33,8 @@ def test_every_sample_name_is_in_the_made_up_registry():
     assert unknown_names(registry) == []
 
 
-def test_registry_flags_a_name_it_does_not_know():
-    registry = {"people": [], "companies": []}
-    assert any(line.endswith(": Quinn Adler") for line in unknown_names(registry))
+def test_registry_flags_a_name_it_does_not_know(tmp_path):
+    sample = tmp_path / "sample.json"
+    sample.write_text('{"owner": "Ida Vell", "name": "Tern Mill", "field_engineer": "owner-fe"}')
+    registry = {"people": [], "companies": ["Tern Mill"]}
+    assert unknown_names(registry, [sample]) == ["sample.json: Ida Vell"]
