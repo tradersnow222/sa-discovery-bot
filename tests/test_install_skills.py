@@ -1,3 +1,5 @@
+import pytest
+
 from scripts.install_skills import install, main
 
 
@@ -37,3 +39,10 @@ def test_conflict_aborts_with_nothing_written(tmp_path):
     assert code == 1
     assert sorted(p.name for p in target.iterdir()) == ["beta"]
     assert (target / "beta" / "SKILL.md").read_text() == "local edit\n"
+
+
+def test_missing_packs_folder_exits_with_a_message(tmp_path):
+    with pytest.raises(SystemExit) as exit_info:
+        main(["--source", str(tmp_path), "--target", str(tmp_path / "skills")])
+    assert exit_info.value.code == f"no packs folder at {tmp_path / 'packs'}"
+    assert not (tmp_path / "skills").exists()

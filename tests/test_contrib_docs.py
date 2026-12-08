@@ -29,3 +29,8 @@ def test_field_report_asks_for_the_case_without_customer_data():
     for heading in ("## Inputs", "## Expected", "## Observed", "## Limits"):
         assert heading in text
     assert "Do not include customer data" in text
+
+
+def test_field_report_names_no_label_the_repo_lacks():
+    front = (ROOT / FILES[2]).read_text(encoding="utf-8").split("---", 2)[1]
+    assert "labels:" not in front
