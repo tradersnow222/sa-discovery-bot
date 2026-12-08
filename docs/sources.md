@@ -8,3 +8,4 @@ Every link cited in a skill's `references/` folder is listed here with the date 
 | https://cursor.com/docs/enterprise | 2026-12-08 |
 | https://cursor.com/docs/enterprise/admin-setup-guide | 2026-12-08 |
 | https://cursor.com/docs/enterprise/privacy-and-data-governance | 2026-12-08 |
+| https://job-boards.greenhouse.io/anthropic/jobs/5421566008 | 2026-12-08 |
