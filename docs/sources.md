@@ -5,11 +5,17 @@ Every link cited in a skill's `references/` folder is listed here with the date 
 | Link | Last checked |
 | --- | --- |
 | https://cursor.com/docs/account/teams/ai-code-tracking-api | 2026-12-08 |
+| https://cursor.com/docs/account/teams/scim | 2026-12-08 |
+| https://cursor.com/docs/account/teams/sso | 2026-12-08 |
 | https://cursor.com/docs/cloud-agent | 2026-12-08 |
 | https://cursor.com/docs/cloud-agent/security-network | 2026-12-08 |
 | https://cursor.com/docs/cloud-agent/setup | 2026-12-08 |
 | https://cursor.com/docs/enterprise | 2026-12-08 |
 | https://cursor.com/docs/enterprise/admin-setup-guide | 2026-12-08 |
+| https://cursor.com/docs/enterprise/compliance-and-monitoring#audit-logs | 2026-12-08 |
+| https://cursor.com/docs/enterprise/llm-safety-and-controls | 2026-12-08 |
 | https://cursor.com/docs/enterprise/network-configuration | 2026-12-08 |
+| https://cursor.com/docs/enterprise/opentelemetry-export | 2026-12-08 |
 | https://cursor.com/docs/enterprise/privacy-and-data-governance | 2026-12-08 |
+| https://cursor.com/docs/hooks | 2026-12-08 |
 | https://cursor.com/help/ai-features/cloud-agents.md | 2026-12-08 |
