@@ -25,7 +25,7 @@ The account record and its stage writers live in `discovery_template/`. Install 
 ## What has been tried
 
 - Reading and following the skills by hand.
-- Running the Python stages and their tests on Python 3.12, which is what CI uses, and on 3.13 by hand.
+- Running the Python stages and their tests on Python 3.12, which is what CI uses.
 
 ## What has not been tried
 
