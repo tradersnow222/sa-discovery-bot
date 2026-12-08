@@ -22,6 +22,8 @@ def files_of(folder):
 
 def plan(source, target, packs):
     packs_dir = Path(source) / "packs"
+    if not packs_dir.is_dir():
+        raise SystemExit(f"no packs folder at {packs_dir}")
     chosen = packs or sorted(p.name for p in packs_dir.iterdir() if p.is_dir() and p.name != "_shared")
     pairs = []
     if (packs_dir / "_shared").is_dir():
