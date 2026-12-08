@@ -39,5 +39,15 @@ def test_every_reference_link_is_registered():
 
 def test_pointers_to_unbuilt_skills_say_planned():
     text = SKILL.read_text(encoding="utf-8")
-    assert "escalation-handling (planned)" in text and "agent-governance-plan (planned)" in text
+    assert "escalation-handling (planned)" in text and "agent-governance-plan (planned)" not in text
     assert "on main" not in text
+
+
+def test_q3_wording_and_trust_and_dpa_checks():
+    example = EXAMPLE.read_text(encoding="utf-8")
+    assert "Grok Build stores code only for Cloud Agents, which are optional. A few models retain data with the provider, see Q6." in example
+    skill = SKILL.read_text(encoding="utf-8")
+    assert "before you mark any question an open gap" in skill
+    registered = register_rows(ROOT).keys()
+    assert "https://trust.cursor.com" in registered and "https://cursor.com/terms/dpa" in registered
+    assert "vendor marketing page" in REFERENCE.read_text(encoding="utf-8")
