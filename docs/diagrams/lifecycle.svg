@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 328" role="img" aria-labelledby="t d">
+<title id="t">Account record stages</title>
+<desc id="d">Six stages in order, each writing to one account record: discovery, FE handoff (owned by the Field Engineer, dashed), kickoff, rollout, adoption, business review. The first row runs left to right, then the line drops to the second row, which also runs left to right.</desc>
+<style>text{font-family:"IBM Plex Sans","Source Sans 3",sans-serif;fill:#1c1a17}.m{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:12px;fill:#5c564c}.h{font-family:"Fraunces","Newsreader",serif;font-size:20px}.n{font-size:15px}.f{font-size:12px;fill:#5c564c}.a{fill:#f6f1e7}</style>
+<rect width="540" height="328" fill="#f6f1e7"/>
+<text class="h" x="24" y="36">One account record, six stages</text>
+<rect x="24" y="64" width="148" height="72" rx="8" fill="#0b5c58" stroke="#0b5c58" stroke-width="1"/>
+<text class="n a" x="40" y="96">Discovery</text>
+<text class="m a" x="40" y="120" style="fill:#f6f1e7">discovery</text>
+<path d="M176 100H192" stroke="#5c564c" stroke-width="1" fill="none"/>
+<rect x="196" y="64" width="148" height="72" rx="8" fill="none" stroke="#1c1a17" stroke-width="1" stroke-dasharray="4 4"/>
+<text class="n" x="212" y="96">FE handoff</text>
+<text class="m" x="212" y="120">poc-scorecard</text>
+<path d="M348 100H364" stroke="#5c564c" stroke-width="1" fill="none"/>
+<rect x="368" y="64" width="148" height="72" rx="8" fill="none" stroke="#1c1a17" stroke-width="1"/>
+<text class="n" x="384" y="96">Kickoff</text>
+<text class="m" x="384" y="120">kickoff-brief</text>
+<rect x="24" y="184" width="148" height="72" rx="8" fill="none" stroke="#1c1a17" stroke-width="1"/>
+<text class="n" x="40" y="216">Rollout</text>
+<text class="m" x="40" y="240">rollout-tracker</text>
+<path d="M176 220H192" stroke="#5c564c" stroke-width="1" fill="none"/>
+<rect x="196" y="184" width="148" height="72" rx="8" fill="none" stroke="#1c1a17" stroke-width="1"/>
+<text class="n" x="212" y="216">Adoption</text>
+<text class="m" x="212" y="240">adoption-monitor</text>
+<path d="M348 220H364" stroke="#5c564c" stroke-width="1" fill="none"/>
+<rect x="368" y="184" width="148" height="72" rx="8" fill="none" stroke="#1c1a17" stroke-width="1"/>
+<text class="n" x="384" y="216">Business review</text>
+<text class="m" x="384" y="240">business-review</text>
+<path d="M442 140V160H98V180" stroke="#5c564c" stroke-width="1" fill="none"/>
+<text class="f" x="24" y="288">Dashed: the Field Engineer owns the proof of concept.</text>
+<text class="f" x="24" y="308">The solutions architect receives it as handoff input.</text>
+</svg>
