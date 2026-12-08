@@ -1,6 +1,6 @@
 ---
 name: network-readiness
-description: Checks a customer's network is ready before rollout, covering the host allowlist, TLS inspection exclusions, streaming through proxies, and what cloud agents can reach. Use when a rollout is about to start, or when sign-in or agent streaming stalls behind a proxy or gateway. Not for device policy, use device-policy-plan.
+description: Checks a customer's network is ready before rollout, covering the host allowlist, TLS inspection exclusions, streaming through proxies, and what cloud agents can reach. Use when a rollout is about to start, or when sign-in or agent streaming stalls behind a proxy or gateway. Not for device policy, use device-policy-plan (planned).
 metadata:
   maturity: draft
 ---
@@ -16,8 +16,8 @@ Find proxy and firewall problems before the first users hit them. Hosts and test
 
 ## Not for
 
-- Device policies. Use device-policy-plan.
-- Access to private repos. Use git-host-and-repo-readiness.
+- Device policies. Use device-policy-plan (planned).
+- Access to private repos. Use git-host-and-repo-readiness (planned).
 
 ## Inputs
 
@@ -32,7 +32,7 @@ Find proxy and firewall problems before the first users hit them. Hosts and test
 3. Ask for the hosts to be allowed on port 443, and excluded from TLS inspection and download scanning.
 4. Ask for the same exclusions on roaming and off-network profiles.
 5. Run the streaming tests from the vendor page from a machine on the customer network. Record whether output arrives over time or all at once.
-6. If streaming is buffered, ask the admin to disable buffering for those hosts. The product falls back to HTTP/1.1 on its own, but slower (my read).
+6. If streaming is buffered, ask the admin to disable buffering for those hosts.
 7. Tell the customer what cloud agents cannot reach: anything behind the firewall. Point those teams at the desktop app.
 
 ## Output
@@ -61,4 +61,4 @@ A readiness note that starts with the shared artifact header.
 
 ## Next skill
 
-rollout-tracker, once it is on main.
+rollout-tracker (planned).

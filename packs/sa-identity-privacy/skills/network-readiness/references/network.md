@@ -4,7 +4,9 @@ Last checked: 2026-12-08. The page says documentation is moving to a new host, s
 
 All traffic is HTTPS on port 443 [network configuration](https://cursor.com/docs/enterprise/network-configuration).
 
-## Hosts
+## Hosts (excerpt)
+
+This table is an excerpt, not the full list. The full allowlist, with every host and what it is used for, is on the [network configuration page](https://cursor.com/docs/enterprise/network-configuration).
 
 | Host pattern | Used for | Source |
 | --- | --- | --- |
