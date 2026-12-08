@@ -14,3 +14,6 @@ Every link cited in a skill's `references/` folder is listed here with the date 
 | https://cursor.com/docs/enterprise/opentelemetry-export | 2026-12-08 |
 | https://cursor.com/docs/enterprise/privacy-and-data-governance | 2026-12-08 |
 | https://cursor.com/docs/hooks | 2026-12-08 |
+| https://cursor.com/terms/dpa | 2026-12-08 |
+| https://trust.cursor.com | 2026-12-08 |
+| https://www.contextgate.ai/articles/ai-security-questionnaire-caiq-sig/ | 2026-12-08 |
