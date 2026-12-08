@@ -14,3 +14,4 @@ Every link cited in a skill's `references/` folder is listed here with the date 
 | https://cursor.com/docs/enterprise/opentelemetry-export | 2026-12-08 |
 | https://cursor.com/docs/enterprise/privacy-and-data-governance | 2026-12-08 |
 | https://cursor.com/docs/hooks | 2026-12-08 |
+| https://handbook.gitlab.com/handbook/customer-experience/csm/escalations/ | 2026-12-08 |
