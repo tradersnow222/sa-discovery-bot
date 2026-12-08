@@ -67,6 +67,9 @@ def check_all(packs_dir):
     problems = []
     for skill_md in sorted(Path(packs_dir).glob("*/skills/*/SKILL.md")):
         problems += [f"{skill_md}: {p}" for p in check_skill(skill_md)]
+    for folder in sorted(Path(packs_dir).glob("*/skills/*/")):
+        if folder.is_dir() and not (folder / "SKILL.md").is_file():
+            problems.append(f"{folder}: missing SKILL.md")
     return problems
 
 
