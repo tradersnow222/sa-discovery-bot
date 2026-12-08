@@ -5,3 +5,4 @@ One row per skill. A test fails when a skill folder has no row or a row has no f
 | Skill | Pack | Stage | Maturity |
 | --- | --- | --- | --- |
 | sa-orient | sa-core | any | draft |
+| device-policy-plan | sa-identity-privacy | discovery | draft |
