@@ -18,5 +18,5 @@ Status: draft
 
 ## What the SA carries forward
 
-- Blake Merrow is the solutions architect and takes the account into discovery [record](https://github.com/tradersnow222/sa-discovery-bot/blob/main/samples/cedar-lane.json).
-- The unmet criterion becomes a discovery question, not a scorecard edit (my read)
+- Blake Merrow is the solutions architect and carries the handoff into kickoff [record](https://github.com/tradersnow222/sa-discovery-bot/blob/main/samples/cedar-lane.json).
+- The unmet criterion becomes an open item for kickoff, not a scorecard edit (my read)

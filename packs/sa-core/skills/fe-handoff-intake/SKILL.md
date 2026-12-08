@@ -1,6 +1,6 @@
 ---
 name: fe-handoff-intake
-description: Receives the Field Engineer's pre-sale handoff, which covers scorecard results, success criteria, and open items with owners and dates, and records what the solutions architect takes on. Use when an account moves from pre-sale to post-sale. Not for filling or re-scoring the proof of concept, which the Field Engineer owns, and not for discovery, use account-discovery.
+description: Receives the Field Engineer's pre-sale handoff, which covers scorecard results, success criteria, and open items with owners and dates, and records what the solutions architect takes on. Use when discovery is captured and the account moves from pre-sale to post-sale. Not for filling or re-scoring the proof of concept, which the Field Engineer owns, and not for discovery, use account-discovery.
 metadata:
   maturity: worked-example
 ---
@@ -56,4 +56,4 @@ An intake note that starts with the shared artifact header.
 
 ## Next skill
 
-deployment-kickoff. Discovery runs first, and this handoff is read as an input to it.
+deployment-kickoff. Discovery comes before this stage and kickoff comes after it.

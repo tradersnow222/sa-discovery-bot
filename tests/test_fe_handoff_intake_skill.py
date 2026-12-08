@@ -1,3 +1,4 @@
+import re
 from pathlib import Path
 
 from scripts.check_examples import check_example, output_headings
@@ -21,8 +22,34 @@ def test_every_artifact_is_labeled_fe_handoff():
     assert EXAMPLE.read_text(encoding="utf-8").startswith("# FE handoff intake (FE handoff, not SA work)")
 
 
-def test_nothing_here_writes_the_scorecard_payload():
-    for path in OWN_FILES:
-        text = path.read_text(encoding="utf-8")
-        assert '["poc-scorecard"] =' not in text, path
-        assert "write_poc" not in text, path
+WRITE_PATTERNS = [
+    re.compile(r"""\[["']poc-scorecard["']\]\s*="""),
+    re.compile(r"""\[["']poc-scorecard["']\]\.(update|setdefault)"""),
+    re.compile(r"write_poc"),
+]
+
+
+def scorecard_writes(paths):
+    return [str(p) for p in paths if any(pat.search(p.read_text(encoding="utf-8")) for pat in WRITE_PATTERNS)]
+
+
+def test_nothing_in_packs_writes_the_scorecard_payload():
+    files = [p for p in (ROOT / "packs").rglob("*") if p.is_file()] + OWN_FILES
+    assert scorecard_writes(files) == []
+
+
+def test_the_guard_catches_a_write(tmp_path):
+    bad = tmp_path / "bad.md"
+    bad.write_text('record["stage_payloads"]["poc-scorecard"] = {"score": 3}\n', encoding="utf-8")
+    assert scorecard_writes([bad]) == [str(bad)]
+
+
+def test_no_code_touches_the_scorecard_payload():
+    code = list((ROOT / "discovery_template").glob("*.py")) + list((ROOT / "scripts").glob("*.py"))
+    assert [p.name for p in code if re.search(r"poc[-_]scorecard", p.read_text(encoding="utf-8"))] == []
+
+
+def test_the_doc_puts_the_handoff_between_discovery_and_kickoff():
+    text = (ROOT / "docs" / "fe-handoff.md").read_text(encoding="utf-8")
+    assert "during discovery" not in text
+    assert "own stage" in text
