@@ -19,7 +19,8 @@ def test_skill_and_example_pass_their_checks():
 def test_example_has_a_stop_condition_and_a_dated_review():
     stop = EXAMPLE.read_text(encoding="utf-8").split("## Stop condition", 1)[1]
     assert re.search(r"\bStop the pilot if\b", stop)
-    assert re.search(r"\d{4}-\d{2}-\d{2}", EXAMPLE.read_text(encoding="utf-8"))
+    criteria = EXAMPLE.read_text(encoding="utf-8").split("## Exit criteria", 1)[1].split("\n## ", 1)[0]
+    assert re.search(r"The review is on \d{4}-\d{2}-\d{2}", criteria)
 
 
 def test_skill_writes_criteria_before_the_pilot_starts():

@@ -10,7 +10,7 @@ Status: draft
 
 - Eight volunteers from the warehouse scheduling team join, plus one skeptic (my read).
 - Willa Brent leads the pilot for Harbor Pine Supply (my read).
-- Each person works on the team's own repositories, not a demo [technical architect posting](https://job-boards.greenhouse.io/anthropic/jobs/5421566008).
+- Each person works on the team's own repositories, not a demo (my read).
 
 ## Exit criteria
 
