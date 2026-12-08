@@ -1,3 +1,3 @@
 # POC scorecard
 
-Later phase. This slot is the field engineer handoff, not post-sale solutions architect work.
+This module's steps are now a skill: [fe-handoff-intake](../../packs/sa-core/skills/fe-handoff-intake/SKILL.md).
