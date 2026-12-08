@@ -17,7 +17,7 @@ Plan a session where people do real work in their own repository. Notes live in 
 ## Not for
 
 - Choosing the pilot group. Use pilot-cohort-design (planned).
-- Network or repository access problems. Use network-readiness (planned) or git-host-and-repo-readiness (planned).
+- Network or repository access problems. Use network-readiness or git-host-and-repo-readiness (planned).
 
 ## Inputs
 

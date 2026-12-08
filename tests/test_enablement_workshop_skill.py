@@ -31,6 +31,6 @@ def test_skill_refuses_a_demo_only_session_and_has_a_train_the_trainer_step():
 
 def test_pointers_say_planned_and_every_reference_link_is_registered():
     text = SKILL.read_text(encoding="utf-8")
-    assert "network-readiness (planned)" in text and "on main" not in text
+    assert "network-readiness (planned)" not in text and "pilot-cohort-design (planned)" in text and "on main" not in text
     cited = {u.rstrip(".,;:") for u in URL.findall(REFERENCE.read_text(encoding="utf-8"))}
     assert cited and cited <= register_rows(ROOT).keys()
