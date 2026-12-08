@@ -32,7 +32,7 @@ Turn each thing the customer wants to prevent into the control that can do it. F
 3. Incident: choose an enforcing control, such as a hook, an approval step, or isolation in a cloud agent. A rule alone is never the answer.
 4. For every protective hook, set fail-closed so a crash or timeout blocks the action. Note that dashboard-distributed hooks cannot set it, so protective hooks go through project or device-managed files (my read).
 5. Treat the command allowlist as a convenience, not a boundary.
-6. For MCP servers and models, record what the dashboard offers on the day. The sources do not show an allowlist (my read), so do not promise one.
+6. For MCP servers and models, the enterprise index lists an allowlist for each on the Enterprise plan. Confirm the plan and the dashboard setting before promising either (my read).
 7. State the limit: an agent runs with the user's own access, so isolation needs a cloud agent, a separate VM, or file permissions.
 
 ## Output

@@ -30,6 +30,11 @@ Last checked: 2026-12-08. The hooks page covers two surfaces that behave differe
 | Enterprise teams can restrict which websites agents may open in the browser tool, and can protect the project settings folder, from the dashboard. | [LLM safety and controls](https://cursor.com/docs/enterprise/llm-safety-and-controls) |
 | Agents run on the local machine with the user's own access. There is no boundary between an agent and the user account. For stronger isolation, use cloud agents in a separate VM, file permissions, or a dedicated machine. | [LLM safety and controls](https://cursor.com/docs/enterprise/llm-safety-and-controls) |
 
-## Not found
+## Model and MCP controls
 
-The fetched pages did not describe an MCP server allowlist or a model allowlist. Check the dashboard with the customer before promising either (my read).
+| Fact | Source |
+| --- | --- |
+| The enterprise index lists a model access control (which models members can use) and an MCP allowlist (which MCP servers members can run). Both carry the Enterprise badge. | [enterprise index](https://cursor.com/docs/enterprise) |
+| The index also lists a git repository blocklist, with the Enterprise badge, for repositories the product refuses to index or work in. | [enterprise index](https://cursor.com/docs/enterprise) |
+
+I did not read the pages behind those two entries, so the exact settings are unconfirmed. Check the dashboard with the customer before promising either (my read).

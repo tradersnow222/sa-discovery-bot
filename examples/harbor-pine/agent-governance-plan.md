@@ -19,7 +19,7 @@ Status: draft
 
 ## MCP and models
 
-- The sources do not show an MCP or model allowlist, so Harbor Pine Supply is told to expect none until the dashboard is checked (my read)
+- The enterprise index lists an MCP allowlist and model access control for the Enterprise plan, so Idris Pell's team checks the dashboard before the rollout promises either [enterprise index](https://cursor.com/docs/enterprise).
 
 ## Isolation
 
