@@ -43,4 +43,17 @@ def test_method_rows_are_labeled_as_a_vendor_view_and_pointers_say_planned():
 
 def test_every_reference_link_is_registered():
     cited = {u.rstrip(".,;:") for u in URL.findall(REFERENCE.read_text(encoding="utf-8"))}
-    assert len(cited) == 3 and cited <= register_rows(ROOT).keys()
+    assert cited == {
+        "https://cursor.com/docs/account/teams/analytics",
+        "https://cursor.com/docs/account/teams/ai-code-tracking-api",
+        "https://getdx.com/blog/revisiting-the-dx-core-4-in-the-age-of-ai/",
+    }
+    assert cited <= register_rows(ROOT).keys()
+
+
+def test_leaderboard_is_linked_and_attribution_settings_are_not_a_dashboard_check():
+    text = SKILL.read_text(encoding="utf-8")
+    assert "visible to all users in the team [usage analytics](" in text
+    assert "local attribution settings" not in text
+    assert "filters up to 10 users" in text
+    assert "permission to manage analytics" in REFERENCE.read_text(encoding="utf-8")

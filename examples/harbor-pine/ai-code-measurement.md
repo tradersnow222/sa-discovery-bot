@@ -22,4 +22,5 @@ Status: draft
 - The pilot group is compared with the other warehouse team on the same repositories (my read).
 - Nim Quorley checks that the client version and the code formatter do not distort the share-of-code number [usage analytics](https://cursor.com/docs/account/teams/analytics).
 - Per-commit numbers through the AI code tracking API are only offered if Harbor Pine Supply is on Enterprise [AI code tracking API](https://cursor.com/docs/account/teams/ai-code-tracking-api).
-- Never use these numbers for individual performance review, and the leaderboard is visible to the whole team (my read).
+- The leaderboard is visible to all users in the team [usage analytics](https://cursor.com/docs/account/teams/analytics).
+- Never use these numbers for individual performance review (my read).

@@ -29,12 +29,12 @@ Choose what to measure, in what order, and what the numbers may not be used for.
 ## Steps
 
 1. Write the sponsor's question first, then the date it will be answered (my read).
-2. Adoption first: active users and AI share of committed code, per cohort, from the analytics dashboard. This is the `analytics` question.
-3. Check the dashboard limits with the customer before trusting a number: client version, code formatters, and local attribution settings.
+2. Adoption first: active users and AI share of committed code, per cohort, from the analytics dashboard. The dashboard filters up to 10 users at a time, so use groups and not a user list for a large cohort [usage analytics](https://cursor.com/docs/account/teams/analytics). This is the `analytics` question.
+3. Check the dashboard limits with the customer before trusting a number: the client version and code formatters.
 4. Outcomes second: pick two or three of speed, effectiveness, quality and business impact that the customer already measures (my read). Treat adoption as context for those, not proof.
 5. Compare cohorts, not people. Use the pilot group against a similar group on the same repositories (my read).
 6. Offer the AI code tracking API only to Enterprise customers who want per-commit numbers. It is Alpha, and each record carries an author email, so aggregate before sharing. This is the `ai-code-tracking` question.
-7. Write the rule in the note and tell the sponsor: never use these numbers for individual performance review. Say that the leaderboard is visible to the whole team.
+7. Write the rule in the note and tell the sponsor: never use these numbers for individual performance review. Say that the leaderboard is visible to all users in the team [usage analytics](https://cursor.com/docs/account/teams/analytics).
 
 ## Output
 
