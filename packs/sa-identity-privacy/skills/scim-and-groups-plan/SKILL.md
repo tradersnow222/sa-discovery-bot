@@ -1,6 +1,6 @@
 ---
 name: scim-and-groups-plan
-description: Plans SCIM provisioning and directory group mapping, with a joiner and leaver test. Use when SSO is verified and the customer wants automatic user and group management. Not for setting up SSO itself, use sso-setup-plan, and not for spend limits, use spend-and-usage-controls.
+description: Plans SCIM provisioning and directory group mapping, with a joiner and leaver test. Use when SSO is verified and the customer wants automatic user and group management. Not for setting up SSO itself, use sso-setup-plan (planned), and not for spend limits, use spend-and-usage-controls (planned).
 metadata:
   maturity: draft
 ---
@@ -16,8 +16,8 @@ SCIM depends on SSO. Do not start this until SSO works. Product facts live in `r
 
 ## Not for
 
-- SSO setup. Use sso-setup-plan first.
-- Per-group spend limits. Use spend-and-usage-controls.
+- SSO setup. Use sso-setup-plan (planned) first.
+- Per-group spend limits. Use spend-and-usage-controls (planned).
 
 ## Inputs
 
@@ -32,8 +32,8 @@ SCIM depends on SSO. Do not start this until SSO works. Product facts live in `r
 3. List the groups to sync and who owns each in the identity provider.
 4. Plan the cleanup of people who joined before SCIM. They are not removed automatically.
 5. Turn on user provisioning and, separately, push group provisioning.
-6. Run the joiner and leaver test before the full rollout: assign a test user, confirm access after first sign-in, unassign the user, and confirm access ends.
-7. Remember that roles are set in the product, not from the directory, unless a group is mapped to a team with a role.
+6. Run the joiner and leaver test before the full rollout: assign a test user, confirm access after first sign-in, then unassign the user. A leaver test checks both the SCIM application assignment and the SSO application assignment. SCIM removes the user from the team. Sign-in is blocked by the SSO assignment.
+7. Remember that roles are set in the product, not from the directory, unless a group is mapped to a team with a role. Once a group is mapped with a role, sync manages roles on that team and admins can no longer change them in the dashboard.
 
 ## Output
 
@@ -63,4 +63,4 @@ The leaver test is a row in the test table with the columns Test, Steps, Expecte
 
 ## Next skill
 
-privacy-and-data-review, or device-policy-plan. Both come after identity is in place.
+privacy-and-data-review (planned), or device-policy-plan (planned). Both come after identity is in place.
