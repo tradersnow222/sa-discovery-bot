@@ -28,11 +28,11 @@ Choose which spend controls a customer needs and confirm each is on their plan. 
 ## Steps
 
 1. Confirm the plan tier first. Several controls need Enterprise, so say which ones the customer actually has.
-2. Alerts: set them from the dashboard for the team and, where available, for members. Alerts notify and do not block.
-3. Limits: set a team limit. On Enterprise, decide whether any member or group overrides are needed, and remember a change to the team limit does not move existing overrides.
+2. Alerts: set them from the dashboard for the team and, where available, for members. They are available on legacy Teams plans and to Teams admins on The X Subscription, not on individual plans. Alerts notify and do not block.
+3. Limits: set a team limit, and tell the customer enforcement is not instant, so usage can briefly go over and the limit is not a hard cap. On Enterprise, decide whether any member or group overrides are needed, and remember a change to the team limit does not move existing overrides.
 4. Turn on Only Admins Can Edit Usage Settings where it exists, so members cannot change the limit.
 5. Decide on Dynamic Spend Limits if headcount changes often.
-6. If the customer is on Enterprise and wants one budget, discuss pooled usage and what it changes.
+6. If the customer is on Enterprise and wants one budget, discuss pooled usage and what it changes. On pooled accounts, member limits and member-level alerts apply to total usage, not just on-demand.
 7. For chargebacks, set up billing groups and say that each member is in one group at a time.
 8. Write each control with its plan tier and its owner.
 

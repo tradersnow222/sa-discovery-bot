@@ -35,4 +35,20 @@ def test_every_control_names_its_plan_tier_and_links_its_page():
 def test_pointers_say_planned_and_every_reference_link_is_registered():
     assert "ai-code-measurement (planned)" in SKILL.read_text(encoding="utf-8")
     cited = {u.rstrip(".,;:") for u in URL.findall(REFERENCE.read_text(encoding="utf-8"))}
-    assert len(cited) == 3 and cited <= register_rows(ROOT).keys()
+    assert cited == {
+        "https://grok.com/help/account-and-billing/spend-limits",
+        "https://grok.com/help/account-and-billing/spend-alerts",
+        "https://cursor.com/docs/enterprise/pooled-usage",
+        "https://cursor.com/docs/account/enterprise/billing-groups",
+    }
+    assert cited <= register_rows(ROOT).keys()
+
+
+def test_alert_tiers_enforcement_and_pooled_totals_are_recorded():
+    reference = REFERENCE.read_text(encoding="utf-8")
+    assert "Legacy Teams plans" in reference and "Teams admins on The X Subscription" in reference
+    assert "Enforcement is not instant" in reference and "not a hard cap" in reference
+    assert "apply to total usage, not just on-demand" in reference
+    skill = SKILL.read_text(encoding="utf-8")
+    assert "not a hard cap" in skill and "apply to total usage" in skill
+    assert "search result" not in reference

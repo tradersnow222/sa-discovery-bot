@@ -16,4 +16,5 @@ Every link cited in a skill's `references/` folder is listed here with the date 
 | https://cursor.com/docs/enterprise/pooled-usage | 2026-12-08 |
 | https://cursor.com/docs/enterprise/privacy-and-data-governance | 2026-12-08 |
 | https://cursor.com/docs/hooks | 2026-12-08 |
+| https://grok.com/help/account-and-billing/spend-alerts | 2026-12-08 |
 | https://grok.com/help/account-and-billing/spend-limits | 2026-12-08 |
