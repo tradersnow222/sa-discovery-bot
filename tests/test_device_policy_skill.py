@@ -23,10 +23,11 @@ def test_reference_states_that_any_allowlist_entry_blocks_everything_not_listed(
     assert "no implicit allow-all" in text
 
 
-def test_skill_gives_the_reset_order():
+def test_reference_gives_the_reset_order_and_the_skill_points_at_it():
+    row = next(l for l in REFERENCE.read_text(encoding="utf-8").splitlines() if l.startswith("| Clearing the dashboard field"))
+    assert row.index("deploy") < row.index("wait for clients") < row.index("then clear the field")
     steps = SKILL.read_text(encoding="utf-8").split("## Steps", 1)[1].split("## ", 1)[0]
-    reset = steps[steps.index("5. Write the reset steps"):]
-    assert reset.index("push the wildcard set to true") < reset.index("only then clear the field")
+    assert "Do not clear the dashboard field first." in steps
 
 
 def test_reference_has_a_date_and_every_link_is_registered():
@@ -34,3 +35,20 @@ def test_reference_has_a_date_and_every_link_is_registered():
     assert "Last checked: 2026-12-08" in text
     cited = {u.rstrip(".,;:") for u in URL.findall(text)}
     assert cited and cited <= register_rows(ROOT).keys()
+
+
+def test_skill_steps_restate_no_product_fact_and_name_the_policies():
+    text = SKILL.read_text(encoding="utf-8")
+    steps = text.split("## Steps", 1)[1].split("## ", 1)[0]
+    assert "AllowedTeamId" in steps and "AllowedExtensions" in steps
+    assert "blocks everything" not in steps and "logged out" not in steps
+    reference = REFERENCE.read_text(encoding="utf-8")
+    assert "`AllowedTeamId`" in reference and "`AllowedExtensions`" in reference
+    assert reference.count("overrides") == 2
+
+
+def test_example_keeps_the_vendor_link_off_customer_facts():
+    lines = [l for l in EXAMPLE.read_text(encoding="utf-8").splitlines() if l.startswith("- ")]
+    customer = [l for l in lines if "Harbor Pine" in l or "Nim Quorley" in l or "Quinn Adler" in l]
+    assert customer and all(l.endswith("(my read)") for l in customer)
+    assert "five devices" not in EXAMPLE.read_text(encoding="utf-8")
