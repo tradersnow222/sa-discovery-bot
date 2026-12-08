@@ -63,8 +63,20 @@ def check_skill(skill_md):
     return problems
 
 
+def check_shared(shared_md):
+    lines = Path(shared_md).read_text(encoding="utf-8").splitlines()
+    problems = []
+    if not lines or not lines[0].startswith("# "):
+        problems.append("must start with a '# ' title")
+    if any("\u2014" in line for line in lines):
+        problems.append("contains an em dash")
+    return problems
+
+
 def check_all(packs_dir):
     problems = []
+    for shared_md in sorted(Path(packs_dir).glob("_shared/*.md")):
+        problems += [f"{shared_md}: {p}" for p in check_shared(shared_md)]
     for skill_md in sorted(Path(packs_dir).glob("*/skills/*/SKILL.md")):
         problems += [f"{skill_md}: {p}" for p in check_skill(skill_md)]
     return problems
