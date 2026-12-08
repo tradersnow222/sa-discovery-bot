@@ -2,6 +2,7 @@
 name: Field report
 about: A skill or stage gave the wrong answer
 title: "Field report: "
+labels: field-report
 ---
 
 Do not include customer data. Use made-up names if you need an example.
