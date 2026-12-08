@@ -28,12 +28,13 @@ Connect the git host first, then pick repositories. Facts live in `references/gi
 ## Steps
 
 1. Connect the git host. An account admin does this before anyone starts a cloud agent from a repository.
-2. Confirm the customer's platform is on the list in the reference. If it is self-hosted, check reach with the network team first.
+2. Confirm the customer's platform is on the list in the reference. If it is self-hosted, the network page contradicts itself on on-premises GitHub Enterprise Server, so do not promise reach. Ask the network team whether private connectivity (AWS PrivateLink or Cloudflare Tunnel, Enterprise) is in place (my read).
 3. Decide the access scope: only the repositories chosen for the first group, not the whole organization (my read).
 4. Pick the first repositories. Prefer active repos with a clear owner and a working test run (my read).
-5. Note that cloud agent commits are authored as the agent, so review rules should match the agent's author identity.
+5. Note that cloud agent commits are authored as the agent, so a review rule that checks the author needs to expect the agent's identity (my read).
 6. Check whether the repositories carry hooks in `.cursor/hooks.json`, because cloud agents run them.
-7. Only then tell the pilot group they can start cloud agents.
+7. If the team shares plugins from a marketplace imported from GitLab, Bitbucket or Azure DevOps, say they will not be installed in cloud agents.
+8. Only then tell the pilot group they can start cloud agents.
 
 ## Output
 

@@ -36,3 +36,16 @@ def test_pointers_to_unbuilt_skills_say_planned():
 def test_every_reference_link_is_registered():
     cited = {u.rstrip(".,;:") for u in URL.findall(REFERENCE.read_text(encoding="utf-8"))}
     assert cited and cited <= register_rows(ROOT).keys()
+
+
+def test_reference_notes_the_contradiction_private_connectivity_and_plugins():
+    text = REFERENCE.read_text(encoding="utf-8")
+    assert "contradicts itself on on-premises GitHub Enterprise Server" in text
+    assert "AWS PrivateLink and Cloudflare Tunnel" in text
+    assert "GitLab, Bitbucket or Azure DevOps are not installed in cloud agents" in text
+    assert "https://cursor.com/docs/cloud-agent/setup" in text
+
+
+def test_network_team_step_is_labeled_my_read():
+    line = next(l for l in steps().splitlines() if l.startswith("2. "))
+    assert line.rstrip().endswith("(my read).")

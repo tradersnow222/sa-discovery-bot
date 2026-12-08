@@ -14,9 +14,9 @@ Status: draft
 ## Repository scope
 
 - Only the two pilot repositories are connected for the first group (my read).
-- Setup selects one or more repositories, so the scope stays small [Cloud Agents help](https://cursor.com/help/ai-features/cloud-agents.md).
+- Setup selects one or more repositories, so the scope stays small [cloud agent setup](https://cursor.com/docs/cloud-agent/setup).
 
 ## First repositories
 
 - The warehouse scheduling repo and the order intake repo go first, because each has an owner and a working test run (my read).
-- Cloud agent commits are authored as the agent, so Harbor Pine Supply's review rule matches that author identity [Cloud Agents help](https://cursor.com/help/ai-features/cloud-agents.md).
+- Cloud agent commits are authored as the agent, so Harbor Pine Supply's review rule matches that author identity [cloud agent secrets and network](https://cursor.com/docs/cloud-agent/security-network).
