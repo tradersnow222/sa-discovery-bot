@@ -61,4 +61,4 @@ A plan note that starts with the shared artifact header.
 
 ## Next skill
 
-scim-and-groups-plan, once SSO is verified.
+scim-and-groups-plan (planned), after SSO is verified.
