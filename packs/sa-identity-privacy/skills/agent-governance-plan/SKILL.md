@@ -61,4 +61,4 @@ A plan note that starts with the shared artifact header.
 
 ## Next skill
 
-audit-and-telemetry-plan (planned).
+audit-and-telemetry-plan.

@@ -60,4 +60,4 @@ A plan note that starts with the shared artifact header.
 
 ## Next skill
 
-security-questionnaire-response (planned).
+security-questionnaire-response.
