@@ -17,7 +17,7 @@ Write down who is in, how they will know it worked, and what would stop it, befo
 ## Not for
 
 - Running the training session. Use enablement-workshop (planned).
-- Measuring adoption after launch. Use adoption-monitor (planned).
+- Measuring adoption after launch. Use adoption-monitor.
 
 ## Inputs
 
@@ -60,4 +60,4 @@ A pilot design note that starts with the shared artifact header.
 
 ## Next skill
 
-enablement-workshop (planned), then adoption-monitor (planned).
+enablement-workshop (planned), then adoption-monitor.
