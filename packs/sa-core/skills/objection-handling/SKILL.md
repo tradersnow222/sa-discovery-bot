@@ -17,7 +17,7 @@ Turn one objection into one honest response. Facts live in `references/objection
 ## Not for
 
 - A formal security questionnaire. Use security-questionnaire-response.
-- A live incident. Use escalation-handling (planned).
+- A live incident. Use escalation-handling.
 
 ## Inputs
 
@@ -59,4 +59,4 @@ An objection log that starts with the shared artifact header.
 
 ## Next skill
 
-escalation-handling (planned).
+escalation-handling.

@@ -37,7 +37,7 @@ def test_skill_refuses_to_invent_and_checks_the_plan_tier():
 
 def test_pointers_say_planned_and_every_reference_link_is_registered():
     text = SKILL.read_text(encoding="utf-8")
-    assert "escalation-handling (planned)" in text and "security-questionnaire-response (planned)" not in text
+    assert "escalation-handling (planned)" not in text and "security-questionnaire-response (planned)" not in text
     assert "on main" not in text
     cited = {u.rstrip(".,;:") for u in URL.findall(REFERENCE.read_text(encoding="utf-8"))}
     assert cited and cited <= register_rows(ROOT).keys()
