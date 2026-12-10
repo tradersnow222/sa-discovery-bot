@@ -63,4 +63,4 @@ The leaver test is a row in the test table with the columns Test, Steps, Expecte
 
 ## Next skill
 
-privacy-and-data-review (planned), or device-policy-plan. Both come after identity is in place.
+privacy-and-data-review, or device-policy-plan. Both come after identity is in place.
