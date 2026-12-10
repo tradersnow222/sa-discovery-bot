@@ -1,6 +1,6 @@
 ---
 name: device-policy-plan
-description: Plans the device management policies for a customer, covering allowed team IDs, the extension allowlist, and how to reset an allowlist. Use when discovery shows company devices are managed or the customer wants to stop personal account sign-in. Not for identity provider setup, use sso-setup-plan (planned), and not for data decisions, use privacy-and-data-review.
+description: Plans the device management policies for a customer, covering allowed team IDs, the extension allowlist, and how to reset an allowlist. Use when discovery shows company devices are managed or the customer wants to stop personal account sign-in. Not for identity provider setup, use sso-setup-plan, and not for data decisions, use privacy-and-data-review.
 metadata:
   maturity: draft
 ---
@@ -16,7 +16,7 @@ Plan the policies the customer's device management team will push. Product facts
 
 ## Not for
 
-- SSO or SCIM. Use sso-setup-plan (planned) and scim-and-groups-plan.
+- SSO or SCIM. Use sso-setup-plan and scim-and-groups-plan.
 - Privacy decisions. Use privacy-and-data-review.
 
 ## Inputs
