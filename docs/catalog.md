@@ -30,3 +30,4 @@ One row per skill. A test fails when a skill folder has no row or a row has no f
 | security-questionnaire-response | sa-identity-privacy | kickoff-brief | draft |
 | spend-and-usage-controls | sa-rollout | rollout-tracker | draft |
 | sso-setup-plan | sa-identity-privacy | discovery | draft |
+| successor-handoff-pack | sa-core | any | draft |
