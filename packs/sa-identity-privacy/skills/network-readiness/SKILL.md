@@ -17,7 +17,7 @@ Find proxy and firewall problems before the first users hit them. Hosts and test
 ## Not for
 
 - Device policies. Use device-policy-plan.
-- Access to private repos. Use git-host-and-repo-readiness (planned).
+- Access to private repos. Use git-host-and-repo-readiness.
 
 ## Inputs
 

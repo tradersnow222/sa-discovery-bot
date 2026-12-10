@@ -22,7 +22,7 @@ Write down who is in, how they will know it worked, and what would stop it, befo
 ## Inputs
 
 - The account record, with kickoff done.
-- The first repositories, from git-host-and-repo-readiness (planned).
+- The first repositories, from git-host-and-repo-readiness.
 - The sponsor and the people who volunteered.
 
 ## Steps
