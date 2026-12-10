@@ -38,7 +38,7 @@ def test_skill_ends_with_a_re_reading_and_refuses_guessed_risk():
     assert "Do not guess" in text
 
 
-def test_pointers_say_planned_and_references_are_registered():
+def test_expansion_plan_pointer_stays_planned_and_references_are_registered():
     skill = SKILL.read_text(encoding="utf-8")
     assert "expansion-plan (planned)" in skill
     assert "escalation-handling (planned)" not in skill

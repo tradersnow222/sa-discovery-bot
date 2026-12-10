@@ -29,7 +29,7 @@ def test_skill_writes_criteria_before_the_pilot_starts():
     assert steps.index("exit criteria") < steps.index("stop condition")
 
 
-def test_pointers_say_planned_and_every_reference_link_is_registered():
+def test_pointers_name_existing_skills_plainly_and_every_reference_link_is_registered():
     text = SKILL.read_text(encoding="utf-8")
     assert "enablement-workshop (planned)" not in text and "adoption-monitor (planned)" not in text and "on main" not in text
     cited = {u.rstrip(".,;:") for u in URL.findall(REFERENCE.read_text(encoding="utf-8"))}

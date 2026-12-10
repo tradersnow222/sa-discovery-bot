@@ -29,7 +29,7 @@ def test_skill_refuses_a_demo_only_session_and_has_a_train_the_trainer_step():
     assert "Train-the-trainer variant" in steps
 
 
-def test_pointers_say_planned_and_every_reference_link_is_registered():
+def test_pointers_name_existing_skills_plainly_and_every_reference_link_is_registered():
     text = SKILL.read_text(encoding="utf-8")
     assert "network-readiness (planned)" not in text and "pilot-cohort-design (planned)" not in text and "on main" not in text
     assert "git-host-and-repo-readiness (planned)" not in text

@@ -32,7 +32,7 @@ def test_every_control_names_its_plan_tier_and_links_its_page():
         assert cells[-1].startswith("[") and "](https://" in cells[-1], cells[0]
 
 
-def test_pointers_say_planned_and_every_reference_link_is_registered():
+def test_pointers_name_existing_skills_plainly_and_every_reference_link_is_registered():
     assert "ai-code-measurement (planned)" not in SKILL.read_text(encoding="utf-8")
     cited = {u.rstrip(".,;:") for u in URL.findall(REFERENCE.read_text(encoding="utf-8"))}
     assert cited == {
