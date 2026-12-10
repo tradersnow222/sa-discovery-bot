@@ -17,4 +17,4 @@ Status: draft
 
 ## Next skill
 
-- Move to business-review (planned) with these two readings (my read)
+- Move to business-review with these two readings (my read)

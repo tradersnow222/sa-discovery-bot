@@ -61,4 +61,4 @@ A measurement plan that starts with the shared artifact header.
 
 ## Next skill
 
-business-review (planned).
+business-review.
