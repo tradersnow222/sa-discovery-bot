@@ -15,8 +15,8 @@ Status: draft
 
 - Willa Brent owns the plan for Harbor Pine Supply (my read).
 - Week one, by 2026-12-15: Willa Brent asks the nine pilot members why they have not opened the repositories (my read).
-- Weeks two and three, by 2027-01-05: one fix per confirmed cause, for example a short working session on the scheduling repository (my read).
-- Week four, by 2027-01-08: take a new adoption reading for `pick-pilot-repos` and compare it with the trigger (my read).
+- Weeks two and three, by 2026-12-29: one fix per confirmed cause, for example a short working session on the scheduling repository (my read).
+- Week four, by 2027-01-05: take a new adoption reading for `pick-pilot-repos` and compare it with the trigger. Close the plan by 2027-01-07, day 30 (my read).
 
 ## Competitive risk
 

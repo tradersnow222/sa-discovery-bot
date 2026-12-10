@@ -62,4 +62,4 @@ The `adoption-monitor` payload on the record, and a short adoption note that sta
 
 ## Next skill
 
-business-review (planned), once there are readings to report. If items are slipping, use recovery-plan (planned).
+business-review (planned), once there are readings to report. If items are slipping, use recovery-plan.
