@@ -29,7 +29,7 @@ Choose which spend controls a customer needs and confirm each is on their plan. 
 
 1. Confirm the plan tier first. Several controls need Enterprise, so say which ones the customer actually has.
 2. Alerts: set them from the dashboard for the team and, where available, for members. They are available on legacy Teams plans and to Teams admins on The X Subscription, not on individual plans. Alerts notify and do not block.
-3. Limits: set a team limit, and tell the customer enforcement is not instant, so usage can briefly go over and the limit is not a hard cap. On Enterprise, decide whether any member or group overrides are needed, and remember a change to the team limit does not move existing overrides.
+3. Limits: set a team limit. On a legacy Teams plan, tell the customer that when the team limit is reached, all members consuming on-demand usage lose access to AI features. Tell the customer enforcement is not instant, so usage can briefly go over and the limit is not a hard cap. On Enterprise, decide whether any member or group overrides are needed, and remember a change to the team limit does not move existing overrides.
 4. Turn on Only Admins Can Edit Usage Settings where it exists, so members cannot change the limit.
 5. Decide on Dynamic Spend Limits if headcount changes often.
 6. If the customer is on Enterprise and wants one budget, discuss pooled usage and what it changes. On pooled accounts, member limits and member-level alerts apply to total usage, not just on-demand.
