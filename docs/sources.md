@@ -4,10 +4,15 @@ Every link cited in a skill's `references/` folder is listed here with the date 
 
 | Link | Last checked |
 | --- | --- |
+| https://cursor.com/docs/account/enterprise/billing-groups | 2026-12-08 |
 | https://cursor.com/docs/account/teams/ai-code-tracking-api | 2026-12-08 |
 | https://cursor.com/docs/account/teams/analytics | 2026-12-08 |
 | https://cursor.com/docs/account/teams/scim | 2026-12-08 |
 | https://cursor.com/docs/account/teams/sso | 2026-12-08 |
+| https://cursor.com/docs/cloud-agent | 2026-12-08 |
+| https://cursor.com/docs/cloud-agent/security-network | 2026-12-08 |
+| https://cursor.com/docs/cloud-agent/setup | 2026-12-08 |
+| https://cursor.com/docs/context/rules | 2026-12-08 |
 | https://cursor.com/docs/enterprise | 2026-12-08 |
 | https://cursor.com/docs/enterprise/admin-setup-guide | 2026-12-08 |
 | https://cursor.com/docs/enterprise/compliance-and-monitoring#audit-logs | 2026-12-08 |
@@ -18,7 +23,12 @@ Every link cited in a skill's `references/` folder is listed here with the date 
 | https://cursor.com/docs/enterprise/pooled-usage | 2026-12-08 |
 | https://cursor.com/docs/enterprise/privacy-and-data-governance | 2026-12-08 |
 | https://cursor.com/docs/hooks | 2026-12-08 |
+| https://cursor.com/help/ai-features/cloud-agents.md | 2026-12-08 |
 | https://cursor.com/terms/dpa | 2026-12-08 |
+| https://getdx.com/blog/revisiting-the-dx-core-4-in-the-age-of-ai/ | 2026-12-08 |
 | https://grok.com/help/account-and-billing/spend-alerts | 2026-12-08 |
+| https://grok.com/help/account-and-billing/spend-limits | 2026-12-08 |
+| https://handbook.gitlab.com/handbook/customer-experience/csm/escalations/ | 2026-12-08 |
+| https://job-boards.greenhouse.io/anthropic/jobs/5421566008 | 2026-12-08 |
 | https://trust.cursor.com | 2026-12-08 |
 | https://www.contextgate.ai/articles/ai-security-questionnaire-caiq-sig/ | 2026-12-08 |

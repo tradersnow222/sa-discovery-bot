@@ -6,7 +6,7 @@ The sample accounts are made-up companies with made-up people. They live in samp
 
 ## Skills
 
-The stage steps are loadable skills. The [skill catalog](docs/catalog.md) lists each skill with its pack, stage and maturity. Each folder under `modules/` has a README that points at its skill.
+The stage steps are loadable skills. The [skill catalog](docs/catalog.md) lists each skill with its pack, stage and maturity. Each folder under `modules/` has a README that links its skill, or says the skill is planned.
 
 ## Quickstart
 

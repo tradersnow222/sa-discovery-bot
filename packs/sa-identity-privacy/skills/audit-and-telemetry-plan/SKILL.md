@@ -1,6 +1,6 @@
 ---
 name: audit-and-telemetry-plan
-description: Plans how a customer reviews admin changes and streams usage data to their own tools, and what those logs do and do not hold. Use when a security or platform team asks for an audit trail, SIEM feeds, or observability for agent usage. Not for per-person performance metrics, and not for the privacy mode decision, use privacy-and-data-review (planned).
+description: Plans how a customer reviews admin changes and streams usage data to their own tools, and what those logs do and do not hold. Use when a security or platform team asks for an audit trail, SIEM feeds, or observability for agent usage. Not for per-person performance metrics, and not for the privacy mode decision, use privacy-and-data-review.
 metadata:
   maturity: draft
 ---
@@ -16,8 +16,8 @@ Decide what the customer watches, where it lands, and what stays out. Facts live
 
 ## Not for
 
-- Measuring how well individuals work. Use ai-code-measurement (planned).
-- Privacy mode. Use privacy-and-data-review (planned).
+- Measuring how well individuals work. Use ai-code-measurement.
+- Privacy mode. Use privacy-and-data-review.
 
 ## Inputs
 
@@ -60,4 +60,4 @@ A plan note that starts with the shared artifact header.
 
 ## Next skill
 
-security-questionnaire-response (planned).
+security-questionnaire-response.
