@@ -17,7 +17,7 @@ Give agents the team's conventions in the right place, and keep the rules review
 ## Not for
 
 - Stopping an action. Rules guide. They do not enforce. Use agent-governance-plan.
-- Writing the pilot plan. Use pilot-cohort-design (planned).
+- Writing the pilot plan. Use pilot-cohort-design.
 
 ## Inputs
 
@@ -60,4 +60,4 @@ A seeding note that starts with the shared artifact header.
 
 ## Next skill
 
-pilot-cohort-design (planned).
+pilot-cohort-design.

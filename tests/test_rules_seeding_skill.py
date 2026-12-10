@@ -33,7 +33,7 @@ def test_reference_names_the_rule_file_type_and_the_not_a_guarantee_fact():
 
 
 def test_pointers_say_planned_and_every_reference_link_is_registered():
-    assert "pilot-cohort-design (planned)" in SKILL.read_text(encoding="utf-8")
+    assert "pilot-cohort-design (planned)" not in SKILL.read_text(encoding="utf-8")
     cited = {u.rstrip(".,;:") for u in URL.findall(REFERENCE.read_text(encoding="utf-8"))}
     assert cited and cited <= register_rows(ROOT).keys()
 
