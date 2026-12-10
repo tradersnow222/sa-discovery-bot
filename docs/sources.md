@@ -33,5 +33,7 @@ Every link cited in a skill's `references/` folder is listed here with the date 
 | https://job-boards.greenhouse.io/anthropic/jobs/5421566008 | 2026-12-08 |
 | https://openai.com/index/forward-deployed-engineering-means/ | 2026-12-10 |
 | https://trust.cursor.com | 2026-12-08 |
+| https://www.avoma.com/blog/sales-customer-success-account-handoff | 2026-12-10 |
 | https://www.contextgate.ai/articles/ai-security-questionnaire-caiq-sig/ | 2026-12-08 |
+| https://www.revspire.io/resources/templates/proof-of-concept-template | 2026-12-10 |
 | https://www.youtube.com/watch?v=Zyw-YA0k3xo | 2026-12-10 |
