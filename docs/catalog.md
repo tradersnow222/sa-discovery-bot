@@ -5,12 +5,14 @@ One row per skill. A test fails when a skill folder has no row or a row has no f
 | Skill | Pack | Stage | Maturity |
 | --- | --- | --- | --- |
 | account-discovery | sa-core | discovery | worked-example |
+| adoption-monitor | sa-core | adoption-monitor | worked-example |
 | agent-governance-plan | sa-identity-privacy | kickoff-brief | draft |
 | audit-and-telemetry-plan | sa-identity-privacy | kickoff-brief | draft |
 | deployment-kickoff | sa-core | kickoff-brief | worked-example |
 | device-policy-plan | sa-identity-privacy | discovery | draft |
 | fe-handoff-intake | sa-core | poc-scorecard | worked-example |
 | network-readiness | sa-identity-privacy | rollout-tracker | draft |
+| pilot-cohort-design | sa-rollout | rollout-tracker | draft |
 | recovery-plan | sa-core | adoption-monitor | draft |
 | rollout-tracker | sa-core | rollout-tracker | worked-example |
 | sa-orient | sa-core | any | draft |
