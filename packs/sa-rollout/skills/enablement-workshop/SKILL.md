@@ -1,6 +1,6 @@
 ---
 name: enablement-workshop
-description: Plans a hands-on enablement session on the customer's own repository, with a train-the-trainer variant. Use when a pilot or rollout group needs a first working session, or a customer wants champions to teach others. Not for deciding who is in the pilot, use pilot-cohort-design (planned).
+description: Plans a hands-on enablement session on the customer's own repository, with a train-the-trainer variant. Use when a pilot or rollout group needs a first working session, or a customer wants champions to teach others. Not for deciding who is in the pilot, use pilot-cohort-design.
 metadata:
   maturity: draft
 ---
@@ -16,7 +16,7 @@ Plan a session where people do real work in their own repository. Notes live in 
 
 ## Not for
 
-- Choosing the pilot group. Use pilot-cohort-design (planned).
+- Choosing the pilot group. Use pilot-cohort-design.
 - Network or repository access problems. Use network-readiness or git-host-and-repo-readiness (planned).
 
 ## Inputs
@@ -60,4 +60,4 @@ A session plan that starts with the shared artifact header.
 
 ## Next skill
 
-adoption-monitor (planned).
+adoption-monitor.
