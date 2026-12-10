@@ -32,5 +32,14 @@ def test_skill_refuses_a_demo_only_session_and_has_a_train_the_trainer_step():
 def test_pointers_say_planned_and_every_reference_link_is_registered():
     text = SKILL.read_text(encoding="utf-8")
     assert "network-readiness (planned)" not in text and "pilot-cohort-design (planned)" not in text and "on main" not in text
+    assert "git-host-and-repo-readiness (planned)" not in text
+    assert "Use network-readiness or git-host-and-repo-readiness." in text
+    assert (ROOT / "packs" / "sa-rollout" / "skills" / "git-host-and-repo-readiness").is_dir()
     cited = {u.rstrip(".,;:") for u in URL.findall(REFERENCE.read_text(encoding="utf-8"))}
     assert cited and cited <= register_rows(ROOT).keys()
+
+
+def test_example_does_not_cite_the_job_posting_for_a_method_claim():
+    line = next(l for l in EXAMPLE.read_text(encoding="utf-8").splitlines() if l.startswith("- Champions are prepared"))
+    assert line.rstrip().endswith("(my read).")
+    assert "greenhouse" not in line

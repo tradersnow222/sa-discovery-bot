@@ -21,4 +21,4 @@ Status: draft
 ## Train-the-trainer
 
 - Two volunteers, chosen by interest and not by title, run the first 20 minutes of the next session themselves (my read).
-- Champions are prepared to carry the knowledge to the rest of the team [technical architect posting](https://job-boards.greenhouse.io/anthropic/jobs/5421566008).
+- Champions are prepared to carry the knowledge to the rest of the team (my read).
