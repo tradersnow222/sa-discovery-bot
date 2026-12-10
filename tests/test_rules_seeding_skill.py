@@ -52,3 +52,11 @@ def test_skill_asks_the_surface_and_example_names_it():
     assert "Ask which surface the customer uses" in steps
     assert "Enforce this rule" in steps
     assert "Agents Window" in EXAMPLE.read_text(encoding="utf-8")
+
+
+def test_example_cites_the_llm_safety_page_for_not_guaranteed_to_comply():
+    from pathlib import Path as _P
+    example = _P(__file__).resolve().parents[1] / "examples" / "harbor-pine" / "rules-and-context-seeding.md"
+    line = next(l for l in example.read_text(encoding="utf-8").splitlines() if "not guaranteed to comply" in l)
+    assert line.index("not guaranteed to comply") < line.index("llm-safety-and-controls")
+    assert line.rstrip().endswith("(https://cursor.com/docs/enterprise/llm-safety-and-controls).")
