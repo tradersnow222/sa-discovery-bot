@@ -1,0 +1,9 @@
+{
+  "cases": [
+    {
+      "id": "successor-handoff-pack-1",
+      "request": "I'm handing Harbor Pine Supply to another solutions architect who starts Monday. Pack what they need on day one, with every open item given an owner and a date.",
+      "expected_skill": "successor-handoff-pack"
+    }
+  ]
+}
