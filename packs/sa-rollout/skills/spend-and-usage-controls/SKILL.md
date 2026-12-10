@@ -16,7 +16,7 @@ Choose which spend controls a customer needs and confirm each is on their plan. 
 
 ## Not for
 
-- Measuring adoption or outcomes. Use ai-code-measurement (planned).
+- Measuring adoption or outcomes. Use ai-code-measurement.
 - Per-person performance. Nothing in this library does that.
 
 ## Inputs
@@ -61,4 +61,4 @@ A controls note that starts with the shared artifact header.
 
 ## Next skill
 
-ai-code-measurement (planned).
+ai-code-measurement.

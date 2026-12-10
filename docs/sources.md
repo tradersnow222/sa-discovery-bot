@@ -25,6 +25,7 @@ Every link cited in a skill's `references/` folder is listed here with the date 
 | https://cursor.com/docs/hooks | 2026-12-08 |
 | https://cursor.com/help/ai-features/cloud-agents.md | 2026-12-08 |
 | https://cursor.com/terms/dpa | 2026-12-08 |
+| https://getdx.com/blog/revisiting-the-dx-core-4-in-the-age-of-ai/ | 2026-12-08 |
 | https://grok.com/help/account-and-billing/spend-alerts | 2026-12-08 |
 | https://grok.com/help/account-and-billing/spend-limits | 2026-12-08 |
 | https://job-boards.greenhouse.io/anthropic/jobs/5421566008 | 2026-12-08 |

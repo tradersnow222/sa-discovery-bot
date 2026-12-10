@@ -54,4 +54,4 @@ def test_action_recording_and_privacy_mode_legacy_are_stated_and_cited():
 
 def test_pointers_say_planned():
     skill = SKILL.read_text(encoding="utf-8")
-    assert "ai-code-measurement (planned)" in skill and "on main" not in skill
+    assert "ai-code-measurement (planned)" not in skill and "on main" not in skill

@@ -33,7 +33,7 @@ def test_every_control_names_its_plan_tier_and_links_its_page():
 
 
 def test_pointers_say_planned_and_every_reference_link_is_registered():
-    assert "ai-code-measurement (planned)" in SKILL.read_text(encoding="utf-8")
+    assert "ai-code-measurement (planned)" not in SKILL.read_text(encoding="utf-8")
     cited = {u.rstrip(".,;:") for u in URL.findall(REFERENCE.read_text(encoding="utf-8"))}
     assert cited == {
         "https://grok.com/help/account-and-billing/spend-limits",
