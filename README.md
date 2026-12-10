@@ -50,7 +50,7 @@ The [skill catalog](docs/catalog.md) lists every skill with its pack, stage and 
 
 Each skill is a folder with a `SKILL.md`. It says when to use it, what it is not for, the inputs, the steps, and an output template. Product facts live in a `references/` file with a link and a last-checked date. A worked example under `examples/` shows a finished artifact for a made-up account.
 
-Every claim in an artifact, such as the example artifacts under `examples/`, is labeled. A sourced claim links its source. An inference says "(my read)".
+In the example artifacts under `examples/`, every bullet and table row is labeled. A sourced claim links its source. An inference says "(my read)".
 
 The Python code in `discovery_template/` writes the stages onto the account record: discovery, kickoff brief, rollout tracker, adoption monitor and business review. The record is checked against a schema. Later skills write markdown artifacts and do not add record stages.
 
