@@ -1,6 +1,6 @@
 ---
 name: scim-and-groups-plan
-description: Plans SCIM provisioning and directory group mapping, with a joiner and leaver test. Use when SSO is verified and the customer wants automatic user and group management. Not for setting up SSO itself, use sso-setup-plan, and not for spend limits, use spend-and-usage-controls (planned).
+description: Plans SCIM provisioning and directory group mapping, with a joiner and leaver test. Use when SSO is verified and the customer wants automatic user and group management. Not for setting up SSO itself, use sso-setup-plan, and not for spend limits, use spend-and-usage-controls.
 metadata:
   maturity: draft
 ---
@@ -17,7 +17,7 @@ SCIM depends on SSO. Do not start this until SSO works. Product facts live in `r
 ## Not for
 
 - SSO setup. Use sso-setup-plan first.
-- Per-group spend limits. Use spend-and-usage-controls (planned).
+- Per-group spend limits. Use spend-and-usage-controls.
 
 ## Inputs
 
