@@ -11,6 +11,7 @@ Every link cited in a skill's `references/` folder is listed here with the date 
 | https://cursor.com/docs/cloud-agent | 2026-12-08 |
 | https://cursor.com/docs/cloud-agent/security-network | 2026-12-08 |
 | https://cursor.com/docs/cloud-agent/setup | 2026-12-08 |
+| https://cursor.com/docs/context/rules | 2026-12-08 |
 | https://cursor.com/docs/enterprise | 2026-12-08 |
 | https://cursor.com/docs/enterprise/admin-setup-guide | 2026-12-08 |
 | https://cursor.com/docs/enterprise/compliance-and-monitoring#audit-logs | 2026-12-08 |

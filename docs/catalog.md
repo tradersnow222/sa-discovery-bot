@@ -18,6 +18,7 @@ One row per skill. A test fails when a skill folder has no row or a row has no f
 | privacy-and-data-review | sa-identity-privacy | discovery | draft |
 | recovery-plan | sa-core | adoption-monitor | draft |
 | rollout-tracker | sa-core | rollout-tracker | worked-example |
+| rules-and-context-seeding | sa-rollout | rollout-tracker | draft |
 | sa-orient | sa-core | any | draft |
 | scim-and-groups-plan | sa-identity-privacy | discovery | draft |
 | security-questionnaire-response | sa-identity-privacy | kickoff-brief | draft |
