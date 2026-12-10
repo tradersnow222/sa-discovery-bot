@@ -37,7 +37,7 @@ def test_adoption_comes_before_outcomes_in_the_steps():
 def test_method_rows_are_labeled_as_a_vendor_view_and_pointers_say_planned():
     assert "a company that sells engineering measurement" in REFERENCE.read_text(encoding="utf-8")
     text = SKILL.read_text(encoding="utf-8")
-    assert "business-review (planned)" in text and "pilot-cohort-design (planned)" not in text
+    assert "business-review (planned)" not in text and "pilot-cohort-design (planned)" not in text
     assert "on main" not in text and re.search(r"audit-and-telemetry-plan\.", text)
 
 
