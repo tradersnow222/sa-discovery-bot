@@ -23,4 +23,4 @@ Status: draft
 
 ## Questions for the customer
 
-- Q1. Who owns Harbor Pine Supply's AI policy? This is their own policy, so Idris Pell answers it (my read)
+- Q1. Who owns Harbor Pine Supply's AI policy? This is their own policy, so Idris Pell answers it (my read).
