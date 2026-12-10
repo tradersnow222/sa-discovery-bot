@@ -1,6 +1,6 @@
 ---
 name: security-questionnaire-response
-description: Maps each question in a customer's security questionnaire to a published source, or marks it an open gap, without inventing an answer. Use when a security team sends a questionnaire about the product or asks whether a control exists. Not for deciding the controls, use agent-governance-plan or privacy-and-data-review (planned).
+description: Maps each question in a customer's security questionnaire to a published source, or marks it an open gap, without inventing an answer. Use when a security team sends a questionnaire about the product or asks whether a control exists. Not for deciding the controls, use agent-governance-plan or privacy-and-data-review.
 metadata:
   maturity: draft
 ---
