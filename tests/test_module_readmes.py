@@ -13,9 +13,11 @@ def test_every_module_readme_links_an_existing_skill_or_says_planned():
     assert readmes()
     for readme in readmes():
         text = readme.read_text(encoding="utf-8")
-        targets = [t for t in LINK.findall(text) if t.endswith("SKILL.md")]
+        links = [t for t in LINK.findall(text) if not t.startswith("http")]
+        targets = [t for t in links if t.endswith("SKILL.md")]
+        assert all((readme.parent / t).resolve().is_file() for t in links), readme
         if targets:
-            assert all((readme.parent / t).resolve().is_file() for t in targets), readme
+            assert targets, readme
         else:
             name = re.search(r"skill (\S+) \(planned\)", text)
             assert name, readme
