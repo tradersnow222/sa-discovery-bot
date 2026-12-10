@@ -22,4 +22,5 @@ Status: draft
 
 ## Cloud agent limits
 
-- Cloud agents cannot reach the Harbor Pine Supply warehouse systems behind the firewall, so that team uses the Agents Window on machines inside the network [network configuration](https://cursor.com/docs/enterprise/network-configuration).
+- Harbor Pine Supply's warehouse systems sit behind its firewall (my read).
+- Cloud agents cannot reach resources behind a corporate firewall, so the warehouse team uses the Agents Window on machines inside the network [network configuration](https://cursor.com/docs/enterprise/network-configuration).
