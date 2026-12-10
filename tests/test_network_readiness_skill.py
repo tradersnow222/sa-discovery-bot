@@ -38,9 +38,17 @@ def test_reference_labels_the_host_table_as_an_excerpt_and_links_the_full_list()
     assert "The full allowlist" in text and "https://cursor.com/docs/enterprise/network-configuration" in text
 
 
-def test_pointers_say_planned_and_no_wording_depends_on_a_merge():
+def test_pointers_name_skills_plainly_and_no_wording_depends_on_a_merge():
     text = SKILL.read_text(encoding="utf-8")
     assert "device-policy-plan (planned)" not in text and "git-host-and-repo-readiness (planned)" not in text
     assert "rollout-tracker (planned)" not in text
     assert "on main" not in text
     assert "slower" not in text
+
+
+def test_reference_flags_the_ghes_contradiction_and_example_marks_the_customer_fact():
+    ref = next((SKILL.parent / "references").glob("*.md")).read_text(encoding="utf-8")
+    assert "contradicts itself on on-premises GitHub Enterprise Server" in ref
+    example = EXAMPLE.read_text(encoding="utf-8")
+    line = next(l for l in example.splitlines() if "warehouse systems sit behind" in l)
+    assert line.rstrip().endswith("(my read).") or line.rstrip().endswith("(my read)")

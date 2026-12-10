@@ -35,7 +35,7 @@ def test_skill_refuses_to_invent_and_checks_the_plan_tier():
     assert "Check the plan tier" in text
 
 
-def test_pointers_say_planned_and_every_reference_link_is_registered():
+def test_pointers_name_skills_plainly_and_every_reference_link_is_registered():
     text = SKILL.read_text(encoding="utf-8")
     assert "escalation-handling (planned)" not in text and "security-questionnaire-response (planned)" not in text
     assert "on main" not in text

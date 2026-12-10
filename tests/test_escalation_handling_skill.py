@@ -38,7 +38,7 @@ def test_example_has_one_owner_and_a_next_update_time():
     assert "next update time:" in text
 
 
-def test_pointers_say_planned_and_references_are_registered_and_labeled():
+def test_pointers_name_existing_skills_plainly_and_references_are_registered_and_labeled():
     skill = SKILL.read_text(encoding="utf-8")
     assert "recovery-plan (planned)" not in skill and "objection-handling" not in skill and "on main" not in skill
     reference = REFERENCE.read_text(encoding="utf-8")
@@ -52,3 +52,10 @@ def test_cadence_matches_the_handbook_and_templates_ask_for_a_time_zone():
     assert "Medium is weekly to bi-weekly" in reference and "High is multiple times per week" in reference
     assert "(narrowed from the handbook's weekly to bi-weekly, my read)" in reference
     assert "a clock time, time zone and date" in TEMPLATES.read_text(encoding="utf-8")
+
+
+def test_low_cadence_uses_the_handbook_wording_and_labels_the_check_in_my_read():
+    ref = (SKILL.parent / "references" / "escalation.md").read_text(encoding="utf-8")
+    row = next(l for l in ref.splitlines() if l.startswith("| Low |"))
+    assert "Standard communication" in row
+    assert "at the next scheduled check-in, my read" in row

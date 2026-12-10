@@ -28,7 +28,7 @@ Report what changed for the customer, using readings that are already on the rec
 ## Steps
 
 1. Check for readings. With none, stop. The code refuses to write a review without them.
-2. Pick three to five KPIs the customer cares about. Public review templates keep the list this short, with a baseline and a result for each ([template](https://www.revspire.io/resources/templates/executive-business-review-template), [handbook](https://handbook.gitlab.com/handbook/customer-experience/csm/ebr/)).
+2. Pick three to five KPIs the customer cares about, each with a baseline and a result (my read).
 3. Fill the KPI table: baseline, target, result, evidence.
 4. Keep the agenda short: results, what is stuck, asks, next steps with owners and dates.
 5. Write the summary onto the record:
@@ -64,4 +64,4 @@ The KPI table has the columns KPI, Baseline, Target, Result, Evidence.
 
 ## Next skill
 
-An expansion or recovery plan, depending on the results. Those skills come later.
+recovery-plan if the results are behind plan, or expansion-plan (planned) if they are strong.

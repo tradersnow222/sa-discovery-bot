@@ -38,9 +38,25 @@ def test_skill_ends_with_a_re_reading_and_refuses_guessed_risk():
     assert "Do not guess" in text
 
 
-def test_pointers_say_planned_and_references_are_registered():
+def test_expansion_plan_pointer_stays_planned_and_references_are_registered():
     skill = SKILL.read_text(encoding="utf-8")
     assert "expansion-plan (planned)" in skill
     assert "escalation-handling (planned)" not in skill
     cited = {u.rstrip(".,;:") for u in URL.findall(REFERENCE.read_text(encoding="utf-8"))}
     assert cited and cited <= register_rows(ROOT).keys()
+
+
+def test_step_two_asks_the_sponsor_and_step_eight_escalates():
+    steps = SKILL.read_text(encoding="utf-8").split("## Steps", 1)[1].split("## ", 1)[0]
+    two = next(l for l in steps.splitlines() if l.startswith("2. "))
+    eight = next(l for l in steps.splitlines() if l.startswith("8. "))
+    assert "ask the sponsor which is right" in two
+    assert "still not-in-use" in eight and "escalate with escalation-handling" in eight
+
+
+def test_process_choices_are_not_backed_by_a_vendor_link():
+    line = next(l for l in EXAMPLE.read_text(encoding="utf-8").splitlines() if l.startswith("- Active users are checked"))
+    assert line.rstrip().endswith("(my read).")
+    assert "https://" not in line
+    row = next(l for l in REFERENCE.read_text(encoding="utf-8").splitlines() if l.startswith("| Dashboard filters"))
+    assert "both fit (my read)." in row

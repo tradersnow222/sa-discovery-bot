@@ -49,3 +49,11 @@ def test_reference_notes_the_contradiction_private_connectivity_and_plugins():
 def test_network_team_step_is_labeled_my_read():
     line = next(l for l in steps().splitlines() if l.startswith("2. "))
     assert line.rstrip().endswith("(my read).")
+
+
+def test_plugin_fact_comes_from_the_cloud_agents_help_page_not_the_md_url():
+    line = next(l for l in steps().splitlines() if l.startswith("7. "))
+    assert "Cloud Agents help page" in line
+    text = REFERENCE.read_text(encoding="utf-8")
+    assert "https://cursor.com/help/ai-features/cloud-agents)" in text
+    assert "cloud-agents.md" not in text

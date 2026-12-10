@@ -11,7 +11,7 @@ Status: draft
 - Harbor Pine Supply uses the Agents Window (my read).
 - The pilot group names three conventions agents get wrong, and the first is the order number format (my read).
 - Company-wide standards go in a team rule managed from the dashboard, which needs a Team or Enterprise plan [rules page](https://cursor.com/docs/context/rules).
-- Ticking "Enforce this rule" means members cannot turn it off, but the model is still not guaranteed to comply [rules page](https://cursor.com/docs/context/rules).
+- Ticking "Enforce this rule" means members cannot turn it off [rules page](https://cursor.com/docs/context/rules), but the model is still not guaranteed to comply [LLM safety and controls](https://cursor.com/docs/enterprise/llm-safety-and-controls).
 
 ## Project rules
 

@@ -29,7 +29,7 @@ Choose what to measure, in what order, and what the numbers may not be used for.
 ## Steps
 
 1. Write the sponsor's question first, then the date it will be answered (my read).
-2. Adoption first: active users and AI share of committed code, per cohort, from the analytics dashboard. The dashboard filters up to 10 users at a time, so use groups and not a user list for a large cohort [usage analytics](https://cursor.com/docs/account/teams/analytics). This is the `analytics` question.
+2. Adoption first: active users and AI share of committed code, per cohort, from the analytics dashboard. The dashboard filters up to 10 users at a time [usage analytics](https://cursor.com/docs/account/teams/analytics), so use groups and not a user list for a large cohort (my read). This is the `analytics` question.
 3. Check the dashboard limits with the customer before trusting a number: the client version and code formatters.
 4. Outcomes second: pick two or three of speed, effectiveness, quality and business impact that the customer already measures (my read). Treat adoption as context for those, not proof.
 5. Compare cohorts, not people. Use the pilot group against a similar group on the same repositories (my read).

@@ -32,7 +32,7 @@ def test_every_control_names_its_plan_tier_and_links_its_page():
         assert cells[-1].startswith("[") and "](https://" in cells[-1], cells[0]
 
 
-def test_pointers_say_planned_and_every_reference_link_is_registered():
+def test_pointers_name_existing_skills_plainly_and_every_reference_link_is_registered():
     assert "ai-code-measurement (planned)" not in SKILL.read_text(encoding="utf-8")
     cited = {u.rstrip(".,;:") for u in URL.findall(REFERENCE.read_text(encoding="utf-8"))}
     assert cited == {
@@ -52,3 +52,11 @@ def test_alert_tiers_enforcement_and_pooled_totals_are_recorded():
     skill = SKILL.read_text(encoding="utf-8")
     assert "not a hard cap" in skill and "apply to total usage" in skill
     assert "search result" not in reference
+
+
+def test_legacy_teams_limit_line_is_quoted_and_dynamic_limits_are_marked_inferred():
+    quote = "all members consuming on-demand usage lose access to AI features"
+    assert quote in REFERENCE.read_text(encoding="utf-8")
+    assert quote in SKILL.read_text(encoding="utf-8")
+    assert quote in EXAMPLE.read_text(encoding="utf-8")
+    assert "Enterprise (my read: the pooled usage page names it)" in REFERENCE.read_text(encoding="utf-8")

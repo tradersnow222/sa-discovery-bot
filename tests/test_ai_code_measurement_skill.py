@@ -57,3 +57,12 @@ def test_leaderboard_is_linked_and_attribution_settings_are_not_a_dashboard_chec
     assert "local attribution settings" not in text
     assert "filters up to 10 users" in text
     assert "permission to manage analytics" in REFERENCE.read_text(encoding="utf-8")
+
+
+def test_manage_analytics_permission_is_narrowed_and_group_advice_is_my_read():
+    ref = (SKILL.parent / "references" / "measurement.md").read_text(encoding="utf-8")
+    assert "permission to manage analytics to see Conversation Insights" in ref
+    assert "to see some views" not in ref
+    steps = SKILL.read_text(encoding="utf-8").split("## Steps", 1)[1].split("## ", 1)[0]
+    line = next(l for l in steps.splitlines() if l.startswith("2. "))
+    assert "use groups and not a user list for a large cohort (my read)." in line

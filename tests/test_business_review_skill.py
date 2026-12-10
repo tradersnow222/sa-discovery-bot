@@ -28,3 +28,11 @@ def test_skill_refuses_without_readings_like_the_code():
     code = (ROOT / "discovery_template" / "business_review.py").read_text(encoding="utf-8")
     assert "business review needs adoption readings on the record" in code
     assert re.search(r"With none, stop\. The code refuses", SKILL.read_text(encoding="utf-8"))
+
+
+def test_next_skill_names_recovery_plan_and_marks_expansion_plan_planned():
+    next_skill = SKILL.read_text(encoding="utf-8").split("## Next skill", 1)[1]
+    assert "recovery-plan" in next_skill and "expansion-plan (planned)" in next_skill
+    assert "come later" not in next_skill
+    assert (ROOT / "packs" / "sa-core" / "skills" / "recovery-plan").is_dir()
+    assert not (ROOT / "packs" / "sa-core" / "skills" / "expansion-plan").exists()
