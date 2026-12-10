@@ -60,4 +60,4 @@ A plan note that starts with the shared artifact header.
 
 ## Next skill
 
-network-readiness (planned), or agent-governance-plan.
+network-readiness, or agent-governance-plan.
