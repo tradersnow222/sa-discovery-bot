@@ -23,7 +23,7 @@ Choose what to measure, in what order, and what the numbers may not be used for.
 ## Inputs
 
 - The account record and the sponsor's question in their own words.
-- The pilot cohort and the comparison group, from pilot-cohort-design (planned).
+- The pilot cohort and the comparison group, from pilot-cohort-design.
 - Which outcome numbers the customer already tracks.
 
 ## Steps

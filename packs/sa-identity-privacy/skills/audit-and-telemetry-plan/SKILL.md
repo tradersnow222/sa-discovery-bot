@@ -16,7 +16,7 @@ Decide what the customer watches, where it lands, and what stays out. Facts live
 
 ## Not for
 
-- Measuring how well individuals work. Use ai-code-measurement (planned).
+- Measuring how well individuals work. Use ai-code-measurement.
 - Privacy mode. Use privacy-and-data-review.
 
 ## Inputs
