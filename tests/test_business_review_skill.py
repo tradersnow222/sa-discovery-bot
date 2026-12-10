@@ -30,9 +30,9 @@ def test_skill_refuses_without_readings_like_the_code():
     assert re.search(r"With none, stop\. The code refuses", SKILL.read_text(encoding="utf-8"))
 
 
-def test_next_skill_names_recovery_plan_and_marks_expansion_plan_planned():
+def test_next_skill_names_recovery_plan_and_expansion_plan_as_skills_on_main():
     next_skill = SKILL.read_text(encoding="utf-8").split("## Next skill", 1)[1]
-    assert "recovery-plan" in next_skill and "expansion-plan (planned)" in next_skill
+    assert "recovery-plan" in next_skill and "expansion-plan (planned)" not in next_skill and "expansion-plan if" in next_skill
     assert "come later" not in next_skill
     assert (ROOT / "packs" / "sa-core" / "skills" / "recovery-plan").is_dir()
-    assert not (ROOT / "packs" / "sa-core" / "skills" / "expansion-plan").exists()
+    assert (ROOT / "packs" / "sa-core" / "skills" / "expansion-plan").is_dir()

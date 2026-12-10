@@ -36,7 +36,7 @@ def test_the_scan_reads_docs_and_readme_and_catches_a_stale_label():
     assert "README.md" in files
     assert any(f.startswith("docs/") and f.endswith(".md") for f in files)
     skills = existing_skills()
-    text = "Use business-review (planned). Later use expansion-plan (planned)."
+    text = "Use business-review (planned). Later use no-such-skill-yet (planned)."
     found = PLANNED.findall(text)
-    assert found == ["business-review", "expansion-plan"]
+    assert found == ["business-review", "no-such-skill-yet"]
     assert [n for n in found if n in skills] == ["business-review"]

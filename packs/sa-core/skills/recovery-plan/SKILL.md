@@ -18,7 +18,7 @@ Turn a slipping signal into a 30-day plan with a named owner. Facts live in `ref
 ## Not for
 
 - A live outage or blocked rollout. Use escalation-handling.
-- Planning to grow an account. Use expansion-plan (planned).
+- Planning to grow an account. Use expansion-plan.
 
 ## Inputs
 
@@ -62,4 +62,4 @@ A recovery plan that starts with the shared artifact header.
 
 ## Next skill
 
-expansion-plan (planned), once the new reading is in-use.
+expansion-plan, once the new reading is in-use.
