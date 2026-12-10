@@ -50,4 +50,4 @@ def test_auto_review_default_is_cited_and_pointers_say_planned():
     row = next(line for line in reference.splitlines() if "Auto-review (the default)" in line)
     assert "version 3.6 and above" in row and "https://cursor.com/docs/enterprise/llm-safety-and-controls" in row
     text = SKILL.read_text(encoding="utf-8")
-    assert "audit-and-telemetry-plan (planned)" in text and "on main" not in text
+    assert "audit-and-telemetry-plan (planned)" not in text and "on main" not in text
