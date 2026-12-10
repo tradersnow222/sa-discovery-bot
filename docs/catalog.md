@@ -13,6 +13,7 @@ One row per skill. A test fails when a skill folder has no row or a row has no f
 | fe-handoff-intake | sa-core | poc-scorecard | worked-example |
 | network-readiness | sa-identity-privacy | rollout-tracker | draft |
 | pilot-cohort-design | sa-rollout | rollout-tracker | draft |
+| recovery-plan | sa-core | adoption-monitor | draft |
 | rollout-tracker | sa-core | rollout-tracker | worked-example |
 | sa-orient | sa-core | any | draft |
 | scim-and-groups-plan | sa-identity-privacy | discovery | draft |
