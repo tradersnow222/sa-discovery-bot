@@ -33,7 +33,7 @@ Connect the git host first, then pick repositories. Facts live in `references/gi
 4. Pick the first repositories. Prefer active repos with a clear owner and a working test run (my read).
 5. Note that cloud agent commits are authored as the agent, so a review rule that checks the author needs to expect the agent's identity (my read).
 6. Check whether the repositories carry hooks in `.cursor/hooks.json`, because cloud agents run them.
-7. If the team shares plugins from a marketplace imported from GitLab, Bitbucket or Azure DevOps, say they will not be installed in cloud agents.
+7. If the team shares plugins from a marketplace imported from GitLab, Bitbucket or Azure DevOps, say they will not be installed in cloud agents, per the Cloud Agents help page.
 8. Only then tell the pilot group they can start cloud agents.
 
 ## Output
