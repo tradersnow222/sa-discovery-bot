@@ -64,4 +64,4 @@ The KPI table has the columns KPI, Baseline, Target, Result, Evidence.
 
 ## Next skill
 
-recovery-plan if the results are behind plan, or expansion-plan (planned) if they are strong.
+recovery-plan if the results are behind plan, or expansion-plan if they are strong.
