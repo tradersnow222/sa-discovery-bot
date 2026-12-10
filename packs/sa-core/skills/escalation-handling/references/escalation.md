@@ -17,6 +17,6 @@ Last checked: 2026-12-08. The only source is the customer success escalation pro
 | Critical | Rollout is blocked and the relationship is at risk | Daily |
 | High | Adoption is at risk and a sponsor is asking | Multiple times per week |
 | Medium | A group cannot use the product as planned | Weekly (narrowed from the handbook's weekly to bi-weekly, my read) |
-| Low | An annoyance with a workaround | At the next scheduled check-in |
+| Low | An annoyance with a workaround | Standard communication, as in the handbook (at the next scheduled check-in, my read) |
 
 The wording is mine and the cadence follows the pattern in the handbook above (my read).
