@@ -17,7 +17,7 @@ Choose what to measure, in what order, and what the numbers may not be used for.
 ## Not for
 
 - Audit logs and usage export to the customer's own tools. Use audit-and-telemetry-plan.
-- Spend limits. Use spend-and-usage-controls (planned).
+- Spend limits. Use spend-and-usage-controls.
 - Judging a person. Never use these numbers for individual performance review.
 
 ## Inputs
