@@ -11,7 +11,7 @@ PLACEHOLDER = re.compile(r"^[a-z0-9-]*$")
 
 
 def scanned_files():
-    files = sorted((ROOT / "samples").glob("*.json")) + sorted((ROOT / "evals").glob("*.json"))
+    files = sorted((ROOT / "samples").glob("*.json")) + sorted((ROOT / "evals").glob("*.json")) + sorted((ROOT / "evals" / "triggers").glob("*.json"))
     files += sorted((ROOT / "tests").glob("test_*.py")) + sorted((ROOT / "examples").glob("**/*.md"))
     files += sorted((ROOT / "packs").glob("**/*.md"))
     return [f for f in files if f.name not in {"made-up-names.json", Path(__file__).name}]

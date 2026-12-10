@@ -52,6 +52,6 @@ def test_action_recording_and_privacy_mode_legacy_are_stated_and_cited():
     assert action.endswith("opentelemetry-export) |") and legacy.endswith("opentelemetry-export) |")
 
 
-def test_pointers_say_planned():
+def test_next_skill_pointer_names_ai_code_measurement_plainly():
     skill = SKILL.read_text(encoding="utf-8")
     assert "ai-code-measurement (planned)" not in skill and "on main" not in skill
