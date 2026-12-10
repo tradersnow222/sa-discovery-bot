@@ -1,6 +1,6 @@
 ---
 name: pilot-cohort-design
-description: Designs a small pilot group for a rollout, covering who is in, what counts as success, and what would stop it. Use when a customer agrees to try the product with a first group before a wider rollout. Not for the training session itself, use enablement-workshop (planned).
+description: Designs a small pilot group for a rollout, covering who is in, what counts as success, and what would stop it. Use when a customer agrees to try the product with a first group before a wider rollout. Not for the training session itself, use enablement-workshop.
 metadata:
   maturity: draft
 ---
@@ -16,7 +16,7 @@ Write down who is in, how they will know it worked, and what would stop it, befo
 
 ## Not for
 
-- Running the training session. Use enablement-workshop (planned).
+- Running the training session. Use enablement-workshop.
 - Measuring adoption after launch. Use adoption-monitor.
 
 ## Inputs
@@ -60,4 +60,4 @@ A pilot design note that starts with the shared artifact header.
 
 ## Next skill
 
-enablement-workshop (planned), then adoption-monitor.
+enablement-workshop, then adoption-monitor.
