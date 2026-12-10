@@ -1,12 +1,8 @@
 # Discovery template
 
-Fork this repository and run it on your own machine to prep discovery, capture notes into the account record, and hand off to later stages. It needs Python 3.11 or newer, plus the dependencies in pyproject.toml.
+A discovery template I built for post-sale solutions architect work. It is not an official tool. It holds loadable skills for the stages after the sale, from discovery through the business review, plus the Python code that writes each stage onto the account record.
 
-The sample accounts are made-up companies with made-up people. They live in samples/.
-
-## Skills
-
-The stage steps are loadable skills. The [skill catalog](docs/catalog.md) lists each skill with its pack, stage and maturity. Each folder under `modules/` has a README that links its skill, or says the skill is planned.
+The sample accounts are made-up companies with made-up people. They live in `samples/`.
 
 ## Quickstart
 
@@ -39,38 +35,50 @@ python -m discovery_template samples/harbor-pine.json samples/harbor-pine-notes.
 
 The written account record lands in out/harbor-pine.json.
 
-## How discovery works
+## Packs
 
-The flow asks a fixed checklist, in this order: trust center review, SSO, then SCIM, then organizations, teams, and groups, git host connection, MDM with AllowedTeamIDs, usage alerts, Privacy Mode, cloud agent code storage, model data-retention approvals, and measurement through the analytics dashboard and the AI code tracking API. Each sourced question keeps its guide link.
+| Pack | What it covers |
+| --- | --- |
+| [sa-core](packs/sa-core/skills) | The stage spine: discovery, kickoff, rollout, adoption and the business review, plus escalation, recovery, expansion, field feedback and the successor handoff. |
+| [sa-identity-privacy](packs/sa-identity-privacy/skills) | Identity, privacy, network, devices, audit and security questionnaires. |
+| [sa-rollout](packs/sa-rollout/skills) | Rollout depth: pilot cohorts, enablement, git host readiness, rules, spend controls and measuring AI coding use. |
+| [shared notes](packs/_shared) | The artifact header, evidence labels, made-up names and post-sale scope that the skills point to. |
 
-Notes you pass in set the claim source label, which is where the words came from. When the note is not labeled "my read", the claim also stores the question's guide link. Lines the flow adds itself, including the field engineer handoff rule, use the label "my read" and do not carry a guide link.
+The [skill catalog](docs/catalog.md) lists every skill with its pack, stage and maturity. Each folder under `modules/` has a README that links its skill, or says the skill is planned.
 
-It never invents a customer answer, never treats a missing field engineer as a gap, and never fills the proof of concept scorecard. That scorecard is field engineer handoff input, not work owned by the post-sale solutions architect. After notes are captured, every checklist item still open is written onto the record as a gap.
+## How it works
 
-## Kickoff brief
+Each skill is a folder with a `SKILL.md`. It says when to use it, what it is not for, the inputs, the steps, and an output template. Product facts live in a `references/` file with a link and a last-checked date. A worked example under `examples/` shows a finished artifact for a made-up account.
 
-The kickoff brief reads the account record and writes the post-sale deployment kickoff onto it. The solutions architect comes from the record. The AI deployment manager and the customer platform lead come from the meeting. Sourced claims stay sourced. Claims labeled "my read" stay labeled "my read". Open discovery gaps are listed and left open. The proof of concept scorecard is not copied and is not owned here.
+Every claim in an artifact is labeled. A sourced claim links its source. An inference says "(my read)".
 
-## Rollout tracker
+The Python code in `discovery_template/` writes the stages onto the account record: discovery, kickoff brief, rollout tracker, adoption monitor and business review. The record is checked against a schema. Later skills write markdown artifacts and do not add record stages.
 
-The rollout tracker reads the account record and writes rollout items onto it. Each item has an id, a title, and an owner. The owner must be a kickoff attendee: the solutions architect, the AI deployment manager, or the customer platform lead. Items start open. The proof of concept scorecard is left alone. The adoption monitor is not started.
+It never invents a customer answer, never treats a missing field engineer as a gap, and never fills the proof of concept scorecard. That scorecard is field engineer handoff input, not work owned by the post-sale solutions architect.
 
-## Adoption monitor
+## Limits
 
-The adoption monitor reads rollout items on the account record and writes the readings you pass in. Each reading needs the rollout item id, a state of in-use or not-in-use, and a note. Any other state is refused. A missing reading is not filled in. Rollout items are left as they are. The proof of concept scorecard is left alone. The business review is not started.
+- The skills are drafts or worked examples. None is field-tested.
+- The account record has six stages. Skills outside them write markdown artifacts.
+- Loading the skills as project skills in an editor has not been tried. See [docs/integrations.md](docs/integrations.md).
+- The proof of concept scorecard stays field engineer handoff input and is not part of this build.
 
-## Business review
+## FAQ
 
-The business review reads adoption readings already on the account record and writes them with the summary you pass in. It refuses to run when there are no adoption readings. Other stages are left as they are.
+**Where do I start on an account?** Open [sa-orient](packs/sa-core/skills/sa-orient/SKILL.md). It reads the record, names the stage and points to the next skill.
 
-## Jira export
+**Do I need an agent?** No. Open a skill's `SKILL.md`, follow its steps and fill in its output template.
 
-The Jira export reads rollout items already on the account record and returns plain issues. Each issue has a summary, an issue type, and a description. It does not call the network, and it does not change the record. It refuses to run when there are no rollout items.
+**Are the customers real?** No. Every customer, person and domain in samples and examples is made up.
 
-Later, and not in this version:
+**Who owns the proof of concept?** The Field Engineer. The solutions architect only receives it, labeled "FE handoff, not SA work".
 
-- The proof of concept scorecard. It stays field engineer handoff input and is not part of this build.
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for the workflow and content rules.
 
 ## License
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 MIT. See [LICENSE](LICENSE).
