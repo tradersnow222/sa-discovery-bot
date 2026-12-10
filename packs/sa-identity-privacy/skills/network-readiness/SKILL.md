@@ -1,6 +1,6 @@
 ---
 name: network-readiness
-description: Checks a customer's network is ready before rollout, covering the host allowlist, TLS inspection exclusions, streaming through proxies, and what cloud agents can reach. Use when a rollout is about to start, or when sign-in or agent streaming stalls behind a proxy or gateway. Not for device policy, use device-policy-plan (planned).
+description: Checks a customer's network is ready before rollout, covering the host allowlist, TLS inspection exclusions, streaming through proxies, and what cloud agents can reach. Use when a rollout is about to start, or when sign-in or agent streaming stalls behind a proxy or gateway. Not for device policy, use device-policy-plan.
 metadata:
   maturity: draft
 ---
@@ -16,8 +16,8 @@ Find proxy and firewall problems before the first users hit them. Hosts and test
 
 ## Not for
 
-- Device policies. Use device-policy-plan (planned).
-- Access to private repos. Use git-host-and-repo-readiness (planned).
+- Device policies. Use device-policy-plan.
+- Access to private repos. Use git-host-and-repo-readiness.
 
 ## Inputs
 

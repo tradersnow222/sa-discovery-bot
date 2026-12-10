@@ -1,0 +1,46 @@
+from pathlib import Path
+
+from scripts.check_examples import check_example
+from scripts.check_skills import check_skill
+from scripts.check_sources import URL, register_rows
+
+ROOT = Path(__file__).resolve().parents[1]
+SKILL = ROOT / "packs" / "sa-core" / "skills" / "recovery-plan" / "SKILL.md"
+REFERENCE = SKILL.parent / "references" / "recovery.md"
+EXAMPLE = ROOT / "examples" / "harbor-pine" / "recovery-plan.md"
+
+
+def section(name):
+    return EXAMPLE.read_text(encoding="utf-8").split(f"## {name}", 1)[1].split("\n## ", 1)[0]
+
+
+def test_skill_and_example_pass_their_checks():
+    assert check_skill(SKILL) == []
+    assert check_example(EXAMPLE, SKILL) == []
+
+
+def test_example_trigger_is_an_adoption_monitor_reading():
+    trigger = section("Trigger")
+    assert "adoption monitor reading" in trigger and "not-in-use" in trigger
+
+
+def test_plan_has_four_dated_weeks_and_one_owner():
+    plan = section("Thirty-day plan")
+    for week in ("Week one", "Weeks two and three", "Week four"):
+        assert week in plan
+    assert plan.count(" owns the plan") == 1
+    assert plan.count("by 20") >= 3
+
+
+def test_skill_ends_with_a_re_reading_and_refuses_guessed_risk():
+    text = SKILL.read_text(encoding="utf-8")
+    assert "take a new adoption reading" in text
+    assert "Do not guess" in text
+
+
+def test_pointers_say_planned_and_references_are_registered():
+    skill = SKILL.read_text(encoding="utf-8")
+    assert "expansion-plan (planned)" in skill
+    assert "escalation-handling (planned)" in skill and "escalation-handling." not in skill
+    cited = {u.rstrip(".,;:") for u in URL.findall(REFERENCE.read_text(encoding="utf-8"))}
+    assert cited and cited <= register_rows(ROOT).keys()

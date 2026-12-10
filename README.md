@@ -4,6 +4,10 @@ Fork this repository and run it on your own machine to prep discovery, capture n
 
 The sample accounts are made-up companies with made-up people. They live in samples/.
 
+## Skills
+
+The stage steps are loadable skills. The [skill catalog](docs/catalog.md) lists each skill with its pack, stage and maturity. Each folder under `modules/` has a README that links its skill, or says the skill is planned.
+
 ## Quickstart
 
 Python 3.11 or newer, from the repository root.
