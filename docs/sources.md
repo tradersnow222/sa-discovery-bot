@@ -5,9 +5,9 @@ Every link cited in a skill's `references/` folder is listed here with the date 
 | Link | Last checked |
 | --- | --- |
 | https://builtin.com/job/solutions-architect/9925518 | 2026-12-10 |
-| https://cursor.com/docs/account/enterprise/billing-groups | 2026-12-08 |
+| https://cursor.com/docs/account/enterprise/billing-groups | 2026-12-10 |
 | https://cursor.com/docs/account/teams/ai-code-tracking-api | 2026-12-08 |
-| https://cursor.com/docs/account/teams/analytics | 2026-12-08 |
+| https://cursor.com/docs/account/teams/analytics | 2026-12-10 |
 | https://cursor.com/docs/account/teams/scim | 2026-12-08 |
 | https://cursor.com/docs/account/teams/sso | 2026-12-08 |
 | https://cursor.com/docs/cloud-agent | 2026-12-08 |
