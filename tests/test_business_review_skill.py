@@ -36,3 +36,10 @@ def test_next_skill_names_recovery_plan_and_expansion_plan_as_skills_on_main():
     assert "come later" not in next_skill
     assert (ROOT / "packs" / "sa-core" / "skills" / "recovery-plan").is_dir()
     assert (ROOT / "packs" / "sa-core" / "skills" / "expansion-plan").is_dir()
+
+
+def test_step_two_is_my_read_with_no_link():
+    steps = SKILL.read_text(encoding="utf-8").split("## Steps", 1)[1].split("## ", 1)[0]
+    line = next(l for l in steps.splitlines() if l.startswith("2. "))
+    assert line.rstrip().endswith("(my read).")
+    assert "http" not in line and "](" not in line

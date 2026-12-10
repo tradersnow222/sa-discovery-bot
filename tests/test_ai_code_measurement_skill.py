@@ -66,3 +66,9 @@ def test_manage_analytics_permission_is_narrowed_and_group_advice_is_my_read():
     steps = SKILL.read_text(encoding="utf-8").split("## Steps", 1)[1].split("## ", 1)[0]
     line = next(l for l in steps.splitlines() if l.startswith("2. "))
     assert "use groups and not a user list for a large cohort (my read)." in line
+
+
+def test_reference_uses_the_pages_product_name_and_the_new_check_date():
+    ref = (SKILL.parent / "references" / "measurement.md").read_text(encoding="utf-8")
+    assert "Grok Bot Conversation Insights is available to all Enterprise teams that use Grok Bot" in ref
+    assert "Last checked: 2026-12-10" in ref

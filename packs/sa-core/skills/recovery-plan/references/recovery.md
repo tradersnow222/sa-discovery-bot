@@ -1,6 +1,6 @@
 # Recovery facts
 
-Last checked: 2026-12-08. The product rows come from the vendor's docs. Everything about what a recovery plan contains, how long it runs and what competitive risk looks like is method and is marked "(my read)". I found no public source for it. The plan's source for this skill was a job posting that I do not cite.
+Last checked: 2026-12-10. The product rows come from the vendor's docs. Everything about what a recovery plan contains, how long it runs and what competitive risk looks like is method and is marked "(my read)". I found no public source for it. The plan's source for this skill was a job posting that I do not cite.
 
 | Fact | Source |
 | --- | --- |

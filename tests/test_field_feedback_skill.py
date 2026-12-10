@@ -62,3 +62,18 @@ def test_reference_carries_the_three_sources_and_they_are_registered():
 
 def test_skill_refuses_to_merge_several_problems_into_one_note():
     assert "Write one note for each." in SKILL.read_text(encoding="utf-8")
+
+
+def skill_section(name):
+    return SKILL.read_text(encoding="utf-8").split(f"## {name}", 1)[1].split("\n## ", 1)[0]
+
+
+def test_step_two_marks_unconfirmed_reproduction_details_my_read():
+    line = next(l for l in skill_section("Steps").splitlines() if l.startswith("2. "))
+    assert "Mark anything you could not confirm (my read)." in line
+
+
+def test_watch_for_says_the_impact_line_does_not_blame_anyone():
+    watch = skill_section("Watch for")
+    line = next(l for l in watch.splitlines() if "customer impact line" in l)
+    assert "blames a person" in line

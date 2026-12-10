@@ -51,3 +51,8 @@ def test_q3_wording_and_trust_and_dpa_checks():
     registered = register_rows(ROOT).keys()
     assert "https://trust.cursor.com" in registered and "https://cursor.com/terms/dpa" in registered
     assert "vendor marketing page" in REFERENCE.read_text(encoding="utf-8")
+
+
+def test_trust_center_row_spells_out_the_aws_review_name():
+    ref = (SKILL.parent / "references" / "questionnaires.md").read_text(encoding="utf-8")
+    assert "AWS Foundational Technical Review (shown as AWS FTR)" in ref

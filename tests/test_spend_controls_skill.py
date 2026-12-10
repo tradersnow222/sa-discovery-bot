@@ -59,4 +59,7 @@ def test_legacy_teams_limit_line_is_quoted_and_dynamic_limits_are_marked_inferre
     assert quote in REFERENCE.read_text(encoding="utf-8")
     assert quote in SKILL.read_text(encoding="utf-8")
     assert quote in EXAMPLE.read_text(encoding="utf-8")
-    assert "Enterprise (my read: the pooled usage page names it)" in REFERENCE.read_text(encoding="utf-8")
+    ref = REFERENCE.read_text(encoding="utf-8")
+    row = next(l for l in ref.splitlines() if l.startswith("| Dynamic Spend Limits"))
+    assert "inferred (my read)" in row and "names no plan" in row
+    assert "Last checked: 2026-12-10" in ref

@@ -60,3 +60,21 @@ def test_no_planned_label_names_expansion_plan_and_references_are_registered():
     assert "expansion-plan if they are strong" in review
     cited = {u.rstrip(".,;:") for u in URL.findall(REFERENCE.read_text(encoding="utf-8"))}
     assert cited and cited <= register_rows(ROOT).keys()
+
+
+def test_reference_last_row_is_the_method_row_labeled_my_read():
+    rows = [l for l in REFERENCE.read_text(encoding="utf-8").splitlines() if l.startswith("| ") and not l.startswith(("| Fact", "| ---"))]
+    last = rows[-1]
+    assert last.rstrip().endswith("| (my read) |")
+    assert "Pick one next group, name one sponsor who can say yes" in last
+    assert "http" not in last
+
+
+def test_step_three_picks_one_group_and_step_six_sets_the_gate_both_my_read():
+    lines = steps().splitlines()
+    three = next(l for l in lines if l.startswith("3. "))
+    six = next(l for l in lines if l.startswith("6. "))
+    assert "Pick one next place to go" in three and "Not several at once" in three
+    assert three.rstrip().endswith("(my read).")
+    assert "Set the gate" in six and "a date for a new adoption reading" in six
+    assert six.rstrip().endswith("(my read).")

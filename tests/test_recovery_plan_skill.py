@@ -60,3 +60,7 @@ def test_process_choices_are_not_backed_by_a_vendor_link():
     assert "https://" not in line
     row = next(l for l in REFERENCE.read_text(encoding="utf-8").splitlines() if l.startswith("| Dashboard filters"))
     assert "both fit (my read)." in row
+
+
+def test_reference_was_rechecked_on_2026_12_10():
+    assert "Last checked: 2026-12-10" in REFERENCE.read_text(encoding="utf-8")

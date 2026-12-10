@@ -1,6 +1,6 @@
 # Discovery template
 
-A discovery template I built for post-sale solutions architect work. It is not an official tool. It holds loadable skills for the stages after the sale, from discovery through the business review, plus the Python code that writes each stage onto the account record.
+A discovery template I built for post-sale solutions architect work. It is an independent project. See [NOTICE.md](NOTICE.md). It holds loadable skills for the stages after the sale, from discovery through the business review, plus the Python code that writes each stage onto the account record.
 
 The sample accounts are made-up companies with made-up people. They live in `samples/`.
 
@@ -33,7 +33,7 @@ pip install -e ".[dev]"
 python -m discovery_template samples/harbor-pine.json samples/harbor-pine-notes.json
 ```
 
-The written account record lands in out/harbor-pine.json.
+The written account record lands in out/harbor-pine.json. To walk one account through every stage, see [USAGE.md](USAGE.md).
 
 ## Packs
 
@@ -50,11 +50,13 @@ The [skill catalog](docs/catalog.md) lists every skill with its pack, stage and 
 
 Each skill is a folder with a `SKILL.md`. It says when to use it, what it is not for, the inputs, the steps, and an output template. Product facts live in a `references/` file with a link and a last-checked date. A worked example under `examples/` shows a finished artifact for a made-up account.
 
-Every claim in an artifact is labeled. A sourced claim links its source. An inference says "(my read)".
+Every claim in an artifact, such as the example artifacts under `examples/`, is labeled. A sourced claim links its source. An inference says "(my read)".
 
 The Python code in `discovery_template/` writes the stages onto the account record: discovery, kickoff brief, rollout tracker, adoption monitor and business review. The record is checked against a schema. Later skills write markdown artifacts and do not add record stages.
 
-It never invents a customer answer, never treats a missing field engineer as a gap, and never fills the proof of concept scorecard. That scorecard is field engineer handoff input, not work owned by the post-sale solutions architect.
+`discovery_template/jira_export.py` turns rollout items on the record into plain issues. It does not call the network.
+
+The Python code never invents a customer answer, never treats a missing field engineer as a gap, and never fills the proof of concept scorecard. That scorecard is field engineer handoff input, not work owned by the post-sale solutions architect.
 
 ## Limits
 
@@ -69,9 +71,9 @@ It never invents a customer answer, never treats a missing field engineer as a g
 
 **Do I need an agent?** No. Open a skill's `SKILL.md`, follow its steps and fill in its output template.
 
-**Are the customers real?** No. Every customer, person and domain in samples and examples is made up.
+**Are the customers real?** No. Every customer and person in samples and examples is made up.
 
-**Who owns the proof of concept?** The Field Engineer. The solutions architect only receives it, labeled "FE handoff, not SA work".
+**Who owns the proof of concept?** The field engineer. The solutions architect only receives it, labeled "FE handoff, not SA work".
 
 ## Contributing
 
