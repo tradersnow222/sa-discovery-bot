@@ -1,6 +1,6 @@
 ---
 name: agent-governance-plan
-description: Plans which agent controls a customer needs and which tool provides each, separating rules that guide from hooks and approvals that enforce. Use when a security team asks how to stop agents doing something, or before enabling auto-run or cloud agents. Not for privacy decisions, use privacy-and-data-review (planned), and not for writing the customer's rules, use rules-and-context-seeding (planned).
+description: Plans which agent controls a customer needs and which tool provides each, separating rules that guide from hooks and approvals that enforce. Use when a security team asks how to stop agents doing something, or before enabling auto-run or cloud agents. Not for privacy decisions, use privacy-and-data-review, and not for writing the customer's rules, use rules-and-context-seeding (planned).
 metadata:
   maturity: draft
 ---
@@ -16,7 +16,7 @@ Turn each thing the customer wants to prevent into the control that can do it. F
 
 ## Not for
 
-- Privacy and retention. Use privacy-and-data-review (planned).
+- Privacy and retention. Use privacy-and-data-review.
 - Drafting the first team rules. Use rules-and-context-seeding (planned).
 
 ## Inputs
