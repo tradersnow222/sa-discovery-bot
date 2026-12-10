@@ -1,6 +1,6 @@
 ---
 name: recovery-plan
-description: Writes a 30-day plan when adoption is slipping, starting from an adoption reading and ending with a re-reading. Use when an adoption reading says not-in-use, active users fall, or a sponsor mentions trying another tool. Not for a live outage, use escalation-handling (planned).
+description: Writes a 30-day plan when adoption is slipping, starting from an adoption reading and ending with a re-reading. Use when an adoption reading says not-in-use, active users fall, or a sponsor mentions trying another tool. Not for a live outage, use escalation-handling.
 metadata:
   maturity: draft
 ---
@@ -17,7 +17,7 @@ Turn a slipping signal into a 30-day plan with a named owner. Facts live in `ref
 
 ## Not for
 
-- A live outage or blocked rollout. Use escalation-handling (planned).
+- A live outage or blocked rollout. Use escalation-handling.
 - Planning to grow an account. Use expansion-plan (planned).
 
 ## Inputs
@@ -35,7 +35,7 @@ Turn a slipping signal into a 30-day plan with a named owner. Facts live in `ref
 5. Weeks two and three: one fix for each confirmed cause, each with an owner and a date.
 6. Week four: take a new adoption reading and compare it with the trigger.
 7. Write competitive risk as what was said, with who said it. Do not guess (my read).
-8. If the new reading is still not-in-use, say so and escalate with escalation-handling (planned).
+8. If the new reading is still not-in-use, say so and escalate with escalation-handling.
 
 ## Output
 

@@ -61,4 +61,4 @@ A response table that starts with the shared artifact header.
 
 ## Next skill
 
-escalation-handling (planned), if a gap blocks the rollout.
+escalation-handling, if a gap blocks the rollout.
