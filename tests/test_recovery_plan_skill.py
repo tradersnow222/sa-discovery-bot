@@ -41,6 +41,6 @@ def test_skill_ends_with_a_re_reading_and_refuses_guessed_risk():
 def test_pointers_say_planned_and_references_are_registered():
     skill = SKILL.read_text(encoding="utf-8")
     assert "expansion-plan (planned)" in skill
-    assert "escalation-handling (planned)" in skill and "escalation-handling." not in skill
+    assert "escalation-handling (planned)" not in skill
     cited = {u.rstrip(".,;:") for u in URL.findall(REFERENCE.read_text(encoding="utf-8"))}
     assert cited and cited <= register_rows(ROOT).keys()

@@ -40,7 +40,7 @@ def test_example_has_one_owner_and_a_next_update_time():
 
 def test_pointers_say_planned_and_references_are_registered_and_labeled():
     skill = SKILL.read_text(encoding="utf-8")
-    assert "recovery-plan (planned)" in skill and "objection-handling" not in skill and "on main" not in skill
+    assert "recovery-plan (planned)" not in skill and "objection-handling" not in skill and "on main" not in skill
     reference = REFERENCE.read_text(encoding="utf-8")
     assert "not a rule from the product vendor" in reference
     cited = {u.rstrip(".,;:") for u in URL.findall(reference)}

@@ -17,7 +17,7 @@ Run one escalation from first report to close. Facts live in `references/escalat
 ## Not for
 
 - A routine question. Use the normal support reply, or sa-orient to find the right skill.
-- Planning to win back a slipping account. Use recovery-plan (planned).
+- Planning to win back a slipping account. Use recovery-plan.
 
 ## Inputs
 
@@ -59,4 +59,4 @@ An escalation note that starts with the shared artifact header.
 
 ## Next skill
 
-recovery-plan (planned).
+recovery-plan.
