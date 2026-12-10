@@ -4,6 +4,7 @@ Every link cited in a skill's `references/` folder is listed here with the date 
 
 | Link | Last checked |
 | --- | --- |
+| https://builtin.com/job/solutions-architect/9925518 | 2026-12-10 |
 | https://cursor.com/docs/account/enterprise/billing-groups | 2026-12-08 |
 | https://cursor.com/docs/account/teams/ai-code-tracking-api | 2026-12-08 |
 | https://cursor.com/docs/account/teams/analytics | 2026-12-08 |
@@ -30,5 +31,7 @@ Every link cited in a skill's `references/` folder is listed here with the date 
 | https://grok.com/help/account-and-billing/spend-limits | 2026-12-08 |
 | https://handbook.gitlab.com/handbook/customer-experience/csm/escalations/ | 2026-12-08 |
 | https://job-boards.greenhouse.io/anthropic/jobs/5421566008 | 2026-12-08 |
+| https://openai.com/index/forward-deployed-engineering-means/ | 2026-12-10 |
 | https://trust.cursor.com | 2026-12-08 |
 | https://www.contextgate.ai/articles/ai-security-questionnaire-caiq-sig/ | 2026-12-08 |
+| https://www.youtube.com/watch?v=Zyw-YA0k3xo | 2026-12-10 |
