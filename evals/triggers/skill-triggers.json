@@ -1,0 +1,134 @@
+{
+  "cases": [
+    {
+      "id": "account-discovery-1",
+      "request": "I'm picking up Harbor Pine Supply after the deal closed. Can you prep the discovery call and capture what we learn, with the open questions listed as gaps?",
+      "expected_skill": "account-discovery"
+    },
+    {
+      "id": "adoption-monitor-1",
+      "request": "The rollout items are on the record and I checked how each is going this week. Record which ones are in use and which are not.",
+      "expected_skill": "adoption-monitor"
+    },
+    {
+      "id": "business-review-1",
+      "request": "We have adoption readings and the quarterly review with the customer's sponsor is next week. Write the review with a short agenda and three KPIs.",
+      "expected_skill": "business-review"
+    },
+    {
+      "id": "deployment-kickoff-1",
+      "request": "Discovery is captured and the kickoff meeting is set for Thursday. Write the post-sale kickoff.",
+      "expected_skill": "deployment-kickoff"
+    },
+    {
+      "id": "escalation-handling-1",
+      "request": "The customer's rollout is blocked and their sponsor is asking for a fix. Draft the first escalation message and pick a severity and an owner.",
+      "expected_skill": "escalation-handling"
+    },
+    {
+      "id": "expansion-plan-1",
+      "request": "The business review shows the git host result is in use. Where does this account go next, who sponsors it and what evidence supports it?",
+      "expected_skill": "expansion-plan"
+    },
+    {
+      "id": "fe-handoff-intake-1",
+      "request": "The Field Engineer sent over the proof of concept scorecard and success criteria. Take in the handoff and list what I carry forward.",
+      "expected_skill": "fe-handoff-intake"
+    },
+    {
+      "id": "field-feedback-1",
+      "request": "A customer hit a bug in a help page and we have a workaround. Draft feedback for product with steps to reproduce and a customer impact line.",
+      "expected_skill": "field-feedback"
+    },
+    {
+      "id": "objection-handling-1",
+      "request": "Their admin is pushing back after the sale, saying they don't trust the output on security grounds. Help me answer that objection.",
+      "expected_skill": "objection-handling"
+    },
+    {
+      "id": "recovery-plan-1",
+      "request": "Adoption is slipping: the pilot reading says not-in-use and active users fell. Write a 30-day recovery plan.",
+      "expected_skill": "recovery-plan"
+    },
+    {
+      "id": "rollout-tracker-1",
+      "request": "The kickoff brief is on the record and the team is ready to plan the rollout. Write the open rollout items with owners.",
+      "expected_skill": "rollout-tracker"
+    },
+    {
+      "id": "sa-orient-1",
+      "request": "I'm starting on a new post-sale account. Open the record, tell me its stage and which skill comes next.",
+      "expected_skill": "sa-orient"
+    },
+    {
+      "id": "agent-governance-plan-1",
+      "request": "The security team asks how to stop agents from doing certain things before we enable auto-run. Plan the agent controls.",
+      "expected_skill": "agent-governance-plan"
+    },
+    {
+      "id": "audit-and-telemetry-plan-1",
+      "request": "Their platform team wants an audit trail of admin changes and a SIEM feed for agent usage. Plan the audit and telemetry.",
+      "expected_skill": "audit-and-telemetry-plan"
+    },
+    {
+      "id": "device-policy-plan-1",
+      "request": "Discovery showed company devices are managed and they want to stop personal account sign-in. Plan the device policies.",
+      "expected_skill": "device-policy-plan"
+    },
+    {
+      "id": "network-readiness-1",
+      "request": "Rollout starts next week and their proxy stalls agent streaming. Check whether the network is ready, including the host allowlist and TLS inspection.",
+      "expected_skill": "network-readiness"
+    },
+    {
+      "id": "privacy-and-data-review-1",
+      "request": "Discovery left three privacy questions open: Privacy Mode enforcement, cloud agent code storage and models that keep data. Review them.",
+      "expected_skill": "privacy-and-data-review"
+    },
+    {
+      "id": "scim-and-groups-plan-1",
+      "request": "SSO is verified and they want automatic user and group management. Plan SCIM provisioning and the joiner and leaver test.",
+      "expected_skill": "scim-and-groups-plan"
+    },
+    {
+      "id": "security-questionnaire-response-1",
+      "request": "The security team sent a questionnaire about the product. Map each question to a published source or mark it an open gap.",
+      "expected_skill": "security-questionnaire-response"
+    },
+    {
+      "id": "sso-setup-plan-1",
+      "request": "Discovery showed SSO is not complete. Plan the SSO setup with the identity provider, a test group and a break-glass admin.",
+      "expected_skill": "sso-setup-plan"
+    },
+    {
+      "id": "ai-code-measurement-1",
+      "request": "The sponsor asks how they will know AI coding worked. Plan the measurement with adoption numbers first and cohort comparison.",
+      "expected_skill": "ai-code-measurement"
+    },
+    {
+      "id": "enablement-workshop-1",
+      "request": "The pilot group needs a first hands-on session on their own repository. Plan the enablement workshop.",
+      "expected_skill": "enablement-workshop"
+    },
+    {
+      "id": "git-host-and-repo-readiness-1",
+      "request": "They want to try cloud agents on a repository but source control isn't connected. Get the git host connected and pick the first repos.",
+      "expected_skill": "git-host-and-repo-readiness"
+    },
+    {
+      "id": "pilot-cohort-design-1",
+      "request": "The customer agreed to try the product with a first group before a wider rollout. Design the pilot cohort: who is in, success and stop conditions.",
+      "expected_skill": "pilot-cohort-design"
+    },
+    {
+      "id": "rules-and-context-seeding-1",
+      "request": "Agents keep ignoring our team conventions in the pilot group. Seed the first team rules and project rules.",
+      "expected_skill": "rules-and-context-seeding"
+    },
+    {
+      "id": "spend-and-usage-controls-1",
+      "request": "Finance asks how spend will be capped and reported. Set up spend alerts, limits and reporting groups.",
+      "expected_skill": "spend-and-usage-controls"
+    }
+  ]
+}
