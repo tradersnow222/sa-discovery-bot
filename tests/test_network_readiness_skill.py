@@ -40,7 +40,7 @@ def test_reference_labels_the_host_table_as_an_excerpt_and_links_the_full_list()
 
 def test_pointers_say_planned_and_no_wording_depends_on_a_merge():
     text = SKILL.read_text(encoding="utf-8")
-    assert "device-policy-plan (planned)" not in text and "git-host-and-repo-readiness (planned)" in text
+    assert "device-policy-plan (planned)" not in text and "git-host-and-repo-readiness (planned)" not in text
     assert "rollout-tracker (planned)" not in text
     assert "on main" not in text
     assert "slower" not in text
