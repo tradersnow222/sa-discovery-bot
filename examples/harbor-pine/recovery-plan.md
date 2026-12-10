@@ -9,7 +9,7 @@ Status: draft
 ## Trigger
 
 - The adoption monitor reading for `pick-pilot-repos` is not-in-use, dated 2026-12-08, because nobody has opened the pilot repositories yet (my read).
-- Active users are checked in the analytics dashboard over the same 30 days [usage analytics](https://cursor.com/docs/account/teams/analytics).
+- Active users are checked in the analytics dashboard over the same 30 days (my read).
 
 ## Thirty-day plan
 

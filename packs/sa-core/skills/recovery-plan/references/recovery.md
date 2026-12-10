@@ -5,7 +5,7 @@ Last checked: 2026-12-08. The product rows come from the vendor's docs. Everythi
 | Fact | Source |
 | --- | --- |
 | A user counts as active in a period if they use at least one AI feature, so a drop in active users is a measurable slip. | [usage analytics](https://cursor.com/docs/account/teams/analytics) |
-| Dashboard filters take up to 10 users and 90 continuous days, so a 30-day window and a before-and-after comparison both fit. | [usage analytics](https://cursor.com/docs/account/teams/analytics) |
+| Dashboard filters take up to 10 users and 90 continuous days. A 30-day window and a before-and-after comparison both fit (my read). | [usage analytics](https://cursor.com/docs/account/teams/analytics) |
 | Compare lets an admin compare usage across teams and developers to find adoption patterns. | [usage analytics](https://cursor.com/docs/account/teams/analytics) |
 | An adoption reading of not-in-use on a rollout item is the trigger to start a plan. | (my read) |
 | A 30-day plan has a diagnosis in week one, one fix per cause in weeks two and three, and a re-reading in week four. | (my read) |
