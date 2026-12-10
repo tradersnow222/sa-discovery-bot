@@ -1,3 +1,3 @@
 # Discovery
 
-Preps a call, captures notes into the account record, and writes a gaps report.
+This module's steps are now a skill: [account-discovery](../../packs/sa-core/skills/account-discovery/SKILL.md).
