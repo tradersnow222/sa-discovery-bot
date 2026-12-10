@@ -61,4 +61,4 @@ A readiness note that starts with the shared artifact header.
 
 ## Next skill
 
-pilot-cohort-design (planned).
+pilot-cohort-design.
