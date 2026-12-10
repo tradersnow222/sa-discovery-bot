@@ -106,3 +106,17 @@ def test_adoption_refuses_bad_input():
     assert record["stage"] == "rollout-tracker"
     assert record["stage_payloads"]["adoption-monitor"] == {}
     assert record["stage_payloads"]["rollout-tracker"]["items"][0]["status"] == "open"
+
+
+def test_adoption_keeps_a_partial_set_of_readings_and_adds_nothing_for_the_rest():
+    record = rolled_out()
+    updated = write_adoption_monitor(
+        record,
+        [{"id": "identity-cutover", "state": "in-use", "note": "The cutover is in daily use."}],
+    )
+    readings = updated["stage_payloads"]["adoption-monitor"]["readings"]
+    assert [r["id"] for r in readings] == ["identity-cutover"]
+    rollout_ids = {i["id"] for i in record["stage_payloads"]["rollout-tracker"]["items"]}
+    assert rollout_ids - {r["id"] for r in readings} == {"admin-walkthrough"}
+    assert updated["stage_payloads"]["rollout-tracker"] == record["stage_payloads"]["rollout-tracker"]
+    validate_account_record(updated)
