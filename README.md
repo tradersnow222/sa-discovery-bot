@@ -1,6 +1,8 @@
-# Discovery template
+# SA Discovery Bot
 
-A discovery template I built for post-sale solutions architect work. It is an independent project. See [NOTICE.md](NOTICE.md). It holds loadable skills for the stages after the sale, from discovery through the business review, plus the Python code that writes each stage onto the account record.
+**Executive summary.** SA Discovery Bot is an open toolkit for post-sale solutions architects: the people who take a customer from the signed deal through rollout, adoption and the business review. It gives them a ready-made set of skills, one per stage, for discovery prep, kickoff, rollout notes, adoption checks and executive business reviews. A small Python package writes each stage onto a single account record that is checked against a schema. It is for solutions architects and the teams that support them, and anyone can run it on the made-up sample accounts in `samples/` without an agent.
+
+It is an independent project. See [NOTICE.md](NOTICE.md).
 
 The sample accounts are made-up companies with made-up people. They live in `samples/`.
 
