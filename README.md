@@ -1,6 +1,6 @@
 # SA Discovery Bot
 
-**Executive summary.** SA Discovery Bot is an open toolkit for post-sale solutions architects: the people who take a customer from the signed deal through rollout, adoption and the business review. It gives them a ready-made set of skills, one per stage, for discovery prep, kickoff, rollout notes, adoption checks and executive business reviews. A small Python package writes each stage onto a single account record that is checked against a schema. It is for solutions architects and the teams that support them, and anyone can run it on the made-up sample accounts in `samples/` without an agent.
+**Executive summary.** SA Discovery Bot is an open toolkit for solutions architects and deployment teams: the people who take a customer from the signed deal through rollout, adoption and the business review. It gives them a ready-made set of skills, one per stage, for discovery prep, kickoff, rollout notes, adoption checks and executive business reviews. A small Python package writes each stage onto a single account record that is checked against a schema. It is for solutions architects and the teams that support them, and anyone can run it on the made-up sample accounts in `samples/` without an agent.
 
 It is an independent project. See [NOTICE.md](NOTICE.md).
 
@@ -44,7 +44,7 @@ The written account record lands in out/harbor-pine.json. To walk one account th
 | [sa-core](packs/sa-core/skills) | The stage spine: discovery, kickoff, rollout, adoption and the business review, plus escalation, recovery, expansion, field feedback and the successor handoff. |
 | [sa-identity-privacy](packs/sa-identity-privacy/skills) | Identity, privacy, network, devices, audit and security questionnaires. |
 | [sa-rollout](packs/sa-rollout/skills) | Rollout depth: pilot cohorts, enablement, git host readiness, rules, spend controls and measuring AI coding use. |
-| [shared notes](packs/_shared) | The artifact header, evidence labels, made-up names and post-sale scope that the skills point to. |
+| [shared notes](packs/_shared) | The artifact header, evidence labels, made-up names and deployment scope that the skills point to. |
 
 The [skill catalog](docs/catalog.md) lists every skill with its pack, stage and maturity. Each folder under `modules/` has a README that links its skill, or says the skill is planned.
 
@@ -58,7 +58,7 @@ The Python code in `discovery_template/` writes the stages onto the account reco
 
 `discovery_template/jira_export.py` turns rollout items on the record into plain issues. It does not call the network.
 
-The Python code never invents a customer answer, never treats a missing field engineer as a gap, and never fills the proof of concept scorecard. That scorecard is field engineer handoff input, not work owned by the post-sale solutions architect.
+The Python code never invents a customer answer, never treats a missing field engineer as a gap, and never fills the proof of concept scorecard. That scorecard is field engineer handoff input, not work owned by solutions architects and deployment teams.
 
 ## Limits
 
