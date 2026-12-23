@@ -62,6 +62,10 @@
     ],
     "my_read_claim_ids": ["read-usage-alerts"],
     "gap_ids": [
+      "questions-first",
+      "playback",
+      "process-map",
+      "success-number",
       "trust-center",
       "scim",
       "org-teams-groups",

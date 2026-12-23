@@ -7,7 +7,7 @@ from pathlib import Path
 import pytest
 
 from discovery_template import validate_account_record
-from discovery_template.questions import QUESTIONS
+from discovery_template.questions import QUESTIONS, SCOPING_BEATS
 from discovery_template.workflow import capture_notes, run_discovery, write_pre_call_brief
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -57,11 +57,13 @@ def test_discovery_flow_links_sources_and_leaves_poc_untouched():
     updated = run_discovery(original, notes)
     discovery = updated["stage_payloads"]["discovery"]
     assert updated["stage_payloads"]["poc-scorecard"] == {}
-    assert {item["question_id"] for item in discovery["gaps"]} == REQUIRED_IDS - {
+    assert {item["question_id"] for item in discovery["gaps"]} == (REQUIRED_IDS - {
         "trust-center",
         "sso",
         "privacy-mode",
-    }
+    }) | {beat.id for beat in SCOPING_BEATS}
+    assert list(discovery["scoping"]) == [beat.id for beat in SCOPING_BEATS]
+    assert all(item["status"] == "open" and item["note"] == "" for item in discovery["scoping"].values())
     assert all(claim["source_url"].startswith("https://") for claim in updated["claims"])
     assert all(item["source_label"] == "my read" and "source_url" not in item for item in discovery["pre_call_brief"]["read"])
     gap_ids = {item["question_id"] for item in discovery["gaps"]}
@@ -83,6 +85,27 @@ def test_my_read_note_is_not_given_a_guide_link():
     claim = updated["claims"][-1]
     assert claim["source_label"] == "my read"
     assert "source_url" not in claim
+
+
+def test_a_scoping_note_is_captured_and_unanswered_beats_stay_gaps():
+    notes = [
+        {
+            "question_id": "playback",
+            "statement": "The weekly review pack is often late.",
+            "source_label": "discovery-call",
+        }
+    ]
+    updated = run_discovery(load_sample("harbor-pine.json"), notes)
+    scoping = updated["stage_payloads"]["discovery"]["scoping"]
+    gap_ids = {item["question_id"] for item in updated["stage_payloads"]["discovery"]["gaps"]}
+    assert scoping["playback"] == {"status": "done", "note": "The weekly review pack is often late."}
+    assert "playback" not in gap_ids
+    for beat_id in ("questions-first", "process-map", "success-number"):
+        assert scoping[beat_id] == {"status": "open", "note": ""}
+        assert beat_id in gap_ids
+    playback = next(claim for claim in updated["claims"] if claim["id"] == "claim-playback")
+    assert playback["statement"] == "The weekly review pack is often late."
+    assert "source_url" not in playback
 
 
 def test_unknown_question_is_rejected():
@@ -147,5 +170,11 @@ def test_quickstart_sample_flow():
     written = json.loads((ROOT / "out" / "harbor-pine.json").read_text(encoding="utf-8"))
     validate_account_record(written)
     assert written["stage_payloads"]["poc-scorecard"] == {}
-    assert written["stage_payloads"]["discovery"]["gaps"]
+    discovery = written["stage_payloads"]["discovery"]
+    assert discovery["gaps"]
+    assert list(discovery["scoping"]) == [beat.id for beat in SCOPING_BEATS]
+    gap_ids = {item["question_id"] for item in discovery["gaps"]}
+    for beat in SCOPING_BEATS:
+        assert discovery["scoping"][beat.id] == {"status": "open", "note": ""}
+        assert beat.id in gap_ids
     assert "field_engineer" not in written["owners"]

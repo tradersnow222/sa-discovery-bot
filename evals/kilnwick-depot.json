@@ -32,6 +32,10 @@
     "sourced_claim_ids": ["claim-git-host"],
     "my_read_claim_ids": ["read-cloud-agents"],
     "gap_ids": [
+      "questions-first",
+      "playback",
+      "process-map",
+      "success-number",
       "trust-center",
       "sso",
       "scim",

@@ -72,6 +72,8 @@ def test_readme_opens_with_a_made_up_discovery_walkthrough():
     section = text[walk_at:quick_at]
     assert "made-up sample" in section.lower()
     assert "Harbor Pine Supply" in section
+    assert "[account-discovery](packs/sa-core/skills/account-discovery/SKILL.md)" in section
+    assert (ROOT / "packs" / "sa-core" / "skills" / "account-discovery" / "SKILL.md").is_file()
     beat_at = [section.find(beat) for beat in BEATS]
     assert all(pos >= 0 for pos in beat_at)
     assert beat_at == sorted(beat_at)

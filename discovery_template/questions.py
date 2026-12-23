@@ -15,6 +15,32 @@ class Question:
     source_url: str
 
 
+@dataclass(frozen=True)
+class ScopingBeat:
+    id: str
+    prompt: str
+
+
+SCOPING_BEATS: tuple[ScopingBeat, ...] = (
+    ScopingBeat(
+        id="questions-first",
+        prompt="Who starts it? What does done look like? What goes wrong today? Who says yes? What number proves it is better?",
+    ),
+    ScopingBeat(
+        id="playback",
+        prompt="Restate the customer problem in one sentence and confirm it before any solution.",
+    ),
+    ScopingBeat(
+        id="process-map",
+        prompt="Map how the work happens today and where it breaks.",
+    ),
+    ScopingBeat(
+        id="success-number",
+        prompt="Name one measurable outcome that would prove the work is better.",
+    ),
+)
+
+
 QUESTIONS: tuple[Question, ...] = (
     Question(
         id="trust-center",
@@ -91,3 +117,4 @@ QUESTIONS: tuple[Question, ...] = (
 )
 
 QUESTIONS_BY_ID = {question.id: question for question in QUESTIONS}
+SCOPING_BY_ID = {beat.id: beat for beat in SCOPING_BEATS}

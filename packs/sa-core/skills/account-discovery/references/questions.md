@@ -2,6 +2,15 @@
 
 Last checked: 2026-12-08. Mirrors `discovery_template/questions.py`. A test fails if the two drift.
 
+Ask the four scoping beats first. A beat with no note stays a gap. Do not invent an answer.
+
+| Id | Beat |
+| --- | --- |
+| `questions-first` | Who starts it? What does done look like? What goes wrong today? Who says yes? What number proves it is better? |
+| `playback` | Restate the customer problem in one sentence and confirm it before any solution. |
+| `process-map` | Map how the work happens today and where it breaks. |
+| `success-number` | Name one measurable outcome that would prove the work is better. |
+
 | Id | Question | Source |
 | --- | --- | --- |
 | `trust-center` | Has the team reviewed the trust center for audits, certifications, policies, and subprocessors? | [admin setup guide](https://cursor.com/docs/enterprise/admin-setup-guide) |

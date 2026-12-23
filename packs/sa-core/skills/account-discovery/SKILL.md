@@ -7,7 +7,7 @@ metadata:
 
 # Account discovery
 
-Run the fixed discovery checklist against the account record. The questions and their links live in `references/questions.md`.
+Scope the customer's problem during post-sale discovery, before a rollout is built. Then run the fixed discovery checklist against the account record. The questions and their links live in `references/questions.md`.
 
 ## Use it when
 
@@ -26,16 +26,27 @@ Run the fixed discovery checklist against the account record. The questions and 
 
 ## Steps
 
-1. Read the questions in `references/questions.md` in order. SSO comes before SCIM, and SCIM before organizations and groups.
-2. Before the call, write the pre-call brief. It lists every question with its link.
-3. On the call, ask each question. Write down what the customer said, not what you expect.
-4. After the call, capture the notes:
+Scope the customer's problem first. Ask before proposing a tool or a build. This is post-sale discovery, not the pre-sale proof of concept.
+
+1. Questions first. Ask these five scoping questions. Write down what the customer said, not what you expect.
+   - Who starts it?
+   - What does done look like?
+   - What goes wrong today?
+   - Who says yes?
+   - What number proves it is better?
+2. Playback. Restate the customer problem in one sentence and confirm it before any solution.
+3. Process map. Map how the work happens today and where it breaks.
+4. A success number. Name one measurable outcome that would prove the work is better.
+5. Read the questions in `references/questions.md` in order. SSO comes before SCIM, and SCIM before organizations and groups.
+6. Before the call, write the pre-call brief. It lists every question with its link.
+7. On the call, ask each question. Write down what the customer said, not what you expect.
+8. After the call, capture the notes:
 
    ```bash
    python -m discovery_template samples/harbor-pine.json samples/harbor-pine-notes.json
    ```
 
-5. Read the gaps in `out/<account-id>.json`. Each question with no note is a gap.
+9. Read the gaps in `out/<account-id>.json`. Each unanswered beat or setup question is a gap. Do not invent a customer answer.
 
 ## Output
 
@@ -44,6 +55,10 @@ The updated record in `out/`, and a short discovery summary that starts with the
 ```markdown
 # Discovery summary
 
+## Questions first
+## Playback
+## Process map
+## A success number
 ## Captured
 ## Gaps
 ## Next skill
