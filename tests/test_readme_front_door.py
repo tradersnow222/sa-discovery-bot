@@ -41,6 +41,11 @@ def badge_problems(text):
     return found
 
 
+IDENTITY = (
+    "SA Discovery Bot is an open toolkit that helps solutions architects and "
+    "deployment teams scope a customer problem and carry an account from "
+    "discovery through rollout."
+)
 WALKTHROUGH = "## Sample walkthrough"
 BEATS = ["### Questions first", "### Playback", "### Process map", "### A success number"]
 QUESTIONS = [
@@ -59,9 +64,11 @@ def test_readme_sections_are_in_the_front_door_order():
 
 def test_readme_opens_with_a_made_up_discovery_walkthrough():
     text = README.read_text(encoding="utf-8")
+    title_at = text.find("# SA Discovery Bot")
+    identity_at = text.find(IDENTITY)
     walk_at = text.find(WALKTHROUGH)
     quick_at = text.find("## Quickstart")
-    assert 0 <= walk_at < quick_at
+    assert 0 <= title_at < identity_at < walk_at < quick_at
     section = text[walk_at:quick_at]
     assert "made-up sample" in section.lower()
     assert "Harbor Pine Supply" in section

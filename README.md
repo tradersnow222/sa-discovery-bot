@@ -1,5 +1,7 @@
 # SA Discovery Bot
 
+SA Discovery Bot is an open toolkit that helps solutions architects and deployment teams scope a customer problem and carry an account from discovery through rollout.
+
 ## Sample walkthrough
 
 This is a made-up sample. Harbor Pine Supply is an invented company. Willa Brent, Nim Quorley, and Idris Pell are invented people. The answers below are sample dialogue from that made-up account.
