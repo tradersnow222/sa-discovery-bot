@@ -1,5 +1,48 @@
 # SA Discovery Bot
 
+## Sample walkthrough
+
+This is a made-up sample. Harbor Pine Supply is an invented company. Willa Brent, Nim Quorley, and Idris Pell are invented people. The answers below are sample dialogue from that made-up account.
+
+The walkthrough shows how a customer problem is scoped before anything is built.
+
+### Questions first
+
+Ask before proposing a tool or a build.
+
+- Who starts it?
+- What does done look like?
+- What goes wrong today?
+- Who says yes?
+- What number proves it is better?
+
+Made-up answers: Willa Brent starts the weekly order review. Done means the review pack is on the table when the meeting starts. Today the pack is often late, because Nim Quorley rebuilds it by hand. Idris Pell says yes to a change. The number that would prove it is better is the hours spent building the pack.
+
+### Playback
+
+Restate the customer problem in one sentence and confirm it before any solution.
+
+Made-up playback: "Harbor Pine Supply rebuilds the weekly order review pack by hand, so the pack is often late when Willa Brent starts the meeting."
+
+Willa Brent confirms that sentence. No tool and no build is named.
+
+### Process map
+
+A short map of how the work happens today, and where it breaks.
+
+```
+Nim Quorley pulls the order exports
+  -> Nim Quorley rebuilds the pack by hand
+  -> the pack is often late (this is the break)
+  -> Willa Brent starts the weekly review
+```
+
+### A success number
+
+One measurable outcome that would prove the work is better.
+
+Made-up success number: Nim Quorley spends 1 hour or less building the weekly review pack, down from 4 hours today.
+
 **Executive summary.** SA Discovery Bot is an open toolkit for solutions architects and deployment teams: the people who take a customer from the signed deal through rollout, adoption and the business review. It gives them a ready-made set of skills, one per stage, for discovery prep, kickoff, rollout notes, adoption checks and executive business reviews. A small Python package writes each stage onto a single account record that is checked against a schema. It is for solutions architects and the teams that support them, and anyone can run it on the made-up sample accounts in `samples/` without an agent.
 
 It is an independent project. See [NOTICE.md](NOTICE.md).

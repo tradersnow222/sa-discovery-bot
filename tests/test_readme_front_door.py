@@ -41,9 +41,36 @@ def badge_problems(text):
     return found
 
 
+WALKTHROUGH = "## Sample walkthrough"
+BEATS = ["### Questions first", "### Playback", "### Process map", "### A success number"]
+QUESTIONS = [
+    "Who starts it?",
+    "What does done look like?",
+    "What goes wrong today?",
+    "Who says yes?",
+    "What number proves it is better?",
+]
+
+
 def test_readme_sections_are_in_the_front_door_order():
     found = [h for h in headings(README.read_text(encoding="utf-8")) if h in ORDER]
     assert found == ORDER
+
+
+def test_readme_opens_with_a_made_up_discovery_walkthrough():
+    text = README.read_text(encoding="utf-8")
+    walk_at = text.find(WALKTHROUGH)
+    quick_at = text.find("## Quickstart")
+    assert 0 <= walk_at < quick_at
+    section = text[walk_at:quick_at]
+    assert "made-up sample" in section.lower()
+    assert "Harbor Pine Supply" in section
+    beat_at = [section.find(beat) for beat in BEATS]
+    assert all(pos >= 0 for pos in beat_at)
+    assert beat_at == sorted(beat_at)
+    question_at = [section.find(question) for question in QUESTIONS]
+    assert all(pos >= 0 for pos in question_at)
+    assert question_at == sorted(question_at)
 
 
 def test_readme_states_no_test_skill_or_pack_count():
